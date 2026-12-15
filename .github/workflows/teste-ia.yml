@@ -1,0 +1,22 @@
+name: Teste IA
+# Teste do planejamento: Claude Haiku 5.5 classifica os 8 itens reais do protótipo.
+on:
+  workflow_dispatch:
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verificar chave
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then echo "FALTA_CHAVE: crie o segredo ANTHROPIC_API_KEY"; exit 1; fi
+      - run: pip install -q anthropic
+      - name: Classificar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python teste-ia/classificar.py

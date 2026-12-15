@@ -1,0 +1,130 @@
+[
+ {
+  "id": "fapeg19",
+  "texto": "novo. Seleção de 10 bolsistas (bolsa CTI-C de R$ 5.200 por mês, até 18 meses, dedicação integral e presencial) para atuar em hubs de inovação, em captação de recursos ou em dados do ecossistema. Vagas: SENAI Hub (2) e outros hubs em Goiânia, BEETECH em Jataí (1) e Fermi Hub em Anápolis (1). Exige pós-graduação, 2 anos de experiência em inovação e morar em Goiás. Inscrição na plataforma Sparkx.",
+  "manual": {
+   "tipos": [
+    "contratação",
+    "SENAI"
+   ],
+   "premio": null,
+   "salario": 5200,
+   "lugar": "Jataí-GO",
+   "cronograma": [
+    "inscrições",
+    "resultado preliminar",
+    "entrevistas",
+    "resultado final"
+   ]
+  }
+ },
+ {
+  "id": "ggj27",
+  "texto": "novo. Maior game jam do mundo, em locais presenciais e online. Inscrição de participantes aberta desde 01/12/2026; sem prêmio em dinheiro. O anúncio não dá data final de inscrição: usei o início da jam. Em 2026 houve sede em Goiânia; a sede de 2027 ainda não foi verificada.",
+  "manual": {
+   "tipos": [
+    "game jam"
+   ],
+   "premio": null,
+   "salario": null,
+   "lugar": "Online",
+   "cronograma": [
+    "inscrições",
+    "semana de preparação",
+    "jam"
+   ]
+  }
+ },
+ {
+  "id": "creci",
+  "texto": "novo. Concurso 01/2026 do Conselho Regional de Corretores de Imóveis do Ceará: premia trabalhos jornalísticos, culturais e artísticos sobre o corretor de imóveis, a tecnologia no mercado imobiliário e o CRECI-CE. Valor total estimado de R$ 34.200 em prêmios (fora do perfil de jogos; entrou porque o robô pega todos os concursos do PNCP).",
+  "manual": {
+   "tipos": [],
+   "premio": 34200,
+   "salario": null,
+   "lugar": "Fortaleza-CE",
+   "cronograma": [
+    "envio das propostas"
+   ]
+  }
+ },
+ {
+  "id": "hubcdo",
+  "texto": "novo. Concurso para a identidade visual oficial do Hub CDO, espaço público de inovação, tecnologia e economia criativa de Cruzeiro do Oeste (PR). Sem prêmio em dinheiro (valor simbólico de R$ 0,01) e com cessão total dos direitos ao município. Pode valer como portfólio de design.",
+  "manual": {
+   "tipos": [],
+   "premio": null,
+   "salario": null,
+   "lugar": "Cruzeiro do Oeste-PR",
+   "cronograma": [
+    "envio das propostas"
+   ]
+  }
+ },
+ {
+  "id": "bhmont",
+  "texto": "novo. Concurso cultural da Câmara Municipal de Belo Horizonte, publicado no PNCP em 11/12/2026. Inscrição pelo link do edital e pelo portal da Câmara. Prêmios estimados em R$ 12.400 no total. O edital ainda não foi lido: falta saber a categoria (texto, foto, vídeo) e quem pode participar.",
+  "manual": {
+   "tipos": [],
+   "premio": 12400,
+   "salario": null,
+   "lugar": "Belo Horizonte-MG",
+   "cronograma": [
+    "envio das propostas"
+   ]
+  }
+ },
+ {
+  "id": "mitsp",
+  "texto": "novo. Seleção de 6 projetos goianos de circo, dança e teatro para a 12ª Mostra Internacional de Teatro de São Paulo, de 04 a 14/03/2027. Total de R$ 600 mil (R$ 100 mil é a média por projeto). A página da Secult ainda diz \"Inscrições abertas\", mas o edital marca inscrições de 04 a 14/11/2026.",
+  "manual": {
+   "tipos": [
+    "fomento",
+    "mostra ou feira"
+   ],
+   "premio": 100000,
+   "salario": null,
+   "lugar": "São Paulo-SP",
+   "cronograma": [
+    "inscrições",
+    "mostra"
+   ]
+  }
+ },
+ {
+  "id": "hackatur",
+  "texto": "novo. Hackathon da Prefeitura de Rio Verde (Secretaria de Turismo) sobre turismo inteligente: soluções digitais para roteiros, divulgação de atrações e eventos, ligação com o comércio local, acessibilidade e uso offline. Prêmio de R$ 15 mil para as equipes mais bem colocadas. Presencial no HUB Goiás Rio Verde, em 6, 7 e 8/11/2026. Inscrição por formulário; 41 participantes selecionados (6 equipes e 20 inscrições individuais). Homologado em 19/11/2026.",
+  "manual": {
+   "tipos": [
+    "hackathon"
+   ],
+   "premio": 15000,
+   "salario": null,
+   "lugar": "Rio Verde-GO",
+   "cronograma": [
+    "inscrições",
+    "lista final dos selecionados",
+    "hackathon",
+    "homologação"
+   ]
+  }
+ },
+ {
+  "id": "brasil",
+  "texto": "novo. Ocupação do centro cultural Petrobras Futuros (Rio de Janeiro) por artistas goianos, de 10/05 a 30/07/2027: 4 shows de música (R$ 50 mil cada), 1 exposição de artes visuais (R$ 300 mil) e 2 temporadas de teatro ou dança (R$ 250 mil cada). A página da Secult ainda diz \"Inscrições abertas\", mas o cronograma (Anexo V) marca inscrições de 29/09 a 29/10/2026 e resultado final em 02/12/2026.",
+  "manual": {
+   "tipos": [
+    "fomento",
+    "mostra ou feira"
+   ],
+   "premio": 50000,
+   "salario": null,
+   "lugar": "Rio de Janeiro-RJ",
+   "cronograma": [
+    "inscrições",
+    "resultado final",
+    "depósito dos recursos"
+   ]
+  }
+ }
+]
