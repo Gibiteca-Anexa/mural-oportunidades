@@ -187,6 +187,13 @@ def rodar_ia(pendentes):
     print(f"IA: {ok} itens classificados; tokens entrada {ent}, saída {sai}; custo aprox. US$ {custo:.4f}")
 
 
+def completar_valor(item):
+    """Se o aviso não traz o valor por projeto, usa o valor total do PNCP (o texto do item avisa que é o total)."""
+    if not item.get("premio") and not item.get("salario") and (item.get("valor_total") or 0) > 1:
+        item["premio"] = int(round(item["valor_total"]))
+        item["valor_e_total"] = True
+
+
 def main():
     regras = json.load(open(ARQ_REGRAS, encoding="utf-8"))
     antigos = {i["id"]: i for i in json.load(open(ARQ_ITENS, encoding="utf-8"))} if os.path.exists(ARQ_ITENS) else {}
@@ -225,6 +232,8 @@ def main():
     elif pendentes:
         print(f"IA desligada: {len(pendentes)} itens aparecem com os dados brutos do PNCP")
 
+    for i in antigos.values():
+        completar_valor(i)
     lista = sorted(antigos.values(), key=lambda i: i.get("entrou", ""), reverse=True)
     os.makedirs(os.path.dirname(ARQ_ITENS), exist_ok=True)
     json.dump(lista, open(ARQ_ITENS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
