@@ -4,10 +4,10 @@
   "fonte": "PNCP",
   "orgao": "PONTE NOVA CAMARA MUNICIPAL",
   "esfera": "municipal",
-  "t": "Concurso, referente a 5a edição da gincana “Sua casa, nossa Câmara!\", que premiará cidadãos e moradores de Ponte Nova participantes de ativi…",
+  "t": "Concurso gincana Sua casa, nossa Câmara! 5ª edição - Ponte Nova-MG",
   "d": [
-   "Concurso, referente a 5a edição da gincana “Sua casa, nossa Câmara!\", que premiará cidadãos e moradores de Ponte Nova participantes de atividades interativas promovidas pelo Poder Legislativo Municipal. - Descrição do Prêmio: Prêmios diversos, de acordo com cada categoria.",
-   "Remuneração em prêmios e em dinheiro, conforme regras do edital. Para as respostas de esclarecimentos e impugnações deste edital acesse o link: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/landing?destino=quadro-informativo&compra=92901020900012026",
+   "A Câmara Municipal de Ponte Nova-MG abre concurso para a 5ª edição da gincana Sua casa, nossa Câmara!. Moradores participam de atividades interativas e recebem prêmios diversos, conforme cada categoria do edital.",
+   "Fora do perfil: É uma gincana de participação cidadã com prêmios, sem ligação clara com jogos, software, tecnologia ou contratação de serviços. O aviso não traz datas nem valor por prêmio.",
    "Valor total estimado no PNCP: R$ 263.331,32"
   ],
   "url": "https://pncp.gov.br/app/editais/21087648000117/2026/23",
@@ -31,17 +31,19 @@
   "texto_aviso": "Órgão: PONTE NOVA CAMARA MUNICIPAL (Ponte Nova-MG).\nObjeto: Concurso, referente a 5a edição da gincana “Sua casa, nossa Câmara!\", que premiará cidadãos e moradores de Ponte Nova participantes de atividades interativas promovidas pelo Poder Legislativo Municipal. - Descrição do Prêmio: Prêmios diversos, de acordo com cada categoria.\nInformações complementares: Remuneração em prêmios e em dinheiro, conforme regras do edital. Para as respostas de esclarecimentos e impugnações deste edital acesse o link: https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/landing?destino=quadro-informativo&compra=92901020900012026",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "09420282000150-1-000021/2026",
   "fonte": "PNCP",
   "orgao": "CONSELHO REG DE CORRETORES DE IMOVEIS 15 REGIAO",
   "esfera": "federal",
-  "t": "Seleção e premiação de trabalhos jornalísticos, culturais e artisticos que contribuam para a valorização do mercado imobiliário e a atuação …",
+  "t": "I Prêmio Colibri Cearense de Comunicação (CRECI-CE, Concurso nº 01/2026)",
   "d": [
-   "Seleção e premiação de trabalhos jornalísticos, culturais e artisticos que contribuam para a valorização do mercado imobiliário e a atuação dos corretores de imóveis com os temas: a importância do profissional corretor de imóveis na segurança das transações imobiliárias para realizar o sonho dos brasileiros; a tecnologia que facilita o trabalho dos profissionais do mercado imobiliário; e o CRECI Ceará em defesa da sociedade, a fim de realizar o I Prêmio Colibri Cearense de Comunicação.",
-   "CONCURSO Nº 01/2026",
+   "Concurso do CRECI 15ª Região (Fortaleza-CE) que premia trabalhos jornalísticos, culturais e artísticos sobre o corretor de imóveis, a tecnologia no mercado imobiliário e a atuação do CRECI Ceará. O texto não informa valor nem datas.",
+   "Por que interessa: Um dos três temas é a tecnologia que facilita o trabalho no mercado imobiliário, o que tem relação com software e inovação. Porém, o prêmio é para trabalhos jornalísticos, culturais e artísticos, sem valor nem datas escritas no aviso.",
    "Valor total estimado no PNCP: R$ 34.200,00"
   ],
   "url": "https://pncp.gov.br/app/editais/09420282000150/2026/21",
@@ -65,17 +67,19 @@
   "texto_aviso": "Órgão: CONSELHO REG DE CORRETORES DE IMOVEIS 15 REGIAO (Fortaleza-CE).\nObjeto: Seleção e premiação de trabalhos jornalísticos, culturais e artisticos que contribuam para a valorização do mercado imobiliário e a atuação dos corretores de imóveis com os temas: a importância do profissional corretor de imóveis na segurança das transações imobiliárias para realizar o sonho dos brasileiros; a tecnologia que facilita o trabalho dos profissionais do mercado imobiliário; e o CRECI Ceará em defesa da sociedade, a fim de realizar o I Prêmio Colibri Cearense de Comunicação.\nInformações complementares: CONCURSO Nº 01/2026",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": true,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "06928790000156-1-000051/2026",
   "fonte": "PNCP",
   "orgao": "MINISTERIO PUBLICO DO ESTADO DO CEARA",
   "esfera": "estadual",
-  "t": "Seleção e premiação de trabalhos jornalísticos que abordem o tema “Ministério Público e Transformação Social: Justiça, Direitos e Cidadania”…",
+  "t": "8º Prêmio do MPCE de Jornalismo",
   "d": [
-   "Seleção e premiação de trabalhos jornalísticos que abordem o tema “Ministério Público e Transformação Social: Justiça, Direitos e Cidadania”, visando à realização do 8º Prêmio do MPCE de Jornalismo.",
-   "As inscrições do Prêmio MPCE de Jornalismo serão feitas exclusivamente por meio de formulário eletrônico, que pode ser acessado pelo endereço: http://www.mpce.mp.br/comunicacao/premiojornalismo/ .",
+   "O Ministério Público do Ceará seleciona trabalhos jornalísticos sobre Ministério Público e transformação social: justiça, direitos e cidadania. Inscrições somente por formulário eletrônico no site do MPCE. O texto não informa valor do prêmio nem datas.",
+   "Fora do perfil: O prêmio é voltado a trabalhos jornalísticos, sem relação com jogos, software, tecnologia, educação, SENAI ou contratação de serviços. Também não informa valor nem datas.",
    "Valor total estimado no PNCP: R$ 76.000,00"
   ],
   "url": "https://pncp.gov.br/app/editais/06928790000156/2026/51",
@@ -99,15 +103,19 @@
   "texto_aviso": "Órgão: MINISTERIO PUBLICO DO ESTADO DO CEARA (Fortaleza-CE).\nObjeto: Seleção e premiação de trabalhos jornalísticos que abordem o tema “Ministério Público e Transformação Social: Justiça, Direitos e Cidadania”, visando à realização do 8º Prêmio do MPCE de Jornalismo.\nInformações complementares: As inscrições do Prêmio MPCE de Jornalismo serão feitas exclusivamente por meio de formulário eletrônico, que pode ser acessado pelo endereço: http://www.mpce.mp.br/comunicacao/premiojornalismo/ .",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "76282656000106-1-000771/2026",
   "fonte": "PNCP",
   "orgao": "MUNICIPIO DE MARINGA",
   "esfera": "municipal",
-  "t": "Concurso público para implantação do Museu da Cidade",
+  "t": "Concurso público para implantação do Museu da Cidade de Maringá",
   "d": [
+   "A Prefeitura de Maringá (PR) abriu concurso público para a implantação do Museu da Cidade. O aviso não traz detalhes de valores, datas ou etapas.",
+   "Fora do perfil: O aviso é de concurso público para implantação de museu, sem relação clara com jogos, software ou tecnologia, e não informa remuneração nem datas.",
    "Valor total estimado no PNCP: R$ 1.811.169,66"
   ],
   "url": "https://pncp.gov.br/app/editais/76282656000106/2026/771",
@@ -117,7 +125,9 @@
   "valor_total": 1811169.66,
   "premio": null,
   "salario": null,
-  "tipos": [],
+  "tipos": [
+   "contratação"
+  ],
   "cron": [
    [
     "envio das propostas",
@@ -131,16 +141,19 @@
   "texto_aviso": "Órgão: MUNICIPIO DE MARINGA (Maringá-PR).\nObjeto: Concurso público para implantação do Museu da Cidade\nInformações complementares: ",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "07074697000194-1-000028/2026",
   "fonte": "PNCP",
   "orgao": "FUNDO MUNICIPAL DE CULTURA",
   "esfera": "municipal",
-  "t": "objeto deste Edital é a seleção de 14 (quatorze) projetos culturais do setor audiovisual, propostos por agentes culturais de Manaus, para re…",
+  "t": "Edital FMC Manaus: 14 projetos de audiovisual com apoio financeiro",
   "d": [
-   "objeto deste Edital é a seleção de 14 (quatorze) projetos culturais do setor audiovisual, propostos por agentes culturais de Manaus, para receberem apoio financeiro por meio da celebração de Termo de Execução Cultural, modalidade de fomento à execução de ações culturais prevista no art. 8º, inciso I, do Decreto nº 11.453/2023, nas seguintes linhas, conforme o Plano de Ação nº 2732773: I – Eixo Conteúdos Audiovisuais: a) produção de curtas-metragens; b) comercialização/distribuição de curtas-metragens; e c) desenvolvimento de projetos de curta e de média-metragem; II – Eixo Ações de Formação: intercâmbio nacional ou internacional de profissionais do audiovisual.",
+   "O Fundo Municipal de Cultura de Manaus seleciona 14 projetos do setor audiovisual, como curtas-metragens e formação de profissionais, com apoio via Termo de Execução Cultural. O texto não informa valor nem prazos.",
+   "Fora do perfil: O edital é voltado a projetos de cinema e audiovisual (curtas-metragens e intercâmbio de profissionais), sem relação com jogos, software, tecnologia, gamificação, SENAI ou contratação de serviços. Não há valor nem datas informadas.",
    "Valor total estimado no PNCP: R$ 850.000,00"
   ],
   "url": "https://pncp.gov.br/app/editais/07074697000194/2026/28",
@@ -150,7 +163,9 @@
   "valor_total": 850000.0,
   "premio": null,
   "salario": null,
-  "tipos": [],
+  "tipos": [
+   "fomento"
+  ],
   "cron": [
    [
     "envio das propostas",
@@ -164,16 +179,19 @@
   "texto_aviso": "Órgão: FUNDO MUNICIPAL DE CULTURA (Manaus-AM).\nObjeto: objeto deste Edital é a seleção de 14 (quatorze) projetos culturais do setor audiovisual, propostos por agentes culturais de Manaus, para receberem apoio financeiro por meio da celebração de Termo de Execução Cultural, modalidade de fomento à execução de ações culturais prevista no art. 8º, inciso I, do Decreto nº 11.453/2023, nas seguintes linhas, conforme o Plano de Ação nº 2732773: I – Eixo Conteúdos Audiovisuais: a) produção de curtas-metragens; b) comercialização/distribuição de curtas-metragens; e c) desenvolvimento de projetos de curta e de média-metragem; II – Eixo Ações de Formação: intercâmbio nacional ou internacional de profissionais do audiovisual.\nInformações complementares: ",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "83102806000118-1-000179/2026",
   "fonte": "PNCP",
   "orgao": "MUNICIPIO DE RIO DOS CEDROS",
   "esfera": "municipal",
-  "t": "CONCURSO FOTOGRÁFICO \"CANTOS E ENCANTOS DA NOSSA TERRA\", COMPREENDENDO A SELEÇÃO E PREMIAÇÃO DE FOTOGRAFIAS QUE REPRESENTEM A ARQUITETURA, A…",
+  "t": "Concurso fotográfico Cantos e Encantos da Nossa Terra (Rio dos Cedros-SC)",
   "d": [
-   "CONCURSO FOTOGRÁFICO \"CANTOS E ENCANTOS DA NOSSA TERRA\", COMPREENDENDO A SELEÇÃO E PREMIAÇÃO DE FOTOGRAFIAS QUE REPRESENTEM A ARQUITETURA, A NATUREZA, A RELIGIOSIDADE E A CULTURA DO MUNICÍPIO, OBJETIVANDO O FOMENTO À PRODUÇÃO ARTÍSTICA, A VALORIZAÇÃO DA IDENTIDADE LOCAL E A PROMOÇÃO TURÍSTICA DO MUNICÍPIO DE RIO DOS CEDROS.",
+   "Concurso de fotografias que mostrem arquitetura, natureza, religiosidade e cultura de Rio dos Cedros-SC. Objetivo: incentivar a arte, valorizar a identidade local e promover o turismo. O texto não informa valores nem datas.",
+   "Fora do perfil: O concurso é de fotografia, sem relação com jogos, software, aplicativos, tecnologia, inovação, gamificação, educação, SENAI, bolsas ou contratação de serviços de desenvolvimento.",
    "Valor total estimado no PNCP: R$ 6.000,00"
   ],
   "url": "https://pncp.gov.br/app/editais/83102806000118/2026/179",
@@ -183,7 +201,9 @@
   "valor_total": 6000.0,
   "premio": null,
   "salario": null,
-  "tipos": [],
+  "tipos": [
+   "fomento"
+  ],
   "cron": [
    [
     "envio das propostas",
@@ -197,17 +217,19 @@
   "texto_aviso": "Órgão: MUNICIPIO DE RIO DOS CEDROS (Rio dos Cedros-SC).\nObjeto: CONCURSO FOTOGRÁFICO \"CANTOS E ENCANTOS DA NOSSA TERRA\", COMPREENDENDO A SELEÇÃO E PREMIAÇÃO DE FOTOGRAFIAS QUE REPRESENTEM A ARQUITETURA, A NATUREZA, A RELIGIOSIDADE E A CULTURA DO MUNICÍPIO, OBJETIVANDO O FOMENTO À PRODUÇÃO ARTÍSTICA, A VALORIZAÇÃO DA IDENTIDADE LOCAL E A PROMOÇÃO TURÍSTICA DO MUNICÍPIO DE RIO DOS CEDROS.\nInformações complementares: ",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "27167477000112-1-000001/2027",
   "fonte": "PNCP",
   "orgao": "MUNICIPIO DE SAO MATEUS",
   "esfera": "municipal",
-  "t": "SELEÇÃO DE PROPOSTAS ARTÍSTICAS DE ESPETÁCULOS TEATRAIS, MEDIANTE CONCURSO, DESTINADA À COMPOSIÇÃO DA PROGRAMAÇÃO OFICIAL DO FESTIVAL DE TEA…",
+  "t": "Concurso de propostas de espetáculos teatrais para o Festival de Teatro de São Mateus 2026",
   "d": [
-   "SELEÇÃO DE PROPOSTAS ARTÍSTICAS DE ESPETÁCULOS TEATRAIS, MEDIANTE CONCURSO, DESTINADA À COMPOSIÇÃO DA PROGRAMAÇÃO OFICIAL DO FESTIVAL DE TEATRO DE SÃO MATEUS 2026, COM POSTERIOR CONTRATAÇÃO DOS PROPONENTES CLASSIFICADOS PARA REALIZAÇÃO DAS APRESENTAÇÕES NO PERÍODO DE 25 A 28 DE NOVEMBRO DE 2026, NO SÍTIO HISTÓRICO PORTO DE SÃO MATEUSES.",
-   "A ADOÇÃO DO CONCURSO PÚBLICO CULTURAL GARANTE IGUALDADE DE CONDIÇÕES A TODOS OS PARTICIPANTES, MEDIANTE CRITÉRIOS OBJETIVOS DE AVALIAÇÃO PREVIAMENTE ESTABELECIDOS EM EDITAL, ASSEGURANDO JULGAMENTO TÉCNICO, IMPARCIAL E TRANSPARENTE POR COMISSÃO, AFASTANDO",
+   "A Prefeitura de São Mateus (ES) seleciona por concurso espetáculos teatrais para o Festival de Teatro 2026. Os classificados serão contratados para apresentações de 25 a 28 de novembro de 2026 no Sítio Histórico Porto de São Mateus.",
+   "Fora do perfil: O concurso é para espetáculos teatrais, que não estão ligados a jogos, software, tecnologia ou aos serviços de desenvolvimento do perfil. O texto não informa valor nem remuneração, e o aviso está incompleto.",
    "Valor total estimado no PNCP: R$ 98.000,00"
   ],
   "url": "https://pncp.gov.br/app/editais/27167477000112/2027/1",
@@ -217,13 +239,21 @@
   "valor_total": 98000.0,
   "premio": null,
   "salario": null,
-  "tipos": [],
+  "tipos": [
+   "contratação"
+  ],
   "cron": [
    [
     "envio das propostas",
     "2026-11-16",
     "2027-01-15",
     "o"
+   ],
+   [
+    "apresentações no Sítio Histórico Porto de São Mateus",
+    "2026-11-25",
+    "2026-11-28",
+    "as"
    ]
   ],
   "publicado": "2026-11-17",
@@ -231,17 +261,19 @@
   "texto_aviso": "Órgão: MUNICIPIO DE SAO MATEUS (São Mateus-ES).\nObjeto: SELEÇÃO DE PROPOSTAS ARTÍSTICAS DE ESPETÁCULOS TEATRAIS, MEDIANTE CONCURSO, DESTINADA À COMPOSIÇÃO DA PROGRAMAÇÃO OFICIAL DO FESTIVAL DE TEATRO DE SÃO MATEUS 2026, COM POSTERIOR CONTRATAÇÃO DOS PROPONENTES CLASSIFICADOS PARA REALIZAÇÃO DAS APRESENTAÇÕES NO PERÍODO DE 25 A 28 DE NOVEMBRO DE 2026, NO SÍTIO HISTÓRICO PORTO DE SÃO MATEUSES.\nInformações complementares: A ADOÇÃO DO CONCURSO PÚBLICO CULTURAL GARANTE IGUALDADE DE CONDIÇÕES A TODOS OS PARTICIPANTES, MEDIANTE CRITÉRIOS OBJETIVOS DE AVALIAÇÃO PREVIAMENTE ESTABELECIDOS EM EDITAL, ASSEGURANDO JULGAMENTO TÉCNICO, IMPARCIAL E TRANSPARENTE POR COMISSÃO, AFASTANDO",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "76381854000127-1-000138/2026",
   "fonte": "PNCP",
   "orgao": "MUNICIPIO DE CRUZEIRO DO OESTE",
   "esfera": "municipal",
-  "t": "Seleção de Identidade Visual Oficial (Logomarca) para o Hub CDO, com cessão total e gratuita dos direitos patrimoniais de autor ao Município…",
+  "t": "Concurso de logomarca para o Hub CDO em Cruzeiro do Oeste-PR",
   "d": [
-   "Seleção de Identidade Visual Oficial (Logomarca) para o Hub CDO, com cessão total e gratuita dos direitos patrimoniais de autor ao Município.\r\nA proposta deverá ser inédita, original e desenvolvida especificamente para este Concurso, representando valores de inovação, tecnologia, empreendedorismo, sustentabilidade, criatividade, cooperação e futuro.",
-   "Contexto e Necessidade Institucional O Município de Cruzeiro do Oeste/PR está implantando o Hub CDO, um espaço público de inovação destinado a integrar o Poder Público, o setor produtivo, instituições de ensino e a sociedade civil para o fortalecimento do ecossistema local e regional de tecnologia, empreendedorismo e economia criativa. \r\nPara consolidar a identidade institucional desse ambiente e promover seu reconhecimento perante a comunidade e investidores, faz-se estritamente necessária a criação de uma identidade visual oficial (logomarca). Esta marca será aplicada em documentos oficiais, sinalizações físicas, portais, redes sociais e materiais promocionais do Município. \r\nDa Inadequação da Contratação por Preço ou Pregão A criação de uma identidade visual não constitui um serviço comum ou padronizável de mercado. Trata-se de obra de criação intelectual, artística e conceitual. A adoção de critérios de julgamento focados no menor preço (como o Pregão) comprometeria gravemente a qualidade técnica e estética do resultado pretendido, pois submeteria um trabalho predominantemente criativo a uma disputa puramente orçamentária. \r\nEnquadramento Legal da Modalidade CONCURSO (Lei Federal nº 14.133/2021) A escolha da modalidade CONCURSO fundamenta-se estritamente nos seguintes dispositivos da Nova Lei de Licitações e Contratos Administrativos: \r\n•\tArt. 6º, Inciso XXXIX: Define Concurso como a modalidade de licitação destinada à escolha de trabalho técnico, científico ou artístico, cujo critério de julgamento é a melhor técnica ou conteúdo artístico; \r\n•\tArt. 30: Estabelece que o concurso observará as regras e diretrizes fixadas em edital, determinando as condições de apresentação dos trabalhos e os prêmios ou reconhecimentos concedidos; \r\n•\tArt. 35: Preconiza que o julgamento por melhor técnica ou conteúdo artístico considerará exclusivamente a qualidade técnica e estética das propostas apresentadas por Comissão Julgadora qualificada."
+   "Prefeitura de Cruzeiro do Oeste-PR abre concurso para criar a logomarca oficial do Hub CDO, espaço de inovação. Os direitos da obra são cedidos gratuitamente ao Município. Não há premiação ou pagamento informado no texto.",
+   "Fora do perfil: Tema ligado a tecnologia e inovação, mas o concurso não paga nada e exige cessão total e gratuita dos direitos patrimoniais da obra, e o aviso não traz datas nem prêmio."
   ],
   "url": "https://pncp.gov.br/app/editais/76381854000127/2026/138",
   "link_origem": null,
@@ -264,17 +296,19 @@
   "texto_aviso": "Órgão: MUNICIPIO DE CRUZEIRO DO OESTE (Cruzeiro do Oeste-PR).\nObjeto: Seleção de Identidade Visual Oficial (Logomarca) para o Hub CDO, com cessão total e gratuita dos direitos patrimoniais de autor ao Município.\r\nA proposta deverá ser inédita, original e desenvolvida especificamente para este Concurso, representando valores de inovação, tecnologia, empreendedorismo, sustentabilidade, criatividade, cooperação e futuro.\nInformações complementares: Contexto e Necessidade Institucional O Município de Cruzeiro do Oeste/PR está implantando o Hub CDO, um espaço público de inovação destinado a integrar o Poder Público, o setor produtivo, instituições de ensino e a sociedade civil para o fortalecimento do ecossistema local e regional de tecnologia, empreendedorismo e economia criativa. \r\nPara consolidar a identidade institucional desse ambiente e promover seu reconhecimento perante a comunidade e investidores, faz-se estritamente necessária a criação de uma identidade visual oficial (logomarca). Esta marca será aplicada em documentos oficiais, sinalizações físicas, portais, redes sociais e materiais promocionais do Município. \r\nDa Inadequação da Contratação por Preço ou Pregão A criação de uma identidade visual não constitui um serviço comum ou padronizável de mercado. Trata-se de obra de criação intelectual, artística e conceitual. A adoção de critérios de julgamento focados no menor preço (como o Pregão) comprometeria gravemente a qualidade técnica e estética do resultado pretendido, pois submeteria um trabalho predominantemente criativo a uma disputa puramente orçamentária. \r\nEnquadramento Legal da Modalidade CONCURSO (Lei Federal nº 14.133/2021) A escolha da modalidade CONCURSO fundamenta-se estritamente nos seguintes dispositivos da Nova Lei de Licitações e Contratos Administrativos: \r\n•\tArt. 6º, Inciso XXXIX: Define Concurso como a modalidade de licitação destinada à escolha de trabalho técnico, científico ou artístico, cujo critério de julgamento é a melhor técnica ou conteúdo artístico; \r\n•\tArt. 30: Estabelece que o concurso observará as regras e diretrizes fixadas em edital, determinando as condições de apresentação dos trabalhos e os prêmios ou reconhecimentos concedidos; \r\n•\tArt. 35: Preconiza que o julgamento por melhor técnica ou conteúdo artístico considerará exclusivamente a qualidade técnica e estética das propostas apresentadas por Comissão Julgadora qualificada.",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "04053157000136-1-000001/2027",
   "fonte": "PNCP",
   "orgao": "CONSELHO REGIONAL DE BIOLOGIA 3 REGIAO",
   "esfera": "federal",
-  "t": "O presente concurso tem por objeto selecionar 12 fotos buscando estimular a criatividade e o olhar artístico dos participantes, por meio do …",
+  "t": "Concurso fotográfico CRBio-03 “Biologia em Cena” com inscrições até 2027-01-14",
   "d": [
-   "O presente concurso tem por objeto selecionar 12 fotos buscando estimular a criatividade e o olhar artístico dos participantes, por meio do registro fotográfico das 4 grandes áreas de atuação dos Profissionais das Ciências Biológicas (Saúde, Meio Ambiente, Educação e Biotecnologia e Produção Industrial).",
-   "OBJETO: REALIZAÇÃO DO CONCURSO FOTOGRÁFICO DO CRBio-03: “Biologia em Cena: Saúde, Meio Ambiente, Educação e Biotecnologia”.  \n\nFundamentação Legal: art. 28, inciso III da Lei Federal nº 14.133/2021.  \n\nPERIODO DE INSCRIÇÃO: do dia 23 de novembro de 2026 a 14 de janeiro de 2027.  \n\nENDEREÇO ELETRÔNICO: https://forms.gle/m74XPzG1W1vY46X5A \n  \nCRITÉRIO DE JULGAMENTO: MELHOR CONTEÚDO ARTÍSTICO"
+   "O Conselho Regional de Biologia 3ª Região (Porto Alegre-RS) realiza concurso para selecionar 12 fotos das áreas de Saúde, Meio Ambiente, Educação e Biotecnologia. Critério: melhor conteúdo artístico. Inscrições de 23/11/2026 a 14/01/2027. Não há premiação em dinheiro informada.",
+   "Por que interessa: Concurso fotográfico com tema de biologia e arte, ligado à criatividade e ao olhar artístico. Não paga prêmio nem remuneração, mas pode servir para divulgar trabalho artístico e visual."
   ],
   "url": "https://pncp.gov.br/app/editais/04053157000136/2027/1",
   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92663020000012027",
@@ -283,7 +317,9 @@
   "valor_total": 0.0,
   "premio": null,
   "salario": null,
-  "tipos": [],
+  "tipos": [
+   "mostra ou feira"
+  ],
   "cron": [
    [
     "envio das propostas",
@@ -297,16 +333,19 @@
   "texto_aviso": "Órgão: CONSELHO REGIONAL DE BIOLOGIA 3 REGIAO (Porto Alegre-RS).\nObjeto: O presente concurso tem por objeto selecionar 12 fotos buscando estimular a criatividade e o olhar artístico dos participantes, por meio do registro fotográfico das 4 grandes áreas de atuação dos Profissionais das Ciências Biológicas (Saúde, Meio Ambiente, Educação e Biotecnologia e Produção Industrial).\nInformações complementares: OBJETO: REALIZAÇÃO DO CONCURSO FOTOGRÁFICO DO CRBio-03: “Biologia em Cena: Saúde, Meio Ambiente, Educação e Biotecnologia”.  \n\nFundamentação Legal: art. 28, inciso III da Lei Federal nº 14.133/2021.  \n\nPERIODO DE INSCRIÇÃO: do dia 23 de novembro de 2026 a 14 de janeiro de 2027.  \n\nENDEREÇO ELETRÔNICO: https://forms.gle/m74XPzG1W1vY46X5A \n  \nCRITÉRIO DE JULGAMENTO: MELHOR CONTEÚDO ARTÍSTICO",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": true,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "00393272000107-1-000001/2027",
   "fonte": "PNCP",
   "orgao": "CONSELHO FEDERAL DE PSICOLOGIA",
   "esfera": "federal",
-  "t": "O presente Edital tem por objeto definir as diretrizes para participação na IV Edição do Prêmio Profissional Sylvia Leser de Mello: \"Prática…",
+  "t": "IV Prêmio Profissional Sylvia Leser de Mello: Práticas Inovadoras em Psicologia",
   "d": [
-   "O presente Edital tem por objeto definir as diretrizes para participação na IV Edição do Prêmio Profissional Sylvia Leser de Mello: \"Práticas Inovadoras no Exercício da Psicologia\".",
+   "Edital do Conselho Federal de Psicologia que define as regras para participar da IV edição do prêmio para práticas inovadoras no exercício da psicologia. O texto enviado não traz valor, prazos nem detalhes das regras.",
+   "Por que interessa: O tema é inovação, o que pode combinar com um projeto de software ou jogo aplicado à psicologia. O aviso enviado é curto e não informa valor, datas nem regras de participação, então vale ler o edital completo antes de decidir.",
    "Valor total estimado no PNCP: R$ 24.750,00"
   ],
   "url": "https://pncp.gov.br/app/editais/00393272000107/2027/1",
@@ -330,16 +369,19 @@
   "texto_aviso": "Órgão: CONSELHO FEDERAL DE PSICOLOGIA (Brasília-DF).\nObjeto: O presente Edital tem por objeto definir as diretrizes para participação na IV Edição do Prêmio Profissional Sylvia Leser de Mello: \"Práticas Inovadoras no Exercício da Psicologia\".\nInformações complementares: ",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": true,
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "17316563000196-1-000004/2027",
   "fonte": "PNCP",
   "orgao": "BELO HORIZONTE CAMARA MUNICIPAL",
   "esfera": "municipal",
-  "t": "1º Concurso Cultural “O Homem e a Montanha”",
+  "t": "1º Concurso Cultural “O Homem e a Montanha” – Câmara Municipal de Belo Horizonte",
   "d": [
-   "As inscrições deverão ser realizadas por meio do link disponibilizado no edital e no Portal da CMBH. O andamento do concurso também deverá ser acompanhado por meio do Portal da CMBH e do Diário Oficial do Município de BH.",
+   "Concurso cultural da Câmara Municipal de Belo Horizonte, “O Homem e a Montanha”. Inscrições pelo link do edital e Portal da CMBH. Acompanhamento pelo Portal da CMBH e Diário Oficial do Município.",
+   "Fora do perfil: O aviso não cita jogos, software, tecnologia, educação, SENAI nem contratação; é um concurso cultural sem remuneração informada e sem datas no texto.",
    "Valor total estimado no PNCP: R$ 12.400,00"
   ],
   "url": "https://pncp.gov.br/app/editais/17316563000196/2027/4",
@@ -363,6 +405,8 @@
   "texto_aviso": "Órgão: BELO HORIZONTE CAMARA MUNICIPAL (Belo Horizonte-MG).\nObjeto: 1º Concurso Cultural “O Homem e a Montanha”\nInformações complementares: As inscrições deverão ser realizadas por meio do link disponibilizado no edital e no Portal da CMBH. O andamento do concurso também deverá ser acompanhado por meio do Portal da CMBH e do Diário Oficial do Município de BH.",
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026)."
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5"
  }
 ]
