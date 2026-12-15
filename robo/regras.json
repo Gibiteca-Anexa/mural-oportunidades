@@ -1,0 +1,11 @@
+{
+ "_explicacao": "Itens do PNCP cujo aviso contém uma destas palavras não entram no mural. Eles ficam guardados em dados/fora-do-filtro.json para conferência.",
+ "excluir": [
+  "contrato de gestao",
+  "organizacao social",
+  "organizacoes sociais",
+  "qualificacao como os",
+  "termo de colaboracao",
+  "chamamento publico para selecao de osc"
+ ]
+}

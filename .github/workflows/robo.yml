@@ -1,0 +1,63 @@
+name: Robô do mural
+# Todo dia às 6h (horário de Brasília) coleta o PNCP, grava dados/ e publica o site.
+on:
+  schedule:
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+    inputs:
+      usar_ia:
+        description: "Usar a IA nesta rodada? (sim/nao) Gasta créditos da API."
+        default: "nao"
+  push:
+    branches: ["claude/**"]
+    paths: ["robo/**", "site/**", ".github/workflows/robo.yml"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: robo-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q anthropic
+      - name: Coletar e classificar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Rodada manual: vale a escolha do botão. Rodada diária: vale a variável IA_DIARIA do repositório.
+          USAR_IA: ${{ github.event_name == 'workflow_dispatch' && inputs.usar_ia || vars.IA_DIARIA || 'nao' }}
+          MAX_IA: ${{ vars.MAX_IA || '40' }}
+        run: python robo/coletar.py
+      - name: Guardar os dados no repositório
+        run: |
+          git config user.name "robo-do-mural"
+          git config user.email "robo-do-mural@users.noreply.github.com"
+          git add dados/
+          git diff --cached --quiet || git commit -m "Coleta de $(TZ=America/Sao_Paulo date +%d/%m/%Y)"
+          git push
+      - name: Montar o site
+        run: |
+          mkdir -p _site/dados
+          cp site/* _site/
+          cp dados/itens.json dados/coleta.json _site/dados/
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          path: _site
+  publicar:
+    if: github.ref == 'refs/heads/main'
+    needs: coletar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
