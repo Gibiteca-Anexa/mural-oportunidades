@@ -1,0 +1,24 @@
+name: Teste PNCP
+# Teste do planejamento: o GitHub Actions consegue ler a API do PNCP?
+on:
+  workflow_dispatch:
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consultar concursos com proposta aberta no PNCP
+        run: |
+          URL="https://pncp.gov.br/api/consulta/v1/contratacoes/proposta?dataFinal=20270630&codigoModalidadeContratacao=3&pagina=1&tamanhoPagina=50"
+          code=$(curl -sS -o resposta.json -w '%{http_code}' "$URL")
+          echo "HTTP $code"
+          test "$code" = "200"
+          python3 - <<'PY'
+          import json
+          d = json.load(open("resposta.json"))
+          itens = d.get("data", [])
+          print(f"Itens recebidos: {len(itens)} (total informado: {d.get('totalRegistros')})")
+          for c in itens[:10]:
+              o = c.get("orgaoEntidade", {}).get("razaoSocial", "")
+              u = c.get("unidadeOrgao", {})
+              print(f"- {u.get('municipioNome','')}/{u.get('ufSigla','')} | {o} | {(c.get('objetoCompra') or '')[:90]}")
+          PY
