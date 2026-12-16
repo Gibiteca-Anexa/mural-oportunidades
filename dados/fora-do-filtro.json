@@ -5,5 +5,145 @@
   "url": "https://pncp.gov.br/app/editais/46523015000135/2026/496",
   "palavra": "contrato de gestao",
   "em": "2026-12-15T17:52"
+ },
+ "09420282000150-1-000021/2026": {
+  "t": "I Prêmio Colibri Cearense de Comunicação (CRECI-CE, Concurso nº 01/2026)",
+  "cid": "Fortaleza-CE",
+  "url": "https://pncp.gov.br/app/editais/09420282000150/2026/21",
+  "palavra": "jornalistico",
+  "em": "2026-12-16T15:19",
+  "item": {
+   "id": "09420282000150-1-000021/2026",
+   "fonte": "PNCP",
+   "orgao": "CONSELHO REG DE CORRETORES DE IMOVEIS 15 REGIAO",
+   "esfera": "federal",
+   "t": "I Prêmio Colibri Cearense de Comunicação (CRECI-CE, Concurso nº 01/2026)",
+   "d": [
+    "Concurso do CRECI 15ª Região (Fortaleza-CE) que premia trabalhos jornalísticos, culturais e artísticos sobre o corretor de imóveis, a tecnologia no mercado imobiliário e a atuação do CRECI Ceará. O texto não informa valor nem datas.",
+    "Por que interessa: Um dos três temas é a tecnologia que facilita o trabalho no mercado imobiliário, o que tem relação com software e inovação. Porém, o prêmio é para trabalhos jornalísticos, culturais e artísticos, sem valor nem datas escritas no aviso.",
+    "Valor total estimado no PNCP: R$ 34.200,00"
+   ],
+   "url": "https://pncp.gov.br/app/editais/09420282000150/2026/21",
+   "link_origem": "contratosgov.com.br/Transparencia/DetalhesContratacao?hsCliente=CRECI-CE&p_idContratacao=2580",
+   "cid": "Fortaleza-CE",
+   "km": 2070,
+   "valor_total": 34200.0,
+   "premio": 34200,
+   "salario": null,
+   "tipos": [],
+   "cron": [
+    [
+     "envio das propostas",
+     "2026-08-20",
+     "2027-01-04",
+     "o"
+    ]
+   ],
+   "publicado": "2026-07-03",
+   "pncp_atualizado": "2026-12-03T10:32:32",
+   "texto_aviso": "Órgão: CONSELHO REG DE CORRETORES DE IMOVEIS 15 REGIAO (Fortaleza-CE).\nObjeto: Seleção e premiação de trabalhos jornalísticos, culturais e artisticos que contribuam para a valorização do mercado imobiliário e a atuação dos corretores de imóveis com os temas: a importância do profissional corretor de imóveis na segurança das transações imobiliárias para realizar o sonho dos brasileiros; a tecnologia que facilita o trabalho dos profissionais do mercado imobiliário; e o CRECI Ceará em defesa da sociedade, a fim de realizar o I Prêmio Colibri Cearense de Comunicação.\nInformações complementares: CONCURSO Nº 01/2026",
+   "entrou": "2026-12-15T17:52",
+   "atualizado": "2026-12-15T17:52",
+   "upd": "Item novo no mural (coleta de 15/12/2026).",
+   "interessa": true,
+   "ia": "claude-haiku-5-5",
+   "valor_e_total": true
+  }
+ },
+ "06928790000156-1-000051/2026": {
+  "t": "8º Prêmio do MPCE de Jornalismo",
+  "cid": "Fortaleza-CE",
+  "url": "https://pncp.gov.br/app/editais/06928790000156/2026/51",
+  "palavra": "jornalismo",
+  "em": "2026-12-16T15:19",
+  "item": {
+   "id": "06928790000156-1-000051/2026",
+   "fonte": "PNCP",
+   "orgao": "MINISTERIO PUBLICO DO ESTADO DO CEARA",
+   "esfera": "estadual",
+   "t": "8º Prêmio do MPCE de Jornalismo",
+   "d": [
+    "O Ministério Público do Ceará seleciona trabalhos jornalísticos sobre Ministério Público e transformação social: justiça, direitos e cidadania. Inscrições somente por formulário eletrônico no site do MPCE. O texto não informa valor do prêmio nem datas.",
+    "Fora do perfil: O prêmio é voltado a trabalhos jornalísticos, sem relação com jogos, software, tecnologia, educação, SENAI ou contratação de serviços. Também não informa valor nem datas.",
+    "Valor total estimado no PNCP: R$ 76.000,00"
+   ],
+   "url": "https://pncp.gov.br/app/editais/06928790000156/2026/51",
+   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92648420002032026",
+   "cid": "Fortaleza-CE",
+   "km": 2070,
+   "valor_total": 76000.0,
+   "premio": 76000,
+   "salario": null,
+   "tipos": [],
+   "cron": [
+    [
+     "envio das propostas",
+     "2026-10-29",
+     "2026-12-22",
+     "o"
+    ]
+   ],
+   "publicado": "2026-08-13",
+   "pncp_atualizado": "2026-10-29T12:36:08",
+   "texto_aviso": "Órgão: MINISTERIO PUBLICO DO ESTADO DO CEARA (Fortaleza-CE).\nObjeto: Seleção e premiação de trabalhos jornalísticos que abordem o tema “Ministério Público e Transformação Social: Justiça, Direitos e Cidadania”, visando à realização do 8º Prêmio do MPCE de Jornalismo.\nInformações complementares: As inscrições do Prêmio MPCE de Jornalismo serão feitas exclusivamente por meio de formulário eletrônico, que pode ser acessado pelo endereço: http://www.mpce.mp.br/comunicacao/premiojornalismo/ .",
+   "entrou": "2026-12-15T17:52",
+   "atualizado": "2026-12-15T17:52",
+   "upd": "Item novo no mural (coleta de 15/12/2026).",
+   "interessa": false,
+   "ia": "claude-haiku-5-5",
+   "valor_e_total": true
+  }
+ },
+ "27167477000112-1-000001/2027": {
+  "t": "Concurso de propostas de espetáculos teatrais para o Festival de Teatro de São Mateus 2026",
+  "cid": "São Mateus-ES",
+  "url": "https://pncp.gov.br/app/editais/27167477000112/2027/1",
+  "palavra": "espetaculos teatrais",
+  "em": "2026-12-16T15:19",
+  "item": {
+   "id": "27167477000112-1-000001/2027",
+   "fonte": "PNCP",
+   "orgao": "MUNICIPIO DE SAO MATEUS",
+   "esfera": "municipal",
+   "t": "Concurso de propostas de espetáculos teatrais para o Festival de Teatro de São Mateus 2026",
+   "d": [
+    "A Prefeitura de São Mateus (ES) seleciona por concurso espetáculos teatrais para o Festival de Teatro 2026. Os classificados serão contratados para apresentações de 25 a 28 de novembro de 2026 no Sítio Histórico Porto de São Mateus.",
+    "Fora do perfil: O concurso é para espetáculos teatrais, que não estão ligados a jogos, software, tecnologia ou aos serviços de desenvolvimento do perfil. O texto não informa valor nem remuneração, e o aviso está incompleto.",
+    "Valor total estimado no PNCP: R$ 98.000,00"
+   ],
+   "url": "https://pncp.gov.br/app/editais/27167477000112/2027/1",
+   "link_origem": "",
+   "cid": "São Mateus-ES",
+   "km": 1170,
+   "valor_total": 98000.0,
+   "premio": 98000,
+   "salario": null,
+   "tipos": [
+    "contratação"
+   ],
+   "cron": [
+    [
+     "envio das propostas",
+     "2026-11-16",
+     "2027-01-15",
+     "o"
+    ],
+    [
+     "apresentações no Sítio Histórico Porto de São Mateus",
+     "2026-11-25",
+     "2026-11-28",
+     "as"
+    ]
+   ],
+   "publicado": "2026-11-17",
+   "pncp_atualizado": "2026-11-17T18:51:58",
+   "texto_aviso": "Órgão: MUNICIPIO DE SAO MATEUS (São Mateus-ES).\nObjeto: SELEÇÃO DE PROPOSTAS ARTÍSTICAS DE ESPETÁCULOS TEATRAIS, MEDIANTE CONCURSO, DESTINADA À COMPOSIÇÃO DA PROGRAMAÇÃO OFICIAL DO FESTIVAL DE TEATRO DE SÃO MATEUS 2026, COM POSTERIOR CONTRATAÇÃO DOS PROPONENTES CLASSIFICADOS PARA REALIZAÇÃO DAS APRESENTAÇÕES NO PERÍODO DE 25 A 28 DE NOVEMBRO DE 2026, NO SÍTIO HISTÓRICO PORTO DE SÃO MATEUSES.\nInformações complementares: A ADOÇÃO DO CONCURSO PÚBLICO CULTURAL GARANTE IGUALDADE DE CONDIÇÕES A TODOS OS PARTICIPANTES, MEDIANTE CRITÉRIOS OBJETIVOS DE AVALIAÇÃO PREVIAMENTE ESTABELECIDOS EM EDITAL, ASSEGURANDO JULGAMENTO TÉCNICO, IMPARCIAL E TRANSPARENTE POR COMISSÃO, AFASTANDO",
+   "entrou": "2026-12-15T17:52",
+   "atualizado": "2026-12-15T17:52",
+   "upd": "Item novo no mural (coleta de 15/12/2026).",
+   "interessa": false,
+   "ia": "claude-haiku-5-5",
+   "valor_e_total": true
+  }
  }
 }
