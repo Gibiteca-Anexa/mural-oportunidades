@@ -180,7 +180,7 @@ const items=raw.map(r=>{const cron=(r.cron||[]).map(([n,a,b,g])=>[n,ISO(a)||ISO(
  if(!cron.length)cron.push(['publicação',ISO(r.publicado)||today,null,'a']);
  return {id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||''}});
 const hint=document.querySelector('.hint');if(hint&&coleta.coleta)hint.firstChild.textContent=`Coleta automática do PNCP (concursos com inscrição aberta) em ${coleta.coleta.slice(8,10)}/${coleta.coleta.slice(5,7)}/${coleta.coleta.slice(0,4)}, ${coleta.coleta.slice(11)}. Distâncias em linha reta a partir de Rio Verde. Suas marcações ficam só neste navegador. `;
-const F=['st','premio','salario','_v','tipos','cid','km','dec','fonte'];
+const F=['mot','st','premio','salario','_v','tipos','cid','km','dec','fonte'];
 let visto={};try{visto=JSON.parse(localStorage.getItem('mural-visto')||'{}')}catch(e){}
 const MANUAL='Notificação marcada por você.';
 for(const it of items){const v=visto[it.id];if(v==='manual')it.upd=MANUAL;else if(v&&v===it.atualizado)it.upd=''} // o "!" volta quando o robô registra novidade
@@ -215,8 +215,9 @@ function pop(it,f){if(!pick||pick.id!==it.id||pick.f!==f)return '';const F=FAM.f
  const nt=f==='Status'?`<div class="pn"><button class="chip" aria-pressed="${!!it.upd}" data-pf="Atualização" data-pv="upd">${quest(22)}<span class="ci">notificação</span></button></div>`:'';
  const lg=f==='Lugar'?`<label class="pv">cidade <input type="text" data-cid="${it.id}" value="${it.cid}" style="width:170px"></label><label class="pv">distância (km) <input type="number" min="0" step="10" data-km="${it.id}" value="${it.km??''}" placeholder="online"></label>`:'';
  const val=f==='Dinheiro'&&(it.premio||it.salario)?`<label class="pv">valor (R$) <input type="number" min="0" step="100" data-money="${it.id}" value="${it.premio||it.salario}"></label>`:'';
+ const mt=f==='Status'&&it.st==='descartado'?`<div class="pn mot"><label class="pv" style="display:block">motivo do descarte<br><input type="text" data-mot="${it.id}" value="${(it.mot||'').replace(/"/g,'&quot;')}" placeholder="ex.: trabalhos jornalísticos, espetáculos teatrais" style="width:270px"></label><button class="chip" type="button" style="opacity:1;border-color:#1d1d1b;margin-top:6px" data-copiar="${it.id}" title="Copia os motivos de todos os itens descartados, para colar na conversa de instruções de busca">copiar motivos</button><span class="ci" style="display:block;font:11px Inter;color:#666;margin-top:4px">O botão copia os motivos de todos os descartados. Cole na conversa "Instruções de busca".</span></div>`:'';
  const hint=f==='Tipo'?'pode marcar vários':f==='Sua decisão'?'clique de novo para tirar':'escolha uma';
- return `<div class="pop${up}" role="dialog" aria-label="${f}"><div class="ph"><b>${f}</b><span>${hint}</span><button class="px" data-pclose="1" aria-label="fechar">×</button></div><div class="pc">${F[2].map(([v,l,c])=>`<button class="chip" aria-pressed="${cur.includes(v)}" data-pf="${f}" data-pv="${v}">${ico(f,v,l,c)}</button>`).join('')}</div>${nt}${val}${lg}</div>`}
+ return `<div class="pop${up}" role="dialog" aria-label="${f}"><div class="ph"><b>${f}</b><span>${hint}</span><button class="px" data-pclose="1" aria-label="fechar">×</button></div><div class="pc">${F[2].map(([v,l,c])=>`<button class="chip" aria-pressed="${cur.includes(v)}" data-pf="${f}" data-pv="${v}">${ico(f,v,l,c)}</button>`).join('')}</div>${nt}${mt}${val}${lg}</div>`}
 function card(it){
  const nx=next(it);
  const dd=nx?`<span class="dd"><b>${nx.dd===0?'hoje':nx.dd+(nx.dd===1?' dia':' dias')}</b>${nx.dd===0?(nx.b?'último dia d'+nx.g+' ':'')+nx.n:(nx.b?'para o fim d'+nx.g+' ':'para '+nx.g+' ')+nx.n}</span>`:'<span class="dd"><b>encerrado</b></span>';
@@ -316,10 +317,15 @@ famEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retu
   }else off.add(k);keep()}
  render()});
 function act(e){
- if(e.target.closest('[data-money],[data-cid],[data-km]'))return;
+ if(e.target.closest('[data-money],[data-cid],[data-km],[data-mot]'))return;
  const dz=e.target.closest('[data-dec]');if(dz){const it=items.find(i=>i.id===dz.dataset.dec);it.dec=it.dec===''||!it.dec?'fav':it.dec==='fav'?'sem':'';save();pick=null;render();return} // zona 9: alterna sem marca > favorito > sem chance
  if(e.target.closest('[data-pclose]')){pick=null;render();return}
- const pb=e.target.closest('[data-pf]');if(pb){const it=items.find(i=>i.id===pick.id);setTag(it,pb.dataset.pf,pb.dataset.pv);if(pb.dataset.pf!=='Tipo')pick=null;render();return}
+ const cp=e.target.closest('[data-copiar]');if(cp){const inp=document.querySelector(`[data-mot="${CSS.escape(cp.dataset.copiar)}"]`);if(inp){const it=items.find(i=>i.id===cp.dataset.copiar);it.mot=inp.value.trim();save()}
+  const ds=items.filter(i=>i.st==='descartado'&&i.mot);if(!ds.length){inp&&inp.focus();return}
+  const txt='Motivos de descarte do mural:\n'+ds.map(i=>`- ${i.mot} (item: ${i.t} | ${i.url})`).join('\n');
+  const ok=()=>{cp.textContent='copiado!';setTimeout(()=>cp.textContent='copiar motivos',2500)};
+  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(ok,()=>{window.prompt('Copie o texto abaixo:',txt)});return}
+ const pb=e.target.closest('[data-pf]');if(pb){const it=items.find(i=>i.id===pick.id);setTag(it,pb.dataset.pf,pb.dataset.pv);if(pb.dataset.pf!=='Tipo'&&pb.dataset.pv!=='descartado')pick=null;render();return}
  if(e.target.closest('.pop'))return;
  const q=e.target.closest('[data-q]');if(q){const it=items.find(i=>i.id===q.dataset.q);if(it){it.upd='';save();render()}return} // clicar no "!" marca como visto, mesmo com o item aberto
  const z=e.target.closest('[data-z]');if(z){const art=z.closest('.item');const id=art.dataset.id,f=z.dataset.z;pick=(pick&&pick.id===id&&pick.f===f)?null:{id,f};render();return}
@@ -332,7 +338,7 @@ function act(e){
  const art=e.target.closest('.item');if(!art)return;const it=items.find(i=>i.id===art.dataset.id);
 }
 list.addEventListener('click',act);
-list.addEventListener('change',e=>{const c=e.target.closest('[data-cid],[data-km]');if(c){const it=items.find(i=>i.id===(c.dataset.cid||c.dataset.km));if(c.dataset.cid!==undefined){const v=c.value.trim();if(v)it.cid=v}else{it.km=c.value===''?null:Math.max(0,Math.round(+c.value))}save();render();return}
+list.addEventListener('change',e=>{const mo=e.target.closest('[data-mot]');if(mo){const it=items.find(i=>i.id===mo.dataset.mot);it.mot=mo.value.trim();save();return}const c=e.target.closest('[data-cid],[data-km]');if(c){const it=items.find(i=>i.id===(c.dataset.cid||c.dataset.km));if(c.dataset.cid!==undefined){const v=c.value.trim();if(v)it.cid=v}else{it.km=c.value===''?null:Math.max(0,Math.round(+c.value))}save();render();return}
  const m=e.target.closest('[data-money]');if(!m)return;const it=items.find(i=>i.id===m.dataset.money);const v=Math.max(0,Math.round(+m.value||0));if(it.premio)it.premio=v;else if(it.salario)it.salario=v;save();render()});
 list.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))act(e)});
 render();

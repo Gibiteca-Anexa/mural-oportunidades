@@ -90,9 +90,9 @@ def montar(c):
     }
 
 
-def fora_do_filtro(item, regras):
+def fora_do_filtro(item, palavras):
     txt = sem_acento(item["texto_aviso"])
-    for p in regras["excluir"]:
+    for p in palavras:
         if sem_acento(p) in txt:
             return p
     return None
@@ -200,13 +200,25 @@ def main():
     fora = json.load(open(ARQ_FORA, encoding="utf-8")) if os.path.exists(ARQ_FORA) else {}
     agora = HOJE.strftime("%Y-%m-%dT%H:%M")
     novos = atualizados = filtrados = 0
+    seus = regras["excluir"]
+    # palavra tirada das regras: o item volta ao mural com tudo que já tinha
+    for k in [k for k, v in fora.items() if v.get("item") and not fora_do_filtro(v["item"], seus)]:
+        antigos[k] = fora.pop(k)["item"]
+        print(f"Voltou ao mural: {antigos[k]['t'][:70]}")
+    # palavra nova nas regras: tira do mural os itens que já estavam lá
+    for k in list(antigos):
+        p = fora_do_filtro(antigos[k], seus)
+        if p:
+            it = antigos.pop(k)
+            fora[k] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": p, "em": agora, "item": it}
+            filtrados += 1
     for c in coletar_pncp():
         it = montar(c)
         if it["id"] in fora:
             continue
-        motivo = fora_do_filtro(it, regras)
+        motivo = fora_do_filtro(it, seus)
         if motivo:
-            fora[it["id"]] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": motivo, "em": agora}
+            fora[it["id"]] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": motivo, "em": agora, "item": it}
             filtrados += 1
             continue
         velho = antigos.get(it["id"])
