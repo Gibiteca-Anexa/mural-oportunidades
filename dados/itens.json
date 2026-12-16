@@ -15,7 +15,7 @@
   "cid": "Ponte Nova-MG",
   "km": 890,
   "valor_total": 263331.32,
-  "premio": null,
+  "premio": 263331,
   "salario": null,
   "tipos": [],
   "cron": [
@@ -33,7 +33,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true
  },
  {
   "id": "09420282000150-1-000021/2026",
@@ -51,7 +52,7 @@
   "cid": "Fortaleza-CE",
   "km": 2070,
   "valor_total": 34200.0,
-  "premio": null,
+  "premio": 34200,
   "salario": null,
   "tipos": [],
   "cron": [
@@ -69,7 +70,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": true,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true
  },
  {
   "id": "06928790000156-1-000051/2026",
@@ -87,7 +89,7 @@
   "cid": "Fortaleza-CE",
   "km": 2070,
   "valor_total": 76000.0,
-  "premio": null,
+  "premio": 76000,
   "salario": null,
   "tipos": [],
   "cron": [
@@ -105,7 +107,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true
  },
  {
   "id": "76282656000106-1-000771/2026",
@@ -123,7 +126,7 @@
   "cid": "Maringá-PR",
   "km": 630,
   "valor_total": 1811169.66,
-  "premio": null,
+  "premio": 1811170,
   "salario": null,
   "tipos": [
    "contratação"
@@ -143,7 +146,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true
  },
  {
   "id": "07074697000194-1-000028/2026",
@@ -161,7 +165,7 @@
   "cid": "Manaus-AM",
   "km": 1910,
   "valor_total": 850000.0,
-  "premio": null,
+  "premio": 850000,
   "salario": null,
   "tipos": [
    "fomento"
@@ -181,7 +185,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true
  },
  {
   "id": "83102806000118-1-000179/2026",
@@ -199,7 +204,7 @@
   "cid": "Rio dos Cedros-SC",
   "km": 1010,
   "valor_total": 6000.0,
-  "premio": null,
+  "premio": 6000,
   "salario": null,
   "tipos": [
    "fomento"
@@ -219,7 +224,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true
  },
  {
   "id": "27167477000112-1-000001/2027",
@@ -237,7 +243,7 @@
   "cid": "São Mateus-ES",
   "km": 1170,
   "valor_total": 98000.0,
-  "premio": null,
+  "premio": 98000,
   "salario": null,
   "tipos": [
    "contratação"
@@ -263,7 +269,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true
  },
  {
   "id": "76381854000127-1-000138/2026",
@@ -353,7 +360,7 @@
   "cid": "Brasília-DF",
   "km": 390,
   "valor_total": 24750.0,
-  "premio": null,
+  "premio": 24750,
   "salario": null,
   "tipos": [],
   "cron": [
@@ -371,7 +378,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": true,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true
  },
  {
   "id": "17316563000196-1-000004/2027",
@@ -389,7 +397,7 @@
   "cid": "Belo Horizonte-MG",
   "km": 770,
   "valor_total": 12400.0,
-  "premio": null,
+  "premio": 12400,
   "salario": null,
   "tipos": [],
   "cron": [
@@ -407,6 +415,7 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true
  }
 ]
