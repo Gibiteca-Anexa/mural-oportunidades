@@ -90,12 +90,36 @@ def montar(c):
     }
 
 
-def fora_do_filtro(item, regras):
+def fora_do_filtro(item, palavras):
     txt = sem_acento(item["texto_aviso"])
-    for p in regras["excluir"]:
+    for p in palavras:
         if sem_acento(p) in txt:
             return p
     return None
+
+
+def motivos_de_descarte():
+    """Motivos que ele digitou no mural e confirmou no GitHub: cada anotação aberta com título
+    "Descarte: ..." vira palavras de exclusão (separadas por vírgula). Fechar a anotação desfaz."""
+    repo, token = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if not repo or not token:
+        return []
+    palavras, pagina = [], 1
+    while True:
+        req = urllib.request.Request(
+            f"https://api.github.com/repos/{repo}/issues?state=open&per_page=100&page={pagina}",
+            headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            lote = json.loads(r.read())
+        for i in lote:
+            t = i.get("title", "")
+            if "pull_request" not in i and sem_acento(t).startswith("descarte:"):
+                palavras += [p.strip(" .\"'") for p in re.split(r"[,;\n]", t.split(":", 1)[1]) if len(p.strip()) >= 4]
+        if len(lote) < 100:
+            break
+        pagina += 1
+    print(f"Motivos de descarte ativos: {palavras or 'nenhum'}")
+    return palavras
 
 
 # ---------------- IA (Claude Haiku, em lote) ----------------
@@ -200,13 +224,27 @@ def main():
     fora = json.load(open(ARQ_FORA, encoding="utf-8")) if os.path.exists(ARQ_FORA) else {}
     agora = HOJE.strftime("%Y-%m-%dT%H:%M")
     novos = atualizados = filtrados = 0
+    seus = motivos_de_descarte()
+    # motivo desfeito (anotação fechada): o item volta ao mural com tudo que já tinha
+    for k in [k for k, v in fora.items() if v.get("item") and not fora_do_filtro(v["item"], seus)]:
+        antigos[k] = fora.pop(k)["item"]
+        print(f"Voltou ao mural: {antigos[k]['t'][:70]}")
+    # motivo novo: tira do mural os itens que já estavam lá
+    for k in list(antigos):
+        p = fora_do_filtro(antigos[k], seus)
+        if p:
+            it = antigos.pop(k)
+            fora[k] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": p, "origem": "seu descarte", "em": agora, "item": it}
+            filtrados += 1
     for c in coletar_pncp():
         it = montar(c)
         if it["id"] in fora:
             continue
-        motivo = fora_do_filtro(it, regras)
+        motivo = fora_do_filtro(it, regras["excluir"] + seus)
         if motivo:
             fora[it["id"]] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": motivo, "em": agora}
+            if motivo in seus:
+                fora[it["id"]].update(origem="seu descarte", item=it)
             filtrados += 1
             continue
         velho = antigos.get(it["id"])
