@@ -181,6 +181,7 @@ const items=raw.map(r=>{const cron=(r.cron||[]).map(([n,a,b,g])=>[n,ISO(a)||ISO(
  if(!cron.length)cron.push(['publicação',ISO(r.publicado)||today,null,'a']);
  return {id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,resLocal:r.local_residencia||''}});
 const hint=document.querySelector('.hint');if(hint&&coleta.coleta)hint.firstChild.textContent=`Coleta automática do PNCP (concursos com inscrição aberta) em ${coleta.coleta.slice(8,10)}/${coleta.coleta.slice(5,7)}/${coleta.coleta.slice(0,4)}, ${coleta.coleta.slice(11)}. Distâncias em linha reta a partir de Rio Verde. Suas marcações ficam só neste navegador. `;
+if(hint&&coleta.erro){const w=document.createElement('b');w.style.color='#ffd23f';w.textContent=coleta.erro+' ';hint.prepend(w)}
 const F=['res','mot','st','premio','salario','_v','tipos','cid','km','dec','fonte'];
 let visto={};try{visto=JSON.parse(localStorage.getItem('mural-visto')||'{}')}catch(e){}
 const MANUAL='Notificação marcada por você.';
