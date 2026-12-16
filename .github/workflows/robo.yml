@@ -13,7 +13,6 @@ on:
     paths: ["robo/**", "site/**", ".github/workflows/robo.yml"]
 permissions:
   contents: write
-  issues: read
   pages: write
   id-token: write
 concurrency:
@@ -32,7 +31,6 @@ jobs:
       - name: Coletar e classificar
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          GITHUB_TOKEN: ${{ github.token }}
           # Rodada manual: vale a escolha do botão. Rodada diária: IA ligada (decisão de 15/12/2026); para desligar, crie a variável IA_DIARIA=nao.
           USAR_IA: ${{ github.event_name == 'schedule' && (vars.IA_DIARIA || 'sim') || inputs.usar_ia || 'nao' }}
           MAX_IA: ${{ vars.MAX_IA || '40' }}

@@ -215,7 +215,7 @@ function pop(it,f){if(!pick||pick.id!==it.id||pick.f!==f)return '';const F=FAM.f
  const nt=f==='Status'?`<div class="pn"><button class="chip" aria-pressed="${!!it.upd}" data-pf="Atualização" data-pv="upd">${quest(22)}<span class="ci">notificação</span></button></div>`:'';
  const lg=f==='Lugar'?`<label class="pv">cidade <input type="text" data-cid="${it.id}" value="${it.cid}" style="width:170px"></label><label class="pv">distância (km) <input type="number" min="0" step="10" data-km="${it.id}" value="${it.km??''}" placeholder="online"></label>`:'';
  const val=f==='Dinheiro'&&(it.premio||it.salario)?`<label class="pv">valor (R$) <input type="number" min="0" step="100" data-money="${it.id}" value="${it.premio||it.salario}"></label>`:'';
- const mt=f==='Status'&&it.st==='descartado'?`<div class="pn mot"><label class="pv" style="display:block">motivo do descarte<br><input type="text" data-mot="${it.id}" value="${(it.mot||'').replace(/"/g,'&quot;')}" placeholder="ex.: trabalhos jornalísticos, espetáculos teatrais" style="width:270px"></label><button class="chip" type="button" style="opacity:1;border-color:#1d1d1b;margin-top:6px" data-ensinar="${it.id}" title="Abre o GitHub; ao confirmar, o robô esconde itens com essas palavras a partir da próxima coleta">ensinar o robô</button><span class="ci" style="display:block;font:11px Inter;color:#666;margin-top:4px">Separe por vírgula. Para desfazer, feche a anotação no GitHub.</span></div>`:'';
+ const mt=f==='Status'&&it.st==='descartado'?`<div class="pn mot"><label class="pv" style="display:block">motivo do descarte<br><input type="text" data-mot="${it.id}" value="${(it.mot||'').replace(/"/g,'&quot;')}" placeholder="ex.: trabalhos jornalísticos, espetáculos teatrais" style="width:270px"></label><button class="chip" type="button" style="opacity:1;border-color:#1d1d1b;margin-top:6px" data-copiar="${it.id}" title="Copia os motivos de todos os itens descartados, para colar na conversa de instruções de busca">copiar motivos</button><span class="ci" style="display:block;font:11px Inter;color:#666;margin-top:4px">O botão copia os motivos de todos os descartados. Cole na conversa "Instruções de busca".</span></div>`:'';
  const hint=f==='Tipo'?'pode marcar vários':f==='Sua decisão'?'clique de novo para tirar':'escolha uma';
  return `<div class="pop${up}" role="dialog" aria-label="${f}"><div class="ph"><b>${f}</b><span>${hint}</span><button class="px" data-pclose="1" aria-label="fechar">×</button></div><div class="pc">${F[2].map(([v,l,c])=>`<button class="chip" aria-pressed="${cur.includes(v)}" data-pf="${f}" data-pv="${v}">${ico(f,v,l,c)}</button>`).join('')}</div>${nt}${mt}${val}${lg}</div>`}
 function card(it){
@@ -320,10 +320,11 @@ function act(e){
  if(e.target.closest('[data-money],[data-cid],[data-km],[data-mot]'))return;
  const dz=e.target.closest('[data-dec]');if(dz){const it=items.find(i=>i.id===dz.dataset.dec);it.dec=it.dec===''||!it.dec?'fav':it.dec==='fav'?'sem':'';save();pick=null;render();return} // zona 9: alterna sem marca > favorito > sem chance
  if(e.target.closest('[data-pclose]')){pick=null;render();return}
- const en=e.target.closest('[data-ensinar]');if(en){const it=items.find(i=>i.id===en.dataset.ensinar);const inp=document.querySelector(`[data-mot="${CSS.escape(it.id)}"]`);const m=(inp?inp.value:it.mot||'').trim();
-  if(!m){inp&&inp.focus();return}it.mot=m;save();
-  const body=`Motivo digitado no mural ao descartar o item:\n\n- ${it.t}\n- ${it.url}\n\nO robô esconde os itens do PNCP cujo aviso tem alguma destas palavras (separadas por vírgula no título). Para desfazer, feche esta anotação.`;
-  window.open('https://github.com/Gibiteca-Anexa/mural-oportunidades/issues/new?'+new URLSearchParams({title:'Descarte: '+m,body}),'_blank','noopener');return}
+ const cp=e.target.closest('[data-copiar]');if(cp){const inp=document.querySelector(`[data-mot="${CSS.escape(cp.dataset.copiar)}"]`);if(inp){const it=items.find(i=>i.id===cp.dataset.copiar);it.mot=inp.value.trim();save()}
+  const ds=items.filter(i=>i.st==='descartado'&&i.mot);if(!ds.length){inp&&inp.focus();return}
+  const txt='Motivos de descarte do mural:\n'+ds.map(i=>`- ${i.mot} (item: ${i.t} | ${i.url})`).join('\n');
+  const ok=()=>{cp.textContent='copiado!';setTimeout(()=>cp.textContent='copiar motivos',2500)};
+  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(ok,()=>{window.prompt('Copie o texto abaixo:',txt)});return}
  const pb=e.target.closest('[data-pf]');if(pb){const it=items.find(i=>i.id===pick.id);setTag(it,pb.dataset.pf,pb.dataset.pv);if(pb.dataset.pf!=='Tipo'&&pb.dataset.pv!=='descartado')pick=null;render();return}
  if(e.target.closest('.pop'))return;
  const q=e.target.closest('[data-q]');if(q){const it=items.find(i=>i.id===q.dataset.q);if(it){it.upd='';save();render()}return} // clicar no "!" marca como visto, mesmo com o item aberto
