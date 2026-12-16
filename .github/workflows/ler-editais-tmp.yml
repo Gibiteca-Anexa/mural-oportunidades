@@ -1,0 +1,53 @@
+name: Ler editais (temporario)
+on:
+  push:
+    branches: [claude/project-thread-brurti]
+    paths: [.github/workflows/ler-editais-tmp.yml]
+permissions:
+  contents: write
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null
+      - name: Baixar e extrair
+        run: |
+          mkdir -p editais-tmp; cd editais-tmp
+          python3 - <<'PY'
+          import json, subprocess, urllib.request, os, zipfile, io, re
+          itens = json.load(open("../dados/itens.json"))
+          def get(u):
+              r = urllib.request.Request(u, headers={"User-Agent": "mural"})
+              with urllib.request.urlopen(r, timeout=90) as f: return f.read()
+          def txt(data):
+              if data[:4] == b"%PDF":
+                  open("t.pdf", "wb").write(data)
+                  subprocess.run(["pdftotext", "-layout", "t.pdf", "t.txt"])
+                  return open("t.txt", errors="ignore").read() if os.path.exists("t.txt") else ""
+              if data[:2] == b"PK":
+                  z = zipfile.ZipFile(io.BytesIO(data))
+                  if "word/document.xml" in z.namelist():
+                      x = z.read("word/document.xml").decode("utf8", "ignore")
+                      return re.sub(r"<[^>]+>", " ", x.replace("</w:p>", "\n"))
+                  return "\n".join(f"### {n}\n" + txt(z.read(n)) for n in z.namelist() if not n.endswith("/"))
+              return f"[formato desconhecido: {data[:20]!r}]"
+          for it in itens:
+              cnpj, _, rest = it["id"].partition("-1-")
+              seq, ano = rest.split("/")
+              base = f"https://pncp.gov.br/pncp-api/v1/orgaos/{cnpj}/compras/{ano}/{int(seq)}/arquivos"
+              out = [f"# {it['id']} | {it['orgao']} | {it['t']}"]
+              try:
+                  for a in json.loads(get(base)):
+                      out.append(f"\n## ARQUIVO: {a.get('titulo')} ({a.get('tipoDocumentoNome')})")
+                      try: out.append(txt(get(a["url"])))
+                      except Exception as e: out.append(f"[erro download {e}]")
+              except Exception as e: out.append(f"[erro lista {e}]")
+              open(it["id"].replace("/", "_") + ".txt", "w").write("\n".join(out))
+              print(it["id"], sum(len(x) for x in out))
+          PY
+          rm -f t.pdf t.txt
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add editais-tmp; git commit -m "Textos dos editais (temporario) [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done
