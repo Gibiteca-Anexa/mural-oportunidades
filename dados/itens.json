@@ -34,7 +34,8 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": true
  },
  {
   "id": "09420282000150-1-000021/2026",
@@ -71,7 +72,8 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": true,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false
  },
  {
   "id": "06928790000156-1-000051/2026",
@@ -108,7 +110,8 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false
  },
  {
   "id": "76282656000106-1-000771/2026",
@@ -147,7 +150,8 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false
  },
  {
   "id": "07074697000194-1-000028/2026",
@@ -186,7 +190,8 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": true
  },
  {
   "id": "83102806000118-1-000179/2026",
@@ -225,7 +230,8 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false
  },
  {
   "id": "27167477000112-1-000001/2027",
@@ -270,7 +276,8 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false
  },
  {
   "id": "76381854000127-1-000138/2026",
@@ -305,7 +312,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
  },
  {
   "id": "04053157000136-1-000001/2027",
@@ -342,7 +350,8 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": true,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
  },
  {
   "id": "00393272000107-1-000001/2027",
@@ -379,7 +388,8 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": true,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false
  },
  {
   "id": "17316563000196-1-000004/2027",
@@ -416,6 +426,7 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false
  }
 ]
