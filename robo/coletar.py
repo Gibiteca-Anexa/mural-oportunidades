@@ -27,7 +27,7 @@ def sem_acento(s):
     return "".join(c for c in unicodedata.normalize("NFD", s or "") if unicodedata.category(c) != "Mn").lower()
 
 
-def pegar(url, tentativas=4):
+def pegar(url, tentativas=5):
     for n in range(tentativas):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "mural-oportunidades/1.0", "Accept": "application/json"})
@@ -36,7 +36,7 @@ def pegar(url, tentativas=4):
                 return json.loads(corpo) if corpo.strip() else {}
         except Exception as e:  # a API do PNCP às vezes cai; espera e tenta de novo
             print(f"  aviso: {e} (tentativa {n + 1})")
-            time.sleep(5 * (n + 1))
+            time.sleep(20 * (n + 1))
     raise RuntimeError(f"PNCP não respondeu: {url}")
 
 
@@ -212,7 +212,13 @@ def main():
             it = antigos.pop(k)
             fora[k] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": p, "em": agora, "item": it}
             filtrados += 1
-    for c in coletar_pncp():
+    erro = None
+    try:
+        coletados = coletar_pncp()
+    except RuntimeError as e:  # PNCP fora do ar: mantém os dados de ontem e o site continua no ar
+        erro, coletados = "O PNCP não respondeu nesta coleta; o mural mostra os itens da coleta anterior.", []
+        print(f"AVISO: {e}")
+    for c in coletados:
         it = montar(c)
         if it["id"] in fora:
             continue
@@ -250,7 +256,11 @@ def main():
     os.makedirs(os.path.dirname(ARQ_ITENS), exist_ok=True)
     json.dump(lista, open(ARQ_ITENS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(fora, open(ARQ_FORA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    json.dump({"coleta": agora, "itens": len(lista)}, open(os.path.join(RAIZ, "dados", "coleta.json"), "w"))
+    arq_coleta = os.path.join(RAIZ, "dados", "coleta.json")
+    if erro and os.path.exists(arq_coleta):  # guarda a data da última coleta que deu certo
+        agora = json.load(open(arq_coleta)).get("coleta", agora)
+    json.dump({"coleta": agora, "itens": len(lista), **({"erro": erro} if erro else {})},
+              open(arq_coleta, "w"), ensure_ascii=False)
 
 
 if __name__ == "__main__":
