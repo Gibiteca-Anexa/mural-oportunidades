@@ -150,6 +150,7 @@ background:repeating-linear-gradient(115deg,transparent 0 5px,#ffffff55 5px 6px)
 .nolike{opacity:.18}.b9[data-dec]{cursor:pointer;border-radius:6px}.b9[data-dec]:hover .nolike{opacity:.35}
 .pop .pn{margin-top:8px;padding-top:6px;border-top:1px dashed #ccc}
 .pop .pv{margin-right:8px}
+.rsd{display:inline-block;font:400 15px/1.1 'Patrick Hand',cursive;color:#1d1d1b;background:#f4f1e8;border:1.5px dashed #7a3b8f;border-radius:6px;padding:1px 7px}.rsd.mini{font-size:13px;margin-left:6px;vertical-align:1px}
 </style>
 </head>
 <body>
@@ -178,10 +179,10 @@ let raw=[],coleta={};
 try{raw=await (await fetch('dados/itens.json',{cache:'no-store'})).json();coleta=await (await fetch('dados/coleta.json',{cache:'no-store'})).json()}catch(e){document.getElementById('list').innerHTML='<p class="dim">Não consegui carregar os dados do robô.</p>';return}
 const items=raw.map(r=>{const cron=(r.cron||[]).map(([n,a,b,g])=>[n,ISO(a)||ISO(b),ISO(b),g||'o']).filter(c=>c[1]);
  if(!cron.length)cron.push(['publicação',ISO(r.publicado)||today,null,'a']);
- return {id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||''}});
+ return {id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,resLocal:r.local_residencia||''}});
 const hint=document.querySelector('.hint');if(hint&&coleta.coleta)hint.firstChild.textContent=`Coleta automática do PNCP (concursos com inscrição aberta) em ${coleta.coleta.slice(8,10)}/${coleta.coleta.slice(5,7)}/${coleta.coleta.slice(0,4)}, ${coleta.coleta.slice(11)}. Distâncias em linha reta a partir de Rio Verde. Suas marcações ficam só neste navegador. `;
 if(hint&&coleta.erro){const w=document.createElement('b');w.style.color='#ffd23f';w.textContent=coleta.erro+' ';hint.prepend(w)}
-const F=['mot','st','premio','salario','_v','tipos','cid','km','dec','fonte'];
+const F=['res','mot','st','premio','salario','_v','tipos','cid','km','dec','fonte'];
 let visto={};try{visto=JSON.parse(localStorage.getItem('mural-visto')||'{}')}catch(e){}
 const MANUAL='Notificação marcada por você.';
 for(const it of items){const v=visto[it.id];if(v==='manual')it.upd=MANUAL;else if(v&&v===it.atualizado)it.upd=''} // o "!" volta quando o robô registra novidade
@@ -229,7 +230,7 @@ function card(it){
 <div class="b2 c" data-z="Status">${flag(it.st,it)}${pop(it,"Status")}${it.upd?`<span class="qb" data-q="${it.id}" title="clique para marcar como visto">${quest(40)}</span>`:''}</div>
 <div class="b3 c" data-z="Dinheiro">${money(it)||'<span class="vazio">sem remuneração</span>'}${pop(it,"Dinheiro")}</div>
 <div class="a4 r"><b tabindex="0" data-open="1">${it.t}</b></div>
-<div class="a5 r">${it.upd?`<p class="updl">${quest(18)} <b>Atualização:</b> ${it.upd}</p>`:''}${it.d.map(p=>`<p>${p}</p>`).join('')}${it.url?`<p class="src"><a href="${it.url}" target="_blank" rel="noopener">ver na fonte</a></p>`:''}</div>
+<div class="a5 r">${it.upd?`<p class="updl">${quest(18)} <b>Atualização:</b> ${it.upd}</p>`:''}${it.res?`<p><span class="rsd">exclusivo para residentes</span> ${it.resLocal?'Exige morar ou atuar em: '+it.resLocal+'.':''}</p>`:''}${it.d.map(p=>`<p>${p}</p>`).join('')}${it.url?`<p class="src"><a href="${it.url}" target="_blank" rel="noopener">ver na fonte</a></p>`:''}</div>
 <div class="a6">${dd}<ul>${cron}</ul></div>
 <div class="b7 c" data-z="Tipo"><span class="tps">${it.tipos.map(tipo).join('')||'<span class="vazio">sem tipo</span>'}</span>${pop(it,"Tipo")}</div>
 <div class="b8 c" data-z="Lugar">${sign(it)}${pop(it,"Lugar")}</div>
@@ -240,10 +241,13 @@ const FAM=[
  ['Tipo',it=>it.tipos,Object.keys(ICON).map(k=>[k,k,'#ffffff'])],
  ['Lugar',it=>it.cid,[...new Set(items.map(i=>i.cid))].map(k=>[k,k,'#0b7a3e'])],
  ['Sua decisão',it=>it.dec||'nenhum',[['fav','favorito','#c9a8f0'],['sem','sem chance','#c9b3b3'],['nenhum','sem marca','#ffffff']]],
+ ['Residência',it=>it.res?['res']:[],[['res','exclusivo para residentes','#ffffff']]],
  ['Fonte',it=>it.fonte,[...new Set(items.map(i=>i.fonte))].map(k=>[k,k,'#ffffff'])]];
 const LAY=[['lista','Lista'],['grade','Grade'],['quadro','Quadro por status'],['prazo','Por prazo'],['compacto','Compacto']];
 let off=new Set(),lay='compacto',sel=null;
 try{off=new Set(JSON.parse(localStorage.getItem('mural-off')||'[]'));lay='compacto'}catch(e){}
+// "exclusivo para residentes" começa desligado nos filtros (só na primeira visita; depois vale a escolha dele)
+try{if(!localStorage.getItem('mural-res-ini')){off.add('Residência|res');localStorage.setItem('mural-res-ini','1');localStorage.setItem('mural-off',JSON.stringify([...off]))}}catch(e){off.add('Residência|res')}
 const keep=()=>{try{localStorage.setItem('mural-off',JSON.stringify([...off]));localStorage.setItem('mural-lay',lay)}catch(e){}};
 layEl=document.getElementById('lay'),famEl=document.getElementById('fams'),list=document.getElementById('list'),bang=document.getElementById('bang'),foot=document.getElementById('foot');
 const key=(f,v)=>f+'|'+v;
@@ -257,6 +261,7 @@ function setTag(it,f,v){
  else if(f==='Lugar'){it.cid=v;it.km=(items.find(i=>i.cid===v&&i!==it)||it).km}
  else if(f==='Sua decisão'){const n=v==='nenhum'?'':v;it.dec=it.dec===n?'':n}
  else if(f==='Fonte'){it.fonte=v}
+ else if(f==='Residência'){it.res=!it.res}
  else if(f==='Atualização'){it.upd=it.upd?'':MANUAL}
  save()}
 const sorted=v=>v.slice().sort((a,b)=>(enc(a)-enc(b))||ORD.indexOf(a.st)-ORD.indexOf(b.st)||((next(a)?.dd??999)-(next(b)?.dd??999)));
@@ -265,7 +270,7 @@ function row(it){const nx=next(it),st=it.st?ST[it.st]:['aberto','#eee','#1d1d1b'
  const mc=v=>v>=10000?'#ff5a1f':v>=5000?'#ff9a2e':'#e2b33c';
  const mn=it.premio?`<svg width="16" height="20" viewBox="0 0 90 96" aria-hidden="true"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="${mc(it.premio)}"/><circle cx="45" cy="40" r="20" fill="#fff9"/></svg>${Math.round(it.premio/1000)} mil`:it.salario?`<svg width="24" height="14" viewBox="0 0 104 56" aria-hidden="true"><rect x="2" y="6" width="100" height="44" rx="4" fill="#5fae6e"/><circle cx="20" cy="28" r="9" fill="none" stroke="#e8f5ea" stroke-width="4"/></svg>R$ ${it.salario.toLocaleString('pt-BR')}`:'';
  const tps=it.tipos.map(t=>t==='SENAI'?'<span class="sn" title="SENAI">SENAI</span>':`<svg width="20" height="20" viewBox="0 0 40 40" role="img" aria-label="${t}"><title>${t}</title>${ICON[t]}</svg>`).join('');
- return `<button class="row${it.st==='descartado'?' off':''}" data-row="${it.id}" aria-current="${sel===it.id}"><span class="up"${it.upd?` data-q="${it.id}" title="clique para marcar como visto"`:''}>${it.upd?quest(22):''}</span><span class="fl">${it.st?miniFlag(it.st,it):dotFlag(34,26)}</span><span class="lg"><span class="logo">${it.fonte}</span></span><b>${it.t}</b><span class="tt">${tps}</span><span class="dc">${it.dec==='fav'?heart(22):it.dec==='sem'?'<span class="stamp mini">Sem chance</span>':''}</span><span class="mn">${mn}</span><span class="pl">${it.cid}${it.km==null?'':' · '+it.km.toLocaleString('pt-BR')+' km'}</span><span class="dy">${enc(it)&&it.st!=='inscrito'?'encerrado':nx?(nx.dd===0?'hoje':nx.dd+(nx.dd===1?' dia':' dias')):'encerrado'}</span></button>`+(sel===it.id?`<div class="rowopen slot">${card(it)}</div>`:'')}
+ return `<button class="row${it.st==='descartado'?' off':''}" data-row="${it.id}" aria-current="${sel===it.id}"><span class="up"${it.upd?` data-q="${it.id}" title="clique para marcar como visto"`:''}>${it.upd?quest(22):''}</span><span class="fl">${it.st?miniFlag(it.st,it):dotFlag(34,26)}</span><span class="lg"><span class="logo">${it.fonte}</span></span><b>${it.t}${it.res?' <span class="rsd mini">exclusivo para residentes</span>':''}</b><span class="tt">${tps}</span><span class="dc">${it.dec==='fav'?heart(22):it.dec==='sem'?'<span class="stamp mini">Sem chance</span>':''}</span><span class="mn">${mn}</span><span class="pl">${it.cid}${it.km==null?'':' · '+it.km.toLocaleString('pt-BR')+' km'}</span><span class="dy">${enc(it)&&it.st!=='inscrito'?'encerrado':nx?(nx.dd===0?'hoje':nx.dd+(nx.dd===1?' dia':' dias')):'encerrado'}</span></button>`+(sel===it.id?`<div class="rowopen slot">${card(it)}</div>`:'')}
 function enc(it){const c=it.cron.find(x=>x[2])||it.cron[0];return (c[2]||c[1])<today} // prazo de inscrição passou
 function quest(H){return `<svg width="${Math.round(H*.55)}" height="${H}" viewBox="0 0 22 40" role="img" aria-label="atualização"><path d="M4 3 H18 L15 26 H7Z" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="11" cy="33.5" r="4.5" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5"/></svg>`}
 function heart(W){return `<svg width="${W}" height="${W}" viewBox="0 0 24 24" role="img" aria-label="favorito"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.4h2c.7-1.1 2.1-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="#ff4f9a"/></svg>`}
@@ -278,13 +283,14 @@ function ico(f,v,l,c){
  if(f==='Lugar')return `<span class="msign">${l}</span>`;
  if(f==='Sua decisão')return v==='fav'?heart(20)+'<span class="ci">favorito</span>':v==='sem'?'<span class="stamp mini">Sem chance</span>':'<span class="ci">sem marca</span>';
  if(f==='Fonte')return `<span class="logo">${l}</span>`;
+ if(f==='Residência')return `<span class="rsd">${l}</span>`;
  if(f==='Atualização')return v==='upd'?quest(20)+'<span class="ci">retificação ou novo documento</span>':'<span class="ci">sem atualização</span>';
  return l}
-const SEC=[['U','Atualizações',i=>!!i.upd],['FV','Favoritos',i=>i.dec==='fav'],['D','Em aberto',i=>['novo','inscrever',''].includes(i.st)&&!enc(i)],['D2','Inscritos',i=>i.st==='inscrito'],['D3','Encerrados',i=>['novo','inscrever',''].includes(i.st)&&enc(i)],['D4','Descartados',i=>i.st==='descartado']];
+const SEC=[['U','Atualizações',i=>!!i.upd],['FV','Favoritos',i=>i.dec==='fav'],['D','Em aberto',i=>['novo','inscrever',''].includes(i.st)&&!enc(i)&&!i.res],['R','Exclusivo para residentes',i=>['novo','inscrever',''].includes(i.st)&&!enc(i)],['D2','Inscritos',i=>i.st==='inscrito'],['D3','Encerrados',i=>['novo','inscrever',''].includes(i.st)&&enc(i)],['D4','Descartados',i=>i.st==='descartado']];
 const home=i=>SEC.find(x=>x[2](i))[0]; // cada item aparece só na primeira seção que combina
 // posição congelada: enquanto um item está aberto, a lista não se reorganiza; reorganiza ao fechar ou ao abrir outro
 let frozen=null;
-function layoutNow(){const v=sorted(items.filter(vis));return SEC.map(([z,l])=>[z,l,(z==='U'?sorted(items):v).filter(i=>home(i)===z).map(i=>i.id)])}
+function layoutNow(){const v=sorted(items.filter(vis));return SEC.map(([z,l])=>[z,l,(z==='U'?sorted(items.filter(i=>!i.res||vis(i))):v).filter(i=>home(i)===z).map(i=>i.id)])}
 function render(){
  layEl.innerHTML=LAY.map(([k,l])=>`<button aria-pressed="${lay===k}" data-l="${k}">${l}</button>`).join('');
  const ed=items.find(i=>i.id===sel);
@@ -299,7 +305,7 @@ function render(){
  else if(lay==='prazo'){const g=[['Até 7 dias',x=>x!==null&&x<=7],['De 8 a 30 dias',x=>x!==null&&x>7&&x<=30],['Mais de 30 dias',x=>x!==null&&x>30],['Encerrados',x=>x===null]];
   h=g.map(([l,t])=>{const c=v.filter(i=>t(next(i)?.dd??null));return c.length?`<div class="grp"><h3><span>${l}</span><span>${c.length}</span></h3><div class="list">${slots(c)}</div></div>`:''}).join('')||empty;h='<div style="margin-top:20px">'+h+'</div>'}
  else{const L=(sel&&frozen)?frozen:layoutNow();
-  h=L.map(([z,l,ids])=>{const c=ids.map(id=>items.find(i=>i.id===id));if(!c.length&&(z==='U'||z==='FV'))return '';return `<section class="sec"><h3><span>${l}</span><span>${c.length}</span></h3><div class="rows">${c.map(row).join('')||'<p class="dim">Nada aqui.</p>'}</div></section>`}).join('')}
+  h=L.map(([z,l,ids])=>{const c=ids.map(id=>items.find(i=>i.id===id));if(!c.length&&(z==='U'||z==='FV'))return '';const esc=z==='R'?items.filter(i=>i.res&&!vis(i)&&!['inscrito','descartado'].includes(i.st)&&!enc(i)).length:0;if(z==='R'&&!c.length&&!esc)return '';if(z==='R'&&!c.length)return `<section class="sec"><h3><span>${l}</span><span>${esc}</span></h3><p class="dim">${esc} ${esc===1?'item escondido':'itens escondidos'}: o edital exige morar ou atuar em outra cidade. Ligue a tag "exclusivo para residentes" nos filtros para ver.</p></section>`;return `<section class="sec"><h3><span>${l}</span><span>${c.length}</span></h3><div class="rows">${c.map(row).join('')||'<p class="dim">Nada aqui.</p>'}</div></section>`}).join('')}
  list.innerHTML=h;
  
  const n=items.filter(i=>i.st==='novo').length;bang.textContent='! '+n;bang.style.display=n?'':'none';
@@ -347,7 +353,7 @@ render();
 
 (()=>{const b=document.getElementById('resetall');let t;b.addEventListener('click',()=>{
  if(!b.classList.contains('warn')){b.classList.add('warn');b.textContent='Clique de novo para apagar tudo';t=setTimeout(()=>{b.classList.remove('warn');b.textContent='Apagar minhas marcações'},4000);return}
- clearTimeout(t);try{['mural-itens-r','mural-itens2-r','mural-off','mural-lay','mural-visto'].forEach(k=>localStorage.removeItem(k))}catch(e){}
+ clearTimeout(t);try{['mural-itens-r','mural-itens2-r','mural-off','mural-lay','mural-visto','mural-res-ini'].forEach(k=>localStorage.removeItem(k))}catch(e){}
  location.reload()})})();
 </script>
 </body>
