@@ -12,7 +12,7 @@ from comum import pegar_html, sem_acento, texto_limpo
 NOME = "itch.io"
 LISTAS = ["https://itch.io/jams/upcoming", "https://itch.io/jams/in-progress"]
 MAX_PAGINAS = 6        # 50 jams por página
-MAX_ABERTAS = 60       # jams novas abertas por rodada (o resto fica para amanhã); o itch.io limita o ritmo
+MAX_ABERTAS = 30       # jams novas abertas por rodada (o resto fica para amanhã); o itch.io limita o ritmo
 # perfis no itch.io de quem organiza jams que interessam (ex.: "https://fulano.itch.io"). Edite à vontade.
 ORGANIZADORES = []
 # só prêmio em dinheiro: valor com moeda, "cash prize", "prize pool" ou "prêmio em dinheiro"; "prizes" sozinho não conta
@@ -49,7 +49,7 @@ def coletar(conhecidos):
             continue
         if len(novas) >= MAX_ABERTAS:
             break
-        time.sleep(4)  # ritmo baixo: o itch.io responde 429 quando o robô vai rápido
+        time.sleep(6)  # ritmo baixo: o itch.io responde 429 quando o robô vai rápido
         try:
             h = pegar_html("https://itch.io" + caminho, NOME, tentativas=2)
         except RuntimeError:
