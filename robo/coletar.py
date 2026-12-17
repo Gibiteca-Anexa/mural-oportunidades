@@ -1,7 +1,7 @@
 """Robô do Mural de Oportunidades da Gibiteca Anexa.
 
 Roda uma vez por dia no GitHub Actions:
-1. Busca as oportunidades em cada fonte (fonte_*.py): PNCP (concursos, modalidade 3), Ministério da Cultura, IF Goiano, Prefeitura de Rio Verde e Funarte.
+1. Busca as oportunidades em cada fonte (fonte_*.py): PNCP (concursos, modalidade 3), Ministério da Cultura, IF Goiano, Prefeitura de Rio Verde, Funarte e jams do itch.io.
 2. Separa o que é novo e o que foi atualizado desde a última coleta.
 3. Tira, por palavras-chave, o que não é oportunidade (ex.: contrato de gestão).
 4. Se a IA estiver ligada, o Claude Haiku lê só o aviso de cada item novo, em lote.
@@ -9,9 +9,9 @@ Roda uma vez por dia no GitHub Actions:
 """
 import json, os, re, sys, time
 from comum import RAIZ, HOJE, sem_acento
-import fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte
+import fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio
 
-FONTES = [fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
+FONTES = [fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
 ARQ_ITENS = os.path.join(RAIZ, "dados", "itens.json")
 ARQ_FORA = os.path.join(RAIZ, "dados", "fora-do-filtro.json")
 ARQ_REGRAS = os.path.join(RAIZ, "robo", "regras.json")
@@ -180,6 +180,10 @@ def main():
             it = antigos.pop(k)
             fora[k] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": p, "em": agora, "item": it}
             filtrados += 1
+    # registros sem item (só "já vi") com mais de 1 ano saem, para o arquivo não crescer sem fim
+    limite = (HOJE.replace(year=HOJE.year - 1)).strftime("%Y-%m-%dT%H:%M")
+    for k in [k for k, v in fora.items() if "item" not in v and v.get("em", "") < limite]:
+        del fora[k]
     erros = []
     conhecidos = set(antigos) | set(fora)
     for fonte in FONTES:
@@ -192,7 +196,10 @@ def main():
         for it in coletados:
             if it["id"] in fora:
                 continue
-            motivo = it.pop("so_registrar", None) or fora_do_filtro(it, seus)
+            if it.get("so_registrar"):  # visto e descartado pela própria fonte: guarda só a referência
+                fora[it["id"]] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": it["so_registrar"], "em": agora}
+                continue
+            motivo = fora_do_filtro(it, seus)
             if motivo:
                 fora[it["id"]] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": motivo, "em": agora, "item": it}
                 filtrados += 1
