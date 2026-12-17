@@ -88,6 +88,8 @@ def coletar(conhecidos):
         if re.search(r"\.(pdf|docx?|xlsx?|odt|zip)$|@@|/view$", u, re.I):
             continue
         pasta = u[len(EDITAIS) + 1:].split("/")[0]
+        if pasta in ("editais-abertos", "inscricoes-abertas"):  # a própria página de listagem
+            continue
         pastas.setdefault(pasta, u)  # um link por edital
     for u in pastas.values():
         if ident(u) not in conhecidos:

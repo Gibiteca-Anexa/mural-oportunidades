@@ -437,29 +437,6 @@
   "exclusivo_residentes": false
  },
  {
-  "id": "minc:assuntos/editais/inscricoes-abertas/editais-abertos",
-  "fonte": "MinC",
-  "orgao": "Ministério da Cultura",
-  "esfera": "federal",
-  "t": "Editais abertos",
-  "d": [
-   ""
-  ],
-  "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-abertas/editais-abertos",
-  "cid": "Nacional",
-  "km": null,
-  "premio": null,
-  "salario": null,
-  "tipos": [],
-  "cron": [],
-  "publicado": null,
-  "texto_aviso": "Fonte: Ministério da Cultura (página de edital publicada em data não informada).\nTítulo: Editais abertos\nResumo: \nTexto: ",
-  "entrou": "2026-12-17T07:16",
-  "atualizado": "2026-12-17T07:16",
-  "upd": "Item novo no mural (coleta de 17/12/2026).",
-  "exclusivo_residentes": false
- },
- {
   "id": "minc:assuntos/editais/inscricoes-abertas/edital-biblioteca-comunitaria-e-cultura-viva1/edital-biblioteca-comunitaria-e-cultura-viva",
   "fonte": "MinC",
   "orgao": "Ministério da Cultura",
