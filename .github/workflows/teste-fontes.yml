@@ -23,12 +23,12 @@ jobs:
             "https://itch.io/jams/upcoming" \
             "https://devpost.com/api/hackathons?themes[]=Gaming&status[]=open" \
             "https://events.run.world/" ; do
-            r=$(curl -s -o /tmp/p -w "%{http_code}" -L --max-time 60 -A "Mozilla/5.0 (mural-oportunidades)" "$u")
+            r=$(curl -4 -s -o /tmp/p -w "%{http_code} %{time_total}s" -L --max-time 90 -A "Mozilla/5.0 (mural-oportunidades)" "$u" || echo "falhou(curl $?)")
             echo "$r $(wc -c < /tmp/p) bytes  $u"
           done
       - name: Amostra da página de notícias do MinC
         run: |
-          curl -s -L --max-time 60 -A "Mozilla/5.0 (mural-oportunidades)" "https://www.gov.br/cultura/pt-br/assuntos/noticias" -o minc.html
+          curl -4 -s -L --max-time 120 -A "Mozilla/5.0 (mural-oportunidades)" "https://www.gov.br/cultura/pt-br/assuntos/noticias" -o minc.html || true
           grep -o 'href="https://www.gov.br/cultura/pt-br/assuntos/noticias/[^"]*"' minc.html | sort -u | head -40
           grep -o 'class="[^"]*summary[^"]*"' minc.html | sort | uniq -c | head
-          grep -o '[0-9]\{2\}/[0-9]\{2\}/[0-9]\{4\}' minc.html | head -20
+          grep -o '[0-9]\{2\}/[0-9]\{2\}/[0-9]\{4\}' minc.html | head -20 || true
