@@ -1,10 +1,8 @@
 name: Teste de acesso às novas fontes
 # Só confere se o GitHub consegue abrir cada fonte (status HTTP e tamanho). Não grava nada.
+# Rode pela aba Actions quando uma fonte parar de responder.
 on:
   workflow_dispatch:
-  push:
-    branches: ["claude/**"]
-    paths: [".github/workflows/teste-fontes.yml"]
 jobs:
   testar:
     runs-on: ubuntu-latest
