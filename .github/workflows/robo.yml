@@ -1,5 +1,5 @@
 name: Robô do mural
-# Todo dia às 6h (horário de Brasília) coleta o PNCP, grava dados/ e publica o site.
+# Todo dia às 6h (horário de Brasília) coleta as fontes (robo/fonte_*.py), grava dados/ e publica o site.
 on:
   schedule:
     - cron: "0 9 * * *"

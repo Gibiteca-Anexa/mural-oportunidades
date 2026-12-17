@@ -1,23 +1,20 @@
 """Robô do Mural de Oportunidades da Gibiteca Anexa.
 
 Roda uma vez por dia no GitHub Actions:
-1. Busca no PNCP os concursos (modalidade 3) com envio de propostas aberto.
+1. Busca as oportunidades em cada fonte (fonte_*.py): PNCP (concursos, modalidade 3) e Ministério da Cultura.
 2. Separa o que é novo e o que foi atualizado desde a última coleta.
 3. Tira, por palavras-chave, o que não é oportunidade (ex.: contrato de gestão).
 4. Se a IA estiver ligada, o Claude Haiku lê só o aviso de cada item novo, em lote.
 5. Grava tudo em dados/itens.json, que o site lê.
 """
-import json, os, re, sys, time, urllib.request, urllib.parse, unicodedata
-from datetime import datetime, timedelta, timezone
+import json, os, re, sys, time
+from comum import RAIZ, HOJE, sem_acento
+import fonte_pncp, fonte_minc
 
-RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FONTES = [fonte_pncp, fonte_minc]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
 ARQ_ITENS = os.path.join(RAIZ, "dados", "itens.json")
 ARQ_FORA = os.path.join(RAIZ, "dados", "fora-do-filtro.json")
 ARQ_REGRAS = os.path.join(RAIZ, "robo", "regras.json")
-DIST = json.load(open(os.path.join(RAIZ, "robo", "distancias.json")))
-BRT = timezone(timedelta(hours=-3))
-HOJE = datetime.now(BRT)
-API = "https://pncp.gov.br/api/consulta/v1/contratacoes/proposta"
 
 USAR_IA = os.environ.get("USAR_IA", "nao").lower() in ("sim", "true", "1")
 MAX_IA = int(os.environ.get("MAX_IA", "40"))  # teto de itens por rodada (protege os créditos)
@@ -27,73 +24,6 @@ UF_DELE = "GO"
 # Sem IA, estas frases do aviso já indicam exigência de residência.
 RESIDENCIA_FRASES = re.compile(r"moradores? de|residentes? (no|em|de|na)|reside[mn]? (no|em|na)|domicilio (no|em|na)|domiciliad|"
                                r"agentes? culturais? (de|do|da)|propostos por agentes|natural de|titulo de eleitor")
-
-
-def sem_acento(s):
-    return "".join(c for c in unicodedata.normalize("NFD", s or "") if unicodedata.category(c) != "Mn").lower()
-
-
-def pegar(url, tentativas=5):
-    for n in range(tentativas):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": "mural-oportunidades/1.0", "Accept": "application/json"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                corpo = r.read()
-                return json.loads(corpo) if corpo.strip() else {}
-        except Exception as e:  # a API do PNCP às vezes cai; espera e tenta de novo
-            print(f"  aviso: {e} (tentativa {n + 1})")
-            time.sleep(20 * (n + 1))
-    raise RuntimeError(f"PNCP não respondeu: {url}")
-
-
-def coletar_pncp():
-    fim = (HOJE + timedelta(days=730)).strftime("%Y%m%d")
-    itens, pagina = [], 1
-    while True:
-        q = urllib.parse.urlencode({"dataFinal": fim, "codigoModalidadeContratacao": 3, "pagina": pagina, "tamanhoPagina": 50})
-        d = pegar(f"{API}?{q}")
-        lote = d.get("data") or []
-        itens += lote
-        print(f"PNCP página {pagina}: {len(lote)} itens (total informado {d.get('totalRegistros')})")
-        if not lote or pagina >= (d.get("totalPaginas") or 1):
-            break
-        pagina += 1
-    return itens
-
-
-def dia(s):
-    return s[:10] if s else None
-
-
-def montar(c):
-    """Transforma o cadastro do PNCP num item do mural (sem IA)."""
-    org = c.get("orgaoEntidade") or {}
-    uni = c.get("unidadeOrgao") or {}
-    cid = f"{uni.get('municipioNome', '')}-{uni.get('ufSigla', '')}".strip("-") or "Sem cidade"
-    ibge = str(uni.get("codigoIbge") or "")
-    cnpj, ano, seq = org.get("cnpj", ""), c.get("anoCompra"), c.get("sequencialCompra")
-    objeto = (c.get("objetoCompra") or "").strip()
-    compl = (c.get("informacaoComplementar") or "").strip()
-    v = c.get("valorTotalEstimado") or 0
-    total = f"Valor total estimado no PNCP: R$ {v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".") if v > 1 else ""
-    return {
-        "id": c["numeroControlePNCP"],
-        "fonte": "PNCP",
-        "orgao": org.get("razaoSocial", ""),
-        "esfera": {"F": "federal", "E": "estadual", "M": "municipal", "D": "distrital"}.get(org.get("esferaId"), ""),
-        "t": objeto[:140] + ("…" if len(objeto) > 140 else ""),
-        "d": [x for x in (objeto if len(objeto) > 140 else "", compl, total) if x] or [objeto],
-        "url": f"https://pncp.gov.br/app/editais/{cnpj}/{ano}/{seq}",
-        "link_origem": c.get("linkSistemaOrigem"),
-        "cid": cid,
-        "km": DIST.get(ibge),
-        "valor_total": c.get("valorTotalEstimado"),
-        "premio": None, "salario": None, "tipos": [],
-        "cron": [["envio das propostas", dia(c.get("dataAberturaProposta")), dia(c.get("dataEncerramentoProposta")), "o"]],
-        "publicado": dia(c.get("dataPublicacaoPncp")),
-        "pncp_atualizado": c.get("dataAtualizacaoGlobal") or c.get("dataAtualizacao"),
-        "texto_aviso": f"Órgão: {org.get('razaoSocial', '')} ({cid}).\nObjeto: {objeto}\nInformações complementares: {compl}"[:6000],
-    }
 
 
 def fora_do_filtro(item, palavras):
@@ -121,6 +51,9 @@ SISTEMA = (
     "'estado' se exige isso num estado; 'regiao' se for numa região; 'nao' se não exige ou não diz. Tema local "
     "(fotos da cidade, trabalhos sobre o estado) não é exigência de residência. 'local_residencia' = o nome do lugar exigido, "
     "ou vazio. "
+    "Oportunidade = true se o texto anuncia algo em que se pode inscrever, concorrer ou submeter (edital, prêmio, "
+    "chamada, seleção, bolsa, jam, hackathon) aberto ou que vai abrir; false para notícia institucional, resultado, "
+    "balanço, lei aprovada ou evento sem inscrição. "
     "Título curto e claro em até 90 caracteres. Resumo em até 300 caracteres, em português simples."
 )
 SCHEMA = {
@@ -139,8 +72,9 @@ SCHEMA = {
         "motivo": {"type": "string"},
         "residencia": {"type": "string", "enum": ["nao", "municipio", "estado", "regiao"]},
         "local_residencia": {"type": "string"},
+        "oportunidade": {"type": "boolean"},
     },
-    "required": ["titulo", "resumo", "tipos", "dinheiro", "valor", "cronograma", "interessa", "motivo",
+    "required": ["oportunidade", "titulo", "resumo", "tipos", "dinheiro", "valor", "cronograma", "interessa", "motivo",
                  "residencia", "local_residencia"],
     "additionalProperties": False,
 }
@@ -157,11 +91,14 @@ def aplicar_ia(item, ia):
     elif ia["dinheiro"] == "salário":
         item["salario"] = ia["valor"]
     item["interessa"] = ia["interessa"]
-    base = item["cron"][0]  # as datas de envio do PNCP são as oficiais e ficam sempre
+    # no PNCP a primeira etapa é a data oficial e fica sempre; nas outras fontes as datas vêm só da IA
+    oficial = item.get("cron_oficial", item.get("fonte") == "PNCP") and item["cron"]
+    base = [item["cron"][0]] if oficial else []
     extra = [[e["etapa"], e["inicio"], e["fim"] if e["fim"] and DATA_OK.match(e["fim"]) else None, e["artigo"]]
-             for e in ia["cronograma"] if e["inicio"] and DATA_OK.match(e["inicio"])]
-    extra = [e for e in extra if e[1] != base[1] or e[2] != base[2]]
-    item["cron"] = sorted([base] + extra, key=lambda e: e[1] or "9999")
+             for e in ia["cronograma"] if (e["inicio"] or e["fim"]) and DATA_OK.match(e["inicio"] or e["fim"])]
+    extra = [e for e in extra if not base or e[1] != base[0][1] or e[2] != base[0][2]]
+    item["cron"] = sorted(base + extra, key=lambda e: e[1] or e[2] or "9999")
+    item["oportunidade"] = ia["oportunidade"]
     item["residencia"] = ia["residencia"]
     item["local_residencia"] = ia["local_residencia"]
     item["ia"] = "claude-haiku-5-5"
@@ -241,34 +178,36 @@ def main():
             it = antigos.pop(k)
             fora[k] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": p, "em": agora, "item": it}
             filtrados += 1
-    erro = None
-    try:
-        coletados = coletar_pncp()
-    except RuntimeError as e:  # PNCP fora do ar: mantém os dados de ontem e o site continua no ar
-        erro, coletados = "O PNCP não respondeu nesta coleta; o mural mostra os itens da coleta anterior.", []
-        print(f"AVISO: {e}")
-    for c in coletados:
-        it = montar(c)
-        if it["id"] in fora:
+    erros = []
+    conhecidos = set(antigos) | set(fora)
+    for fonte in FONTES:
+        try:
+            coletados = fonte.coletar(conhecidos)
+        except Exception as e:  # uma fonte fora do ar não derruba as outras: o mural mantém os itens de ontem
+            erros.append(f"{fonte.NOME} não respondeu nesta coleta; o mural mostra os itens dela da coleta anterior.")
+            print(f"AVISO: {fonte.NOME}: {e}")
             continue
-        motivo = fora_do_filtro(it, seus)
-        if motivo:
-            fora[it["id"]] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": motivo, "em": agora, "item": it}
-            filtrados += 1
-            continue
-        velho = antigos.get(it["id"])
-        if not velho:
-            it["entrou"] = agora
-            it["atualizado"] = agora
-            it["upd"] = f"Item novo no mural (coleta de {HOJE:%d/%m/%Y})."
-            antigos[it["id"]] = it
-            novos += 1
-        elif it["pncp_atualizado"] and it["pncp_atualizado"] != velho.get("pncp_atualizado"):
-            velho["pncp_atualizado"] = it["pncp_atualizado"]
-            velho["cron"][0][1:3] = it["cron"][0][1:3]  # datas oficiais podem ter mudado
-            velho["atualizado"] = agora
-            velho["upd"] = f"O PNCP registra uma atualização em {it['pncp_atualizado'][8:10]}/{it['pncp_atualizado'][5:7]}/{it['pncp_atualizado'][:4]} (o que mudou ainda não foi lido)."
-            atualizados += 1
+        for it in coletados:
+            if it["id"] in fora:
+                continue
+            motivo = fora_do_filtro(it, seus)
+            if motivo:
+                fora[it["id"]] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": motivo, "em": agora, "item": it}
+                filtrados += 1
+                continue
+            velho = antigos.get(it["id"])
+            if not velho:
+                it["entrou"] = agora
+                it["atualizado"] = agora
+                it["upd"] = f"Item novo no mural (coleta de {HOJE:%d/%m/%Y})."
+                antigos[it["id"]] = it
+                novos += 1
+            elif hasattr(fonte, "atualizar"):
+                texto = fonte.atualizar(velho, it)
+                if texto:
+                    velho["atualizado"] = agora
+                    velho["upd"] = texto
+                    atualizados += 1
     print(f"Novos: {novos} | atualizados: {atualizados} | fora do filtro: {filtrados}")
 
     # itens lidos antes da pergunta sobre residência são lidos de novo uma vez
@@ -278,8 +217,13 @@ def main():
             print(f"IA: {len(pendentes)} itens sem classificação; esta rodada lê só {MAX_IA} (teto de segurança)")
         rodar_ia(sorted(pendentes, key=lambda i: i.get("entrou", ""), reverse=True)[:MAX_IA])
     elif pendentes:
-        print(f"IA desligada: {len(pendentes)} itens aparecem com os dados brutos do PNCP")
+        print(f"IA desligada: {len(pendentes)} itens aparecem com os dados brutos da fonte")
 
+    # a IA disse que não é oportunidade com inscrição (ex.: notícia institucional): sai do mural
+    for k in [k for k, v in antigos.items() if v.get("oportunidade") is False]:
+        it = antigos.pop(k)
+        fora[k] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": "IA: não é oportunidade com inscrição", "em": agora, "item": it}
+        filtrados += 1
     for i in antigos.values():
         completar_valor(i)
         marcar_residencia(i)
@@ -288,9 +232,9 @@ def main():
     json.dump(lista, open(ARQ_ITENS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(fora, open(ARQ_FORA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     arq_coleta = os.path.join(RAIZ, "dados", "coleta.json")
-    if erro and os.path.exists(arq_coleta):  # guarda a data da última coleta que deu certo
+    if len(erros) == len(FONTES) and os.path.exists(arq_coleta):  # nenhuma fonte respondeu: guarda a data da última coleta boa
         agora = json.load(open(arq_coleta)).get("coleta", agora)
-    json.dump({"coleta": agora, "itens": len(lista), **({"erro": erro} if erro else {})},
+    json.dump({"coleta": agora, "itens": len(lista), "fontes": [f.NOME for f in FONTES], **({"erro": " ".join(erros)} if erros else {})},
               open(arq_coleta, "w"), ensure_ascii=False)
 
 
