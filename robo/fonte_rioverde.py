@@ -28,7 +28,7 @@ def base(ident, titulo, url, data, texto, tipo):
 def blocos_download(h):
     """[(título do bloco, primeiro PDF)]"""
     saida = []
-    for sec in h.split('class="download-group')[1:]:
+    for sec in h.split('<section class="download-group')[1:]:
         t = re.search(r"<h3[^>]*>(.*?)</h3>", sec, re.S)
         pdf = re.search(r'href="([^"]+\.pdf)"', sec, re.I)
         if t:

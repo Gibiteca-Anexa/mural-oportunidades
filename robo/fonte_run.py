@@ -11,7 +11,10 @@ SITE = "https://events.run.world/"
 
 def coletar(conhecidos):
     h = pegar_html(SITE, NOME)
-    links = sorted(set(re.findall(r'href="(https://events\.run\.world/events/[a-z0-9-]+/?)"', h)))
+    # os links vêm no HTML (relativos ou absolutos) e na lista de dados estruturados (JSON-LD)
+    slugs = re.findall(r'href="(?:https://events\.run\.world)?/events/([a-z0-9-]+)/?"', h)
+    slugs += re.findall(r'events\.run\.world/events/([a-z0-9-]+)', h)
+    links = sorted({SITE + "events/" + m + "/" for m in slugs})
     itens = []
     for url in links:
         slug = url.rstrip("/").rsplit("/", 1)[-1]
