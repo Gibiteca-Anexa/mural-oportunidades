@@ -1,7 +1,7 @@
 """Robô do Mural de Oportunidades da Gibiteca Anexa.
 
 Roda uma vez por dia no GitHub Actions:
-1. Busca as oportunidades em cada fonte (fonte_*.py): PNCP (concursos, modalidade 3) e Ministério da Cultura.
+1. Busca as oportunidades em cada fonte (fonte_*.py): PNCP (concursos, modalidade 3), Ministério da Cultura e IF Goiano.
 2. Separa o que é novo e o que foi atualizado desde a última coleta.
 3. Tira, por palavras-chave, o que não é oportunidade (ex.: contrato de gestão).
 4. Se a IA estiver ligada, o Claude Haiku lê só o aviso de cada item novo, em lote.
@@ -9,9 +9,9 @@ Roda uma vez por dia no GitHub Actions:
 """
 import json, os, re, sys, time
 from comum import RAIZ, HOJE, sem_acento
-import fonte_pncp, fonte_minc
+import fonte_pncp, fonte_minc, fonte_ifgoiano
 
-FONTES = [fonte_pncp, fonte_minc]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
+FONTES = [fonte_pncp, fonte_minc, fonte_ifgoiano]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
 ARQ_ITENS = os.path.join(RAIZ, "dados", "itens.json")
 ARQ_FORA = os.path.join(RAIZ, "dados", "fora-do-filtro.json")
 ARQ_REGRAS = os.path.join(RAIZ, "robo", "regras.json")
@@ -53,7 +53,8 @@ SISTEMA = (
     "ou vazio. "
     "Oportunidade = true se o texto anuncia algo em que se pode inscrever, concorrer ou submeter (edital, prêmio, "
     "chamada, seleção, bolsa, jam, hackathon) aberto ou que vai abrir; false para notícia institucional, resultado, "
-    "balanço, lei aprovada ou evento sem inscrição. "
+    "balanço, lei aprovada ou evento sem inscrição. Evento ou curso só para servidores ou alunos da própria "
+    "instituição também é false, porque ele não pode participar. "
     "Título curto e claro em até 90 caracteres. Resumo em até 300 caracteres, em português simples."
 )
 SCHEMA = {
