@@ -21,13 +21,19 @@ API = "https://pncp.gov.br/api/consulta/v1/contratacoes/proposta"
 
 USAR_IA = os.environ.get("USAR_IA", "nao").lower() in ("sim", "true", "1")
 MAX_IA = int(os.environ.get("MAX_IA", "40"))  # teto de itens por rodada (protege os créditos)
+# Onde ele mora: exigência de residência nestas cidades (ou em Goiás) não esconde o item.
+CIDADES_DELE = ["rio verde", "santa helena de goias"]
+UF_DELE = "GO"
+# Sem IA, estas frases do aviso já indicam exigência de residência.
+RESIDENCIA_FRASES = re.compile(r"moradores? de|residentes? (no|em|de|na)|reside[mn]? (no|em|na)|domicilio (no|em|na)|domiciliad|"
+                               r"agentes? culturais? (de|do|da)|propostos por agentes|natural de|titulo de eleitor")
 
 
 def sem_acento(s):
     return "".join(c for c in unicodedata.normalize("NFD", s or "") if unicodedata.category(c) != "Mn").lower()
 
 
-def pegar(url, tentativas=4):
+def pegar(url, tentativas=5):
     for n in range(tentativas):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "mural-oportunidades/1.0", "Accept": "application/json"})
@@ -36,7 +42,7 @@ def pegar(url, tentativas=4):
                 return json.loads(corpo) if corpo.strip() else {}
         except Exception as e:  # a API do PNCP às vezes cai; espera e tenta de novo
             print(f"  aviso: {e} (tentativa {n + 1})")
-            time.sleep(5 * (n + 1))
+            time.sleep(20 * (n + 1))
     raise RuntimeError(f"PNCP não respondeu: {url}")
 
 
@@ -111,6 +117,10 @@ SISTEMA = (
     "Cronograma: só etapas com data escrita no texto, datas no formato AAAA-MM-DD; 'artigo' é o artigo da etapa "
     "(o, a, os, as). Interessa = true se tiver relação com jogos, software, aplicativos, tecnologia, inovação, "
     "gamificação, educação, SENAI, bolsas ou contratação de serviços que ele possa prestar. "
+    "Residência: 'municipio' se o texto exige que o participante more, tenha domicílio, sede ou atue num município; "
+    "'estado' se exige isso num estado; 'regiao' se for numa região; 'nao' se não exige ou não diz. Tema local "
+    "(fotos da cidade, trabalhos sobre o estado) não é exigência de residência. 'local_residencia' = o nome do lugar exigido, "
+    "ou vazio. "
     "Título curto e claro em até 90 caracteres. Resumo em até 300 caracteres, em português simples."
 )
 SCHEMA = {
@@ -127,8 +137,11 @@ SCHEMA = {
             "required": ["etapa", "inicio", "fim", "artigo"], "additionalProperties": False}},
         "interessa": {"type": "boolean"},
         "motivo": {"type": "string"},
+        "residencia": {"type": "string", "enum": ["nao", "municipio", "estado", "regiao"]},
+        "local_residencia": {"type": "string"},
     },
-    "required": ["titulo", "resumo", "tipos", "dinheiro", "valor", "cronograma", "interessa", "motivo"],
+    "required": ["titulo", "resumo", "tipos", "dinheiro", "valor", "cronograma", "interessa", "motivo",
+                 "residencia", "local_residencia"],
     "additionalProperties": False,
 }
 DATA_OK = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -149,6 +162,8 @@ def aplicar_ia(item, ia):
              for e in ia["cronograma"] if e["inicio"] and DATA_OK.match(e["inicio"])]
     extra = [e for e in extra if e[1] != base[1] or e[2] != base[2]]
     item["cron"] = sorted([base] + extra, key=lambda e: e[1] or "9999")
+    item["residencia"] = ia["residencia"]
+    item["local_residencia"] = ia["local_residencia"]
     item["ia"] = "claude-haiku-5-5"
 
 
@@ -194,6 +209,20 @@ def completar_valor(item):
         item["valor_e_total"] = True
 
 
+def marcar_residencia(item):
+    """Tag "exclusivo para residentes": o edital exige morar (ou atuar) em outro lugar que não as cidades dele."""
+    tipo = item.get("residencia")
+    if tipo is None:  # IA ainda não leu: usa as frases do aviso
+        tipo = "municipio" if RESIDENCIA_FRASES.search(sem_acento(item["texto_aviso"])) else "nao"
+    cid = sem_acento(item.get("cid", ""))
+    uf = item.get("cid", "")[-2:]
+    local = sem_acento(item.get("local_residencia") or "")
+    dele = any(c in cid or c in local for c in CIDADES_DELE)
+    if tipo in ("estado", "regiao") and (uf == UF_DELE or "goias" in local):
+        dele = True
+    item["exclusivo_residentes"] = tipo != "nao" and not dele
+
+
 def main():
     regras = json.load(open(ARQ_REGRAS, encoding="utf-8"))
     antigos = {i["id"]: i for i in json.load(open(ARQ_ITENS, encoding="utf-8"))} if os.path.exists(ARQ_ITENS) else {}
@@ -212,7 +241,13 @@ def main():
             it = antigos.pop(k)
             fora[k] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": p, "em": agora, "item": it}
             filtrados += 1
-    for c in coletar_pncp():
+    erro = None
+    try:
+        coletados = coletar_pncp()
+    except RuntimeError as e:  # PNCP fora do ar: mantém os dados de ontem e o site continua no ar
+        erro, coletados = "O PNCP não respondeu nesta coleta; o mural mostra os itens da coleta anterior.", []
+        print(f"AVISO: {e}")
+    for c in coletados:
         it = montar(c)
         if it["id"] in fora:
             continue
@@ -236,7 +271,8 @@ def main():
             atualizados += 1
     print(f"Novos: {novos} | atualizados: {atualizados} | fora do filtro: {filtrados}")
 
-    pendentes = [i for i in antigos.values() if not i.get("ia")]
+    # itens lidos antes da pergunta sobre residência são lidos de novo uma vez
+    pendentes = [i for i in antigos.values() if not i.get("ia") or "residencia" not in i]
     if pendentes and USAR_IA:
         if len(pendentes) > MAX_IA:
             print(f"IA: {len(pendentes)} itens sem classificação; esta rodada lê só {MAX_IA} (teto de segurança)")
@@ -246,11 +282,16 @@ def main():
 
     for i in antigos.values():
         completar_valor(i)
+        marcar_residencia(i)
     lista = sorted(antigos.values(), key=lambda i: i.get("entrou", ""), reverse=True)
     os.makedirs(os.path.dirname(ARQ_ITENS), exist_ok=True)
     json.dump(lista, open(ARQ_ITENS, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(fora, open(ARQ_FORA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    json.dump({"coleta": agora, "itens": len(lista)}, open(os.path.join(RAIZ, "dados", "coleta.json"), "w"))
+    arq_coleta = os.path.join(RAIZ, "dados", "coleta.json")
+    if erro and os.path.exists(arq_coleta):  # guarda a data da última coleta que deu certo
+        agora = json.load(open(arq_coleta)).get("coleta", agora)
+    json.dump({"coleta": agora, "itens": len(lista), **({"erro": erro} if erro else {})},
+              open(arq_coleta, "w"), ensure_ascii=False)
 
 
 if __name__ == "__main__":

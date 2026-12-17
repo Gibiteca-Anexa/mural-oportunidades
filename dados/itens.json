@@ -4,10 +4,10 @@
   "fonte": "PNCP",
   "orgao": "PONTE NOVA CAMARA MUNICIPAL",
   "esfera": "municipal",
-  "t": "Concurso gincana Sua casa, nossa Câmara! 5ª edição - Ponte Nova-MG",
+  "t": "Concurso Gincana Sua casa, nossa Câmara! 5ª edição - Câmara de Ponte Nova-MG",
   "d": [
-   "A Câmara Municipal de Ponte Nova-MG abre concurso para a 5ª edição da gincana Sua casa, nossa Câmara!. Moradores participam de atividades interativas e recebem prêmios diversos, conforme cada categoria do edital.",
-   "Fora do perfil: É uma gincana de participação cidadã com prêmios, sem ligação clara com jogos, software, tecnologia ou contratação de serviços. O aviso não traz datas nem valor por prêmio.",
+   "A Câmara Municipal de Ponte Nova-MG abre concurso da 5ª gincana Sua casa, nossa Câmara!, com atividades interativas. Os prêmios são diversos, por categoria, em prêmios e dinheiro. Valor e datas não constam no texto.",
+   "Fora do perfil: Não há relação com jogos, software ou tecnologia. A gincana é uma ação cívica local, e o participante precisa morar em Ponte Nova-MG, onde o interessado não reside.",
    "Valor total estimado no PNCP: R$ 263.331,32"
   ],
   "url": "https://pncp.gov.br/app/editais/21087648000117/2026/23",
@@ -34,17 +34,102 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": true,
+  "residencia": "municipio",
+  "local_residencia": "Ponte Nova-MG"
+ },
+ {
+  "id": "09420282000150-1-000021/2026",
+  "fonte": "PNCP",
+  "orgao": "CONSELHO REG DE CORRETORES DE IMOVEIS 15 REGIAO",
+  "esfera": "federal",
+  "t": "I Prêmio Colibri Cearense de Comunicação (Concurso nº 01/2026)",
+  "d": [
+   "Concurso do CRECI-15 Ceará que premia trabalhos jornalísticos, culturais e artísticos sobre corretores de imóveis, tecnologia do mercado imobiliário e o CRECI Ceará. Valor do prêmio não informado.",
+   "Por que interessa: O edital aceita trabalhos sobre tecnologia que facilita o trabalho no mercado imobiliário, tema ligado a software e aplicativos. Não há datas nem valor informados no texto.",
+   "Valor total estimado no PNCP: R$ 34.200,00"
+  ],
+  "url": "https://pncp.gov.br/app/editais/09420282000150/2026/21",
+  "link_origem": "contratosgov.com.br/Transparencia/DetalhesContratacao?hsCliente=CRECI-CE&p_idContratacao=2580",
+  "cid": "Fortaleza-CE",
+  "km": 2070,
+  "valor_total": 34200.0,
+  "premio": 34200,
+  "salario": null,
+  "tipos": [],
+  "cron": [
+   [
+    "envio das propostas",
+    "2026-08-20",
+    "2027-01-04",
+    "o"
+   ]
+  ],
+  "publicado": "2026-07-03",
+  "pncp_atualizado": "2026-12-03T10:32:32",
+  "texto_aviso": "Órgão: CONSELHO REG DE CORRETORES DE IMOVEIS 15 REGIAO (Fortaleza-CE).\nObjeto: Seleção e premiação de trabalhos jornalísticos, culturais e artisticos que contribuam para a valorização do mercado imobiliário e a atuação dos corretores de imóveis com os temas: a importância do profissional corretor de imóveis na segurança das transações imobiliárias para realizar o sonho dos brasileiros; a tecnologia que facilita o trabalho dos profissionais do mercado imobiliário; e o CRECI Ceará em defesa da sociedade, a fim de realizar o I Prêmio Colibri Cearense de Comunicação.\nInformações complementares: CONCURSO Nº 01/2026",
+  "entrou": "2026-12-15T17:52",
+  "atualizado": "2026-12-15T17:52",
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": true,
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true,
+  "exclusivo_residentes": false,
+  "residencia": "nao",
+  "local_residencia": ""
+ },
+ {
+  "id": "06928790000156-1-000051/2026",
+  "fonte": "PNCP",
+  "orgao": "MINISTERIO PUBLICO DO ESTADO DO CEARA",
+  "esfera": "estadual",
+  "t": "8º Prêmio do MPCE de Jornalismo (Ceará)",
+  "d": [
+   "O Ministério Público do Ceará seleciona trabalhos jornalísticos sobre Justiça, Direitos e Cidadania. Inscrições só por formulário eletrônico. Não é voltado a jogos ou tecnologia.",
+   "Fora do perfil: Premiação para trabalhos jornalísticos, sem relação com jogos, software, tecnologia ou inovação, e não cita valor por prêmio.",
+   "Valor total estimado no PNCP: R$ 76.000,00"
+  ],
+  "url": "https://pncp.gov.br/app/editais/06928790000156/2026/51",
+  "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92648420002032026",
+  "cid": "Fortaleza-CE",
+  "km": 2070,
+  "valor_total": 76000.0,
+  "premio": 76000,
+  "salario": null,
+  "tipos": [
+   "mostra ou feira"
+  ],
+  "cron": [
+   [
+    "envio das propostas",
+    "2026-10-29",
+    "2026-12-22",
+    "o"
+   ]
+  ],
+  "publicado": "2026-08-13",
+  "pncp_atualizado": "2026-10-29T12:36:08",
+  "texto_aviso": "Órgão: MINISTERIO PUBLICO DO ESTADO DO CEARA (Fortaleza-CE).\nObjeto: Seleção e premiação de trabalhos jornalísticos que abordem o tema “Ministério Público e Transformação Social: Justiça, Direitos e Cidadania”, visando à realização do 8º Prêmio do MPCE de Jornalismo.\nInformações complementares: As inscrições do Prêmio MPCE de Jornalismo serão feitas exclusivamente por meio de formulário eletrônico, que pode ser acessado pelo endereço: http://www.mpce.mp.br/comunicacao/premiojornalismo/ .",
+  "entrou": "2026-12-15T17:52",
+  "atualizado": "2026-12-15T17:52",
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true,
+  "exclusivo_residentes": false,
+  "residencia": "nao",
+  "local_residencia": ""
  },
  {
   "id": "76282656000106-1-000771/2026",
   "fonte": "PNCP",
   "orgao": "MUNICIPIO DE MARINGA",
   "esfera": "municipal",
-  "t": "Concurso público para implantação do Museu da Cidade de Maringá",
+  "t": "Concurso público para implantação do Museu da Cidade de Maringá-PR",
   "d": [
-   "A Prefeitura de Maringá (PR) abriu concurso público para a implantação do Museu da Cidade. O aviso não traz detalhes de valores, datas ou etapas.",
-   "Fora do perfil: O aviso é de concurso público para implantação de museu, sem relação clara com jogos, software ou tecnologia, e não informa remuneração nem datas.",
+   "Concurso público da Prefeitura de Maringá-PR para implantação do Museu da Cidade. O aviso não traz detalhes sobre valores, prazos ou exigências de participação.",
+   "Fora do perfil: O objeto é a implantação de um museu, sem relação com jogos, software, tecnologia, inovação, educação ou contratação de serviços de desenvolvimento. O aviso também não traz informações complementares.",
    "Valor total estimado no PNCP: R$ 1.811.169,66"
   ],
   "url": "https://pncp.gov.br/app/editais/76282656000106/2026/771",
@@ -54,9 +139,7 @@
   "valor_total": 1811169.66,
   "premio": 1811170,
   "salario": null,
-  "tipos": [
-   "contratação"
-  ],
+  "tipos": [],
   "cron": [
    [
     "envio das propostas",
@@ -73,7 +156,10 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false,
+  "residencia": "nao",
+  "local_residencia": ""
  },
  {
   "id": "07074697000194-1-000028/2026",
@@ -82,8 +168,8 @@
   "esfera": "municipal",
   "t": "Edital FMC Manaus: 14 projetos de audiovisual com apoio financeiro",
   "d": [
-   "O Fundo Municipal de Cultura de Manaus seleciona 14 projetos do setor audiovisual, como curtas-metragens e formação de profissionais, com apoio via Termo de Execução Cultural. O texto não informa valor nem prazos.",
-   "Fora do perfil: O edital é voltado a projetos de cinema e audiovisual (curtas-metragens e intercâmbio de profissionais), sem relação com jogos, software, tecnologia, gamificação, SENAI ou contratação de serviços. Não há valor nem datas informadas.",
+   "Seleciona 14 projetos culturais de audiovisual de agentes de Manaus, com apoio financeiro via Termo de Execução Cultural. Inclui curtas-metragens, distribuição e intercâmbio de profissionais. Não informa valor nem datas.",
+   "Fora do perfil: Edital de audiovisual (curtas-metragens e formação), sem relação com jogos, software, aplicativos ou tecnologia.",
    "Valor total estimado no PNCP: R$ 850.000,00"
   ],
   "url": "https://pncp.gov.br/app/editais/07074697000194/2026/28",
@@ -112,17 +198,20 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": true,
+  "residencia": "municipio",
+  "local_residencia": "Manaus-AM"
  },
  {
   "id": "83102806000118-1-000179/2026",
   "fonte": "PNCP",
   "orgao": "MUNICIPIO DE RIO DOS CEDROS",
   "esfera": "municipal",
-  "t": "Concurso fotográfico Cantos e Encantos da Nossa Terra (Rio dos Cedros-SC)",
+  "t": "Concurso fotográfico Cantos e Encantos da Nossa Terra - Rio dos Cedros-SC",
   "d": [
-   "Concurso de fotografias que mostrem arquitetura, natureza, religiosidade e cultura de Rio dos Cedros-SC. Objetivo: incentivar a arte, valorizar a identidade local e promover o turismo. O texto não informa valores nem datas.",
-   "Fora do perfil: O concurso é de fotografia, sem relação com jogos, software, aplicativos, tecnologia, inovação, gamificação, educação, SENAI, bolsas ou contratação de serviços de desenvolvimento.",
+   "Concurso de fotografias de Rio dos Cedros-SC sobre arquitetura, natureza, religiosidade e cultura local, com premiação. Objetivo: fomentar a arte e promover o turismo da cidade.",
+   "Fora do perfil: Concurso de fotografia, sem relação com jogos, software, tecnologia ou os serviços do desenvolvedor. O texto não informa valor do prêmio nem datas.",
    "Valor total estimado no PNCP: R$ 6.000,00"
   ],
   "url": "https://pncp.gov.br/app/editais/83102806000118/2026/179",
@@ -151,7 +240,58 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false,
+  "residencia": "nao",
+  "local_residencia": ""
+ },
+ {
+  "id": "27167477000112-1-000001/2027",
+  "fonte": "PNCP",
+  "orgao": "MUNICIPIO DE SAO MATEUS",
+  "esfera": "municipal",
+  "t": "Concurso de propostas de espetáculos teatrais para o Festival de Teatro de São Mateus 2026",
+  "d": [
+   "A Prefeitura de São Mateus (ES) seleciona por concurso espetáculos de teatro para o Festival de Teatro 2026. As apresentações serão de 25 a 28 de novembro de 2026, no Sítio Histórico Porto de São Mateus.",
+   "Fora do perfil: Edital de teatro, sem relação com jogos, software, tecnologia, educação ou SENAI. O texto não informa valor nem residência exigida.",
+   "Valor total estimado no PNCP: R$ 98.000,00"
+  ],
+  "url": "https://pncp.gov.br/app/editais/27167477000112/2027/1",
+  "link_origem": "",
+  "cid": "São Mateus-ES",
+  "km": 1170,
+  "valor_total": 98000.0,
+  "premio": 98000,
+  "salario": null,
+  "tipos": [
+   "mostra ou feira"
+  ],
+  "cron": [
+   [
+    "envio das propostas",
+    "2026-11-16",
+    "2027-01-15",
+    "o"
+   ],
+   [
+    "apresentações do Festival de Teatro de São Mateus 2026",
+    "2026-11-25",
+    "2026-11-28",
+    "as"
+   ]
+  ],
+  "publicado": "2026-11-17",
+  "pncp_atualizado": "2026-11-17T18:51:58",
+  "texto_aviso": "Órgão: MUNICIPIO DE SAO MATEUS (São Mateus-ES).\nObjeto: SELEÇÃO DE PROPOSTAS ARTÍSTICAS DE ESPETÁCULOS TEATRAIS, MEDIANTE CONCURSO, DESTINADA À COMPOSIÇÃO DA PROGRAMAÇÃO OFICIAL DO FESTIVAL DE TEATRO DE SÃO MATEUS 2026, COM POSTERIOR CONTRATAÇÃO DOS PROPONENTES CLASSIFICADOS PARA REALIZAÇÃO DAS APRESENTAÇÕES NO PERÍODO DE 25 A 28 DE NOVEMBRO DE 2026, NO SÍTIO HISTÓRICO PORTO DE SÃO MATEUSES.\nInformações complementares: A ADOÇÃO DO CONCURSO PÚBLICO CULTURAL GARANTE IGUALDADE DE CONDIÇÕES A TODOS OS PARTICIPANTES, MEDIANTE CRITÉRIOS OBJETIVOS DE AVALIAÇÃO PREVIAMENTE ESTABELECIDOS EM EDITAL, ASSEGURANDO JULGAMENTO TÉCNICO, IMPARCIAL E TRANSPARENTE POR COMISSÃO, AFASTANDO",
+  "entrou": "2026-12-15T17:52",
+  "atualizado": "2026-12-15T17:52",
+  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "interessa": false,
+  "ia": "claude-haiku-5-5",
+  "valor_e_total": true,
+  "exclusivo_residentes": false,
+  "residencia": "nao",
+  "local_residencia": ""
  },
  {
   "id": "76381854000127-1-000138/2026",
@@ -160,8 +300,8 @@
   "esfera": "municipal",
   "t": "Concurso de logomarca para o Hub CDO em Cruzeiro do Oeste-PR",
   "d": [
-   "Prefeitura de Cruzeiro do Oeste-PR abre concurso para criar a logomarca oficial do Hub CDO, espaço de inovação. Os direitos da obra são cedidos gratuitamente ao Município. Não há premiação ou pagamento informado no texto.",
-   "Fora do perfil: Tema ligado a tecnologia e inovação, mas o concurso não paga nada e exige cessão total e gratuita dos direitos patrimoniais da obra, e o aviso não traz datas nem prêmio."
+   "Prefeitura de Cruzeiro do Oeste-PR escolhe, por concurso, a logomarca oficial do Hub CDO, espaço de inovação. Os direitos de autor passam ao município sem custo. O texto não informa prêmio nem datas.",
+   "Fora do perfil: Concurso para criar logomarca com cessão gratuita dos direitos de autor. Não envolve jogos, software ou serviços de desenvolvimento, e não informa prêmio nem datas."
   ],
   "url": "https://pncp.gov.br/app/editais/76381854000127/2026/138",
   "link_origem": null,
@@ -186,17 +326,20 @@
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
-  "ia": "claude-haiku-5-5"
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false,
+  "residencia": "nao",
+  "local_residencia": ""
  },
  {
   "id": "04053157000136-1-000001/2027",
   "fonte": "PNCP",
   "orgao": "CONSELHO REGIONAL DE BIOLOGIA 3 REGIAO",
   "esfera": "federal",
-  "t": "Concurso fotográfico CRBio-03 “Biologia em Cena” com inscrições até 2027-01-14",
+  "t": "Concurso fotográfico CRBio-03 “Biologia em Cena” com 12 fotos selecionadas",
   "d": [
-   "O Conselho Regional de Biologia 3ª Região (Porto Alegre-RS) realiza concurso para selecionar 12 fotos das áreas de Saúde, Meio Ambiente, Educação e Biotecnologia. Critério: melhor conteúdo artístico. Inscrições de 23/11/2026 a 14/01/2027. Não há premiação em dinheiro informada.",
-   "Por que interessa: Concurso fotográfico com tema de biologia e arte, ligado à criatividade e ao olhar artístico. Não paga prêmio nem remuneração, mas pode servir para divulgar trabalho artístico e visual."
+   "O Conselho Regional de Biologia 3 (Porto Alegre-RS) abre concurso de fotos sobre as áreas de Saúde, Meio Ambiente, Educação e Biotecnologia. Serão selecionadas 12 fotos pelo melhor conteúdo artístico. Inscrições de 23/11/2026 a 14/01/2027.",
+   "Fora do perfil: Concurso de fotografia artística sobre temas da biologia, sem relação direta com jogos, software, tecnologia, gamificação ou contratação de serviços. Não há remuneração informada no texto."
   ],
   "url": "https://pncp.gov.br/app/editais/04053157000136/2027/1",
   "link_origem": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92663020000012027",
@@ -205,9 +348,7 @@
   "valor_total": 0.0,
   "premio": null,
   "salario": null,
-  "tipos": [
-   "mostra ou feira"
-  ],
+  "tipos": [],
   "cron": [
    [
     "envio das propostas",
@@ -222,8 +363,11 @@
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
-  "interessa": true,
-  "ia": "claude-haiku-5-5"
+  "interessa": false,
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false,
+  "residencia": "nao",
+  "local_residencia": ""
  },
  {
   "id": "00393272000107-1-000001/2027",
@@ -232,8 +376,8 @@
   "esfera": "federal",
   "t": "IV Prêmio Profissional Sylvia Leser de Mello: Práticas Inovadoras em Psicologia",
   "d": [
-   "Edital do Conselho Federal de Psicologia que define as regras para participar da IV edição do prêmio para práticas inovadoras no exercício da psicologia. O texto enviado não traz valor, prazos nem detalhes das regras.",
-   "Por que interessa: O tema é inovação, o que pode combinar com um projeto de software ou jogo aplicado à psicologia. O aviso enviado é curto e não informa valor, datas nem regras de participação, então vale ler o edital completo antes de decidir.",
+   "Concurso do Conselho Federal de Psicologia que premia práticas inovadoras no exercício da psicologia. O texto fornecido não traz valor, datas nem exigência de residência.",
+   "Fora do perfil: O prêmio é voltado a práticas da psicologia, sem relação com jogos, software, tecnologia ou educação no texto fornecido.",
    "Valor total estimado no PNCP: R$ 24.750,00"
   ],
   "url": "https://pncp.gov.br/app/editais/00393272000107/2027/1",
@@ -243,7 +387,9 @@
   "valor_total": 24750.0,
   "premio": 24750,
   "salario": null,
-  "tipos": [],
+  "tipos": [
+   "mostra ou feira"
+  ],
   "cron": [
    [
     "envio das propostas",
@@ -258,19 +404,22 @@
   "entrou": "2026-12-15T17:52",
   "atualizado": "2026-12-15T17:52",
   "upd": "Item novo no mural (coleta de 15/12/2026).",
-  "interessa": true,
+  "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false,
+  "residencia": "nao",
+  "local_residencia": ""
  },
  {
   "id": "17316563000196-1-000004/2027",
   "fonte": "PNCP",
   "orgao": "BELO HORIZONTE CAMARA MUNICIPAL",
   "esfera": "municipal",
-  "t": "1º Concurso Cultural “O Homem e a Montanha” – Câmara Municipal de Belo Horizonte",
+  "t": "1º Concurso Cultural “O Homem e a Montanha” – Câmara de Belo Horizonte",
   "d": [
-   "Concurso cultural da Câmara Municipal de Belo Horizonte, “O Homem e a Montanha”. Inscrições pelo link do edital e Portal da CMBH. Acompanhamento pelo Portal da CMBH e Diário Oficial do Município.",
-   "Fora do perfil: O aviso não cita jogos, software, tecnologia, educação, SENAI nem contratação; é um concurso cultural sem remuneração informada e sem datas no texto.",
+   "Concurso cultural da Câmara Municipal de Belo Horizonte-MG, com inscrições pelo link do edital e acompanhamento pelo Portal da CMBH e Diário Oficial do Município. Não informa prêmio nem datas.",
+   "Fora do perfil: Concurso cultural sobre o tema 'O Homem e a Montanha', sem relação com jogos, software, tecnologia, educação ou contratação de serviços; o texto não informa prêmio, valor nem datas.",
    "Valor total estimado no PNCP: R$ 12.400,00"
   ],
   "url": "https://pncp.gov.br/app/editais/17316563000196/2027/4",
@@ -297,6 +446,9 @@
   "upd": "Item novo no mural (coleta de 15/12/2026).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
-  "valor_e_total": true
+  "valor_e_total": true,
+  "exclusivo_residentes": false,
+  "residencia": "nao",
+  "local_residencia": ""
  }
 ]
