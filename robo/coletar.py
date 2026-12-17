@@ -1,7 +1,7 @@
 """Robô do Mural de Oportunidades da Gibiteca Anexa.
 
 Roda uma vez por dia no GitHub Actions:
-1. Busca as oportunidades em cada fonte (fonte_*.py): PNCP (concursos, modalidade 3), Ministério da Cultura, IF Goiano, Prefeitura de Rio Verde, Funarte e jams do itch.io.
+1. Busca as oportunidades em cada fonte (fonte_*.py): PNCP (concursos, modalidade 3), Ministério da Cultura, IF Goiano, Prefeitura de Rio Verde, Funarte, jams do itch.io e hackathons do Devpost.
 2. Separa o que é novo e o que foi atualizado desde a última coleta.
 3. Tira, por palavras-chave, o que não é oportunidade (ex.: contrato de gestão).
 4. Se a IA estiver ligada, o Claude Haiku lê só o aviso de cada item novo, em lote.
@@ -9,9 +9,9 @@ Roda uma vez por dia no GitHub Actions:
 """
 import json, os, re, sys, time
 from comum import RAIZ, HOJE, sem_acento
-import fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio
+import fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost
 
-FONTES = [fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
+FONTES = [fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
 ARQ_ITENS = os.path.join(RAIZ, "dados", "itens.json")
 ARQ_FORA = os.path.join(RAIZ, "dados", "fora-do-filtro.json")
 ARQ_REGRAS = os.path.join(RAIZ, "robo", "regras.json")
@@ -42,6 +42,8 @@ SISTEMA = (
     "Regras: use só o que o texto diz; dado ausente fica nulo. "
     f"Tipos possíveis: {', '.join(TIPOS)}; a lista pode ficar vazia se nenhum servir, não force um tipo. "
     "'SENAI' só quando o SENAI aparece como parceiro, vaga ou público. "
+    "Valor sempre em reais: se vier em outra moeda, converta por 1 US$ = R$ 5,50 (ou 1 € = R$ 6) e cite o valor "
+    "original no resumo. "
     "Valor: o valor por projeto, vaga ou prêmio individual (o maior, se houver vários), nunca o total do edital. "
     "Dinheiro: 'prêmio' para premiação, 'salário' para bolsa ou remuneração mensal, 'sem remuneração' se não houver. "
     "Cronograma: só etapas com data escrita no texto, datas no formato AAAA-MM-DD; 'artigo' é o artigo da etapa "
