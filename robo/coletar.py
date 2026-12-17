@@ -1,7 +1,7 @@
 """Robô do Mural de Oportunidades da Gibiteca Anexa.
 
 Roda uma vez por dia no GitHub Actions:
-1. Busca as oportunidades em cada fonte (fonte_*.py): PNCP (concursos, modalidade 3) e Ministério da Cultura.
+1. Busca as oportunidades em cada fonte (fonte_*.py): PNCP (concursos, modalidade 3), Ministério da Cultura, IF Goiano, Prefeitura de Rio Verde, Funarte, jams do itch.io, hackathons do Devpost e jams da RUN.
 2. Separa o que é novo e o que foi atualizado desde a última coleta.
 3. Tira, por palavras-chave, o que não é oportunidade (ex.: contrato de gestão).
 4. Se a IA estiver ligada, o Claude Haiku lê só o aviso de cada item novo, em lote.
@@ -9,9 +9,10 @@ Roda uma vez por dia no GitHub Actions:
 """
 import json, os, re, sys, time
 from comum import RAIZ, HOJE, sem_acento
-import fonte_pncp, fonte_minc
+import fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost, fonte_run
 
-FONTES = [fonte_pncp, fonte_minc]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
+FONTES = [fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost,
+          fonte_run]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
 ARQ_ITENS = os.path.join(RAIZ, "dados", "itens.json")
 ARQ_FORA = os.path.join(RAIZ, "dados", "fora-do-filtro.json")
 ARQ_REGRAS = os.path.join(RAIZ, "robo", "regras.json")
@@ -42,6 +43,8 @@ SISTEMA = (
     "Regras: use só o que o texto diz; dado ausente fica nulo. "
     f"Tipos possíveis: {', '.join(TIPOS)}; a lista pode ficar vazia se nenhum servir, não force um tipo. "
     "'SENAI' só quando o SENAI aparece como parceiro, vaga ou público. "
+    "Valor sempre em reais: se vier em outra moeda, converta por 1 US$ = R$ 5,50 (ou 1 € = R$ 6) e cite o valor "
+    "original no resumo. "
     "Valor: o valor por projeto, vaga ou prêmio individual (o maior, se houver vários), nunca o total do edital. "
     "Dinheiro: 'prêmio' para premiação, 'salário' para bolsa ou remuneração mensal, 'sem remuneração' se não houver. "
     "Cronograma: só etapas com data escrita no texto, datas no formato AAAA-MM-DD; 'artigo' é o artigo da etapa "
@@ -51,9 +54,11 @@ SISTEMA = (
     "'estado' se exige isso num estado; 'regiao' se for numa região; 'nao' se não exige ou não diz. Tema local "
     "(fotos da cidade, trabalhos sobre o estado) não é exigência de residência. 'local_residencia' = o nome do lugar exigido, "
     "ou vazio. "
+    f"Hoje é {HOJE:%Y-%m-%d}: se as inscrições já se encerraram, oportunidade = false. "
     "Oportunidade = true se o texto anuncia algo em que se pode inscrever, concorrer ou submeter (edital, prêmio, "
     "chamada, seleção, bolsa, jam, hackathon) aberto ou que vai abrir; false para notícia institucional, resultado, "
-    "balanço, lei aprovada ou evento sem inscrição. "
+    "balanço, lei aprovada ou evento sem inscrição. Evento ou curso só para servidores ou alunos da própria "
+    "instituição também é false, porque ele não pode participar. "
     "Título curto e claro em até 90 caracteres. Resumo em até 300 caracteres, em português simples."
 )
 SCHEMA = {
@@ -178,6 +183,10 @@ def main():
             it = antigos.pop(k)
             fora[k] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": p, "em": agora, "item": it}
             filtrados += 1
+    # registros sem item (só "já vi") com mais de 1 ano saem, para o arquivo não crescer sem fim
+    limite = (HOJE.replace(year=HOJE.year - 1)).strftime("%Y-%m-%dT%H:%M")
+    for k in [k for k, v in fora.items() if "item" not in v and v.get("em", "") < limite]:
+        del fora[k]
     erros = []
     conhecidos = set(antigos) | set(fora)
     for fonte in FONTES:
@@ -189,6 +198,9 @@ def main():
             continue
         for it in coletados:
             if it["id"] in fora:
+                continue
+            if it.get("so_registrar"):  # visto e descartado pela própria fonte: guarda só a referência
+                fora[it["id"]] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": it["so_registrar"], "em": agora}
                 continue
             motivo = fora_do_filtro(it, seus)
             if motivo:

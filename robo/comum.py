@@ -52,3 +52,38 @@ def data_br(s):
     """'07/12/2026' -> '2026-12-07'"""
     m = re.search(r"(\d{2})/(\d{2})/(\d{4})", s or "")
     return f"{m[3]}-{m[2]}-{m[1]}" if m else None
+
+
+def texto_pdf(url, nome="fonte", limite=8000):
+    """Primeiras páginas de um PDF como texto (para a IA ler o edital). Vazio se não der."""
+    try:
+        import io
+        from pypdf import PdfReader
+        leitor = PdfReader(io.BytesIO(baixar(url, 2, "application/pdf", nome)))
+        partes = []
+        for pg in leitor.pages[:6]:
+            partes.append(pg.extract_text() or "")
+            if sum(map(len, partes)) > limite:
+                break
+        return re.sub(r"\s+\n", "\n", "\n".join(partes))[:limite]
+    except Exception as e:
+        print(f"  aviso ({nome}): não li o PDF {url} ({e})")
+        return ""
+
+
+def ler_rss(xml):
+    """[{titulo, link, data (AAAA-MM-DD), texto, categorias}] de um feed RSS do WordPress."""
+    from email.utils import parsedate_to_datetime
+    saida = []
+    for it in re.findall(r"<item>(.*?)</item>", xml, re.S):
+        def campo(tag):
+            m = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", it, re.S)
+            return re.sub(r"^<!\[CDATA\[|\]\]>$", "", m[1].strip()) if m else ""
+        try:
+            data = parsedate_to_datetime(campo("pubDate")).astimezone(BRT).strftime("%Y-%m-%d")
+        except Exception:
+            data = None
+        saida.append({"titulo": texto_limpo(campo("title")), "link": campo("link"), "data": data,
+                      "texto": texto_limpo(campo("content:encoded") or campo("description")),
+                      "categorias": re.findall(r"<category><!\[CDATA\[(.*?)\]\]>", it)})
+    return saida
