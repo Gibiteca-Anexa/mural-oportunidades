@@ -46,7 +46,7 @@ jobs:
         run: |
           mkdir -p _site/dados
           cp site/* _site/
-          cp dados/itens.json dados/coleta.json _site/dados/
+          cp dados/itens.json dados/coleta.json dados/recorrentes.json _site/dados/
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
         with:
