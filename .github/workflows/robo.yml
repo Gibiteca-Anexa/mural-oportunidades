@@ -29,12 +29,13 @@ jobs:
           python-version: "3.12"
       - run: pip install -q anthropic pypdf
       - name: Coletar e classificar
+        timeout-minutes: 45  # uma fonte travada não segura o robô por horas
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           # Rodada manual: vale a escolha do botão. Rodada diária: IA ligada (decisão de 15/12/2026); para desligar, crie a variável IA_DIARIA=nao.
           USAR_IA: ${{ github.event_name == 'schedule' && (vars.IA_DIARIA || 'sim') || inputs.usar_ia || 'nao' }}
           MAX_IA: ${{ vars.MAX_IA || '40' }}
-        run: python robo/coletar.py
+        run: python -u robo/coletar.py  # -u: o registro aparece ao vivo na aba Actions
       - name: Guardar os dados no repositório
         run: |
           git config user.name "robo-do-mural"
