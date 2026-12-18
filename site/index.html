@@ -167,8 +167,8 @@ background:repeating-linear-gradient(115deg,transparent 0 5px,#ffffff55 5px 6px)
 </div>
 <script>
 (async()=>{
-const ST={novo:['Novo','#e8452c','#fff'],inscrever:['Inscrever','#f2c230','#1d1d1b'],inscrito:['Inscrito','#2f9a4f','#fff'],descartado:['Descartado','#9a9a9a','#fff']};
-const ORD=['novo','inscrever','inscrito','','descartado'];
+const ST={novo:['Novo','#e8452c','#fff'],recorrente:['Recorrente','#8e5bd6','#fff'],inscrever:['Inscrever','#f2c230','#1d1d1b'],inscrito:['Inscrito','#2f9a4f','#fff'],descartado:['Descartado','#9a9a9a','#fff']};
+const ORD=['novo','recorrente','inscrever','inscrito','','descartado'];
 const ICON={hackathon:'<circle cx="20" cy="23" r="14" fill="#1f3d33"/><rect x="16" y="3" width="8" height="5" fill="#1f3d33"/><path d="M20 23 V14" stroke="#fff" stroke-width="3"/>',
 'game jam':'<rect x="4" y="12" width="32" height="18" rx="9" fill="#1f3d33"/><path d="M11 18v6M8 21h6" stroke="#fff" stroke-width="2.5"/><circle cx="27" cy="19" r="2" fill="#fff"/><circle cx="31" cy="23" r="2" fill="#fff"/>',
 fomento:'<path d="M20 36 V18" stroke="#1f3d33" stroke-width="3"/><path d="M20 22 C8 22 6 12 8 8 C16 8 20 14 20 22Z M20 18 C22 8 30 6 34 8 C34 16 26 20 20 18Z" fill="#1f3d33"/>',
@@ -187,10 +187,10 @@ for(const r of recor){if(!r.mes)continue;for(const y of [today.getFullYear()-1,t
  const ab=new Date(y,r.mes-1,r.dia||1),de=(today-ab)/864e5;if(de<-30||de>45)continue;
  const iso=`${y}-${String(r.mes).padStart(2,'0')}-${String(r.dia||1).padStart(2,'0')}`;
  raw.push({id:`rec:${r.nome}:${y}`,fonte:'Calendário',t:`${r.nome} (previsto)`,d:[r.sobre,`Abertura prevista: ${r.dia?r.dia+'/':''}${MES[r.mes-1]}/${y}. ${r.janela||''} Quando o edital real sair, ele aparece como item próprio.`],
-  url:r.link,cid:'Online',km:null,tipos:[r.tipo,'recorrente'].filter(t=>t&&ICON[t]!==undefined),cron:[['abertura prevista',iso,null,'a']],publicado:iso})}}
+  url:r.link,cid:'Online',km:null,tipos:[r.tipo,'recorrente'].filter(t=>t&&ICON[t]!==undefined),cron:[['abertura prevista',iso,null,'a'],['inscrições (janela estimada)',iso,new Date(ab.getTime()+45*864e5).toISOString().slice(0,10),'as']],publicado:iso})}}
 const items=raw.map(r=>{const cron=(r.cron||[]).map(([n,a,b,g])=>[n,ISO(a)||ISO(b),ISO(b),g||'o']).filter(c=>c[1]);
  const semPrazo=!cron.length;if(semPrazo)cron.push(['publicação',ISO(r.publicado)||today,null,'a']);
- return {semPrazo,id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,resLocal:r.local_residencia||''}});
+ return {semPrazo,id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,rec:r.fonte==='Calendário',resLocal:r.local_residencia||''}});
 {const el=document.getElementById('ano');if(el&&recor.length){const sem=recor.filter(r=>!r.mes);
  el.innerHTML='<h3>Calendário do ano: quando cada prêmio costuma abrir</h3>'+MES.map((m,i)=>`<div class="${i===today.getMonth()?'agora':''}"><b>${m}</b>${recor.filter(r=>r.mes===i+1).map(r=>`<a href="${r.link}" target="_blank" rel="noopener" title="${(r.janela||'').replace(/"/g,'')}">${r.nome}</a>`).join('')}</div>`).join('')+(sem.length?`<p class="dim" style="grid-column:1/-1;margin:4px 0 0">Mês a confirmar: ${sem.map(r=>r.nome).join(', ')}.</p>`:'')}}
 const hint=document.querySelector('.hint');if(hint&&coleta.coleta)hint.firstChild.textContent=`Coleta automática (${(coleta.fontes||['PNCP']).join(', ')}) em ${coleta.coleta.slice(8,10)}/${coleta.coleta.slice(5,7)}/${coleta.coleta.slice(0,4)}, ${coleta.coleta.slice(11)}. Distâncias em linha reta a partir de Rio Verde. Suas marcações ficam só neste navegador. `;
@@ -200,7 +200,8 @@ let visto={};try{visto=JSON.parse(localStorage.getItem('mural-visto')||'{}')}cat
 const MANUAL='Notificação marcada por você.';
 for(const it of items){const v=visto[it.id];if(v==='manual')it.upd=MANUAL;else if(v&&v===it.atualizado)it.upd=''} // o "!" volta quando o robô registra novidade
 let saved={},saved2={};try{saved=JSON.parse(localStorage.getItem('mural-itens-r')||'{}');saved2=JSON.parse(localStorage.getItem('mural-itens2-r')||'{}')}catch(e){}
-for(const it of items){if(saved[it.id]!==undefined)it.st=saved[it.id];if(saved2[it.id])Object.assign(it,saved2[it.id]);if(!ST[it.st])it.st='novo'}
+for(const it of items){if(saved[it.id]!==undefined)it.st=saved[it.id];if(saved2[it.id])Object.assign(it,saved2[it.id]);if(!ST[it.st])it.st='novo';
+ if(it.rec&&['novo','recorrente'].includes(it.st))it.st=it.cron[0][1]>today?'recorrente':'novo'} // calendário: roxo até a data costumeira de abertura, depois Novo; se você mudou para Inscrever, Inscrito ou Descartado, fica como você deixou
 const save=()=>{try{for(const i of items){if(!i.upd)visto[i.id]=i.atualizado;else if(i.upd===MANUAL)visto[i.id]='manual';else delete visto[i.id]}localStorage.setItem('mural-visto',JSON.stringify(visto));localStorage.setItem('mural-itens-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,i.st]))));localStorage.setItem('mural-itens2-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,Object.fromEntries(F.map(k=>[k,i[k]]))]))))}catch(e){}};
 const days=(a,b)=>Math.round((b-a)/864e5);
 const f=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
@@ -249,7 +250,7 @@ function card(it){
 <div class="b8 c" data-z="Lugar">${sign(it)}${pop(it,"Lugar")}</div>
 <div class="b9 c" data-dec="${it.id}" title="clique para trocar: sem marca, favorito, sem chance">${dec}</div></article>`}
 const FAM=[
- ['Status',it=>it.st||'novo',[['novo','Novo','#e8452c'],['inscrever','Inscrever','#f2c230'],['inscrito','Inscrito','#2f9a4f'],['descartado','Descartado','#9a9a9a']]],
+ ['Status',it=>it.st||'novo',[['novo','Novo','#e8452c'],['recorrente','Recorrente','#8e5bd6'],['inscrever','Inscrever','#f2c230'],['inscrito','Inscrito','#2f9a4f'],['descartado','Descartado','#9a9a9a']]],
  ['Dinheiro',it=>it.premio?'premio':it.salario?'salario':'sem',[['premio','prêmio (medalha)','#ff9a2e'],['salario','salário (cédula)','#5fae6e'],['sem','sem remuneração','#ffffff']]],
  ['Tipo',it=>it.tipos,Object.keys(ICON).map(k=>[k,k,'#ffffff'])],
  ['Lugar',it=>it.cid,[...new Set(items.map(i=>i.cid))].map(k=>[k,k,'#0b7a3e'])],
@@ -299,7 +300,7 @@ function ico(f,v,l,c){
  if(f==='Residência')return `<span class="rsd">${l}</span>`;
  if(f==='Atualização')return v==='upd'?quest(20)+'<span class="ci">retificação ou novo documento</span>':'<span class="ci">sem atualização</span>';
  return l}
-const SEC=[['U','Atualizações',i=>!!i.upd],['FV','Favoritos',i=>i.dec==='fav'],['D','Em aberto',i=>['novo','inscrever',''].includes(i.st)&&!enc(i)&&!i.res],['R','Exclusivo para residentes',i=>['novo','inscrever',''].includes(i.st)&&!enc(i)],['D2','Inscritos',i=>i.st==='inscrito'],['D3','Encerrados',i=>['novo','inscrever',''].includes(i.st)&&enc(i)],['D4','Descartados',i=>i.st==='descartado']];
+const SEC=[['U','Atualizações',i=>!!i.upd],['FV','Favoritos',i=>i.dec==='fav'],['D','Em aberto',i=>['novo','recorrente','inscrever',''].includes(i.st)&&!enc(i)&&!i.res],['R','Exclusivo para residentes',i=>['novo','recorrente','inscrever',''].includes(i.st)&&!enc(i)],['D2','Inscritos',i=>i.st==='inscrito'],['D3','Encerrados',i=>['novo','recorrente','inscrever',''].includes(i.st)&&enc(i)],['D4','Descartados',i=>i.st==='descartado']];
 const home=i=>SEC.find(x=>x[2](i))[0]; // cada item aparece só na primeira seção que combina
 // posição congelada: enquanto um item está aberto, a lista não se reorganiza; reorganiza ao fechar ou ao abrir outro
 let frozen=null;
@@ -314,7 +315,7 @@ function render(){
  const empty='<p class="dim">Nenhum item com essas tags ativas.</p>';
  let h='';
  if(lay==='lista'||lay==='grade')h=`<div class="list ${lay==='grade'?'grade':''}" style="margin-top:44px">${slots(v)||empty}</div>`;
- else if(lay==='quadro')h=`<div class="kan">${['novo','inscrever','inscrito','','descartado'].map(st=>{const c=v.filter(i=>i.st===st);return `<div class="col"><h3><span>${st?ST[st][0]:'sem status'}</span><span>${c.length}</span></h3><div class="list">${slots(c)}</div></div>`}).join('')}</div>`;
+ else if(lay==='quadro')h=`<div class="kan">${['novo','recorrente','inscrever','inscrito','','descartado'].map(st=>{const c=v.filter(i=>i.st===st);return `<div class="col"><h3><span>${st?ST[st][0]:'sem status'}</span><span>${c.length}</span></h3><div class="list">${slots(c)}</div></div>`}).join('')}</div>`;
  else if(lay==='prazo'){const g=[['Até 7 dias',x=>x!==null&&x<=7],['De 8 a 30 dias',x=>x!==null&&x>7&&x<=30],['Mais de 30 dias',x=>x!==null&&x>30],['Encerrados',x=>x===null]];
   h=g.map(([l,t])=>{const c=v.filter(i=>t(next(i)?.dd??null));return c.length?`<div class="grp"><h3><span>${l}</span><span>${c.length}</span></h3><div class="list">${slots(c)}</div></div>`:''}).join('')||empty;h='<div style="margin-top:20px">'+h+'</div>'}
  else{const L=(sel&&frozen)?frozen:layoutNow();
@@ -322,7 +323,7 @@ function render(){
  list.innerHTML=h;
  
  const n=items.filter(i=>i.st==='novo').length;bang.textContent='! '+n;bang.style.display=n?'':'none';
- foot.textContent='Clique numa linha para abrir o item logo abaixo dela; a bandeira vermelha de "Novo" não some ao abrir: a parte vermelha encolhe e vira cinza conforme o período de inscrição chega ao fim. Itens com retificação ou novo documento ganham o "!" amarelo e ficam sempre em Atualizações, no topo (os filtros não as escondem), até você abrir e fechar o item. Depois vêm Favoritos e as outras seções; cada item aparece só uma vez, na primeira seção que combina. Inscritos, encerrados (prazo de inscrição passou sem você se inscrever) e descartados vão para as seções de baixo. Sem item aberto, o painel da direita filtra a lista (tag opaca esconde os itens com ela). Se uma família inteira está desligada e você liga uma tag, as tags dos itens com ela nessa família ligam sozinhas. Com um item aberto, o painel edita as tags desse item (tag acesa = o item tem a tag; Tipo aceita várias).';0&&({lista:'Lista: um item por linha, na ordem Novo, Inscrever, Inscrito, sem status, Descartado; menos dias primeiro.',grade:'Grade: dois itens lado a lado, na mesma ordem da lista.',quadro:'Quadro por status: uma coluna por status, estilo kanban; role para o lado para ver todas.',prazo:'Por prazo: grupos de até 7 dias, 8 a 30 dias, mais de 30 dias e encerrados.',compacto:'Compacto: uma linha por item; clique numa linha para abrir o item completo logo abaixo dela; clique de novo para fechar (abrir tira o "Novo").'});
+ foot.textContent='Clique numa linha para abrir o item logo abaixo dela; a bandeira vermelha de "Novo" não some ao abrir: a parte vermelha encolhe e vira cinza conforme o período de inscrição chega ao fim. Itens com retificação ou novo documento ganham o "!" amarelo e ficam sempre em Atualizações, no topo (os filtros não as escondem), até você abrir e fechar o item. Depois vêm Favoritos e as outras seções; cada item aparece só uma vez, na primeira seção que combina. A bandeira roxa (Recorrente) marca prêmios e editais do calendário do ano que ainda não chegaram à data em que costumam abrir; nessa data ela vira Novo sozinha, e o edital real, quando sai, aparece como item próprio. Inscritos, encerrados (prazo de inscrição passou sem você se inscrever) e descartados vão para as seções de baixo. Sem item aberto, o painel da direita filtra a lista (tag opaca esconde os itens com ela). Se uma família inteira está desligada e você liga uma tag, as tags dos itens com ela nessa família ligam sozinhas. Com um item aberto, o painel edita as tags desse item (tag acesa = o item tem a tag; Tipo aceita várias).';0&&({lista:'Lista: um item por linha, na ordem Novo, Inscrever, Inscrito, sem status, Descartado; menos dias primeiro.',grade:'Grade: dois itens lado a lado, na mesma ordem da lista.',quadro:'Quadro por status: uma coluna por status, estilo kanban; role para o lado para ver todas.',prazo:'Por prazo: grupos de até 7 dias, 8 a 30 dias, mais de 30 dias e encerrados.',compacto:'Compacto: uma linha por item; clique numa linha para abrir o item completo logo abaixo dela; clique de novo para fechar (abrir tira o "Novo").'});
 }
 layEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){lay=b.dataset.l;keep();render()}});
 famEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
