@@ -14,7 +14,7 @@ LISTAS = ["https://itch.io/jams/upcoming", "https://itch.io/jams/in-progress"]
 MAX_PAGINAS = 6        # 50 jams por página
 MAX_ABERTAS = 30       # jams novas abertas por rodada (o resto fica para amanhã); o itch.io limita o ritmo
 # perfis no itch.io de quem organiza jams que interessam (ex.: "https://fulano.itch.io"). Edite à vontade.
-ORGANIZADORES = []
+ORGANIZADORES = ["https://socketlab.itch.io"]  # André Young (confirmado por ele em 18/12/2026)
 # só prêmio em dinheiro: valor com moeda, "cash prize", "prize pool" ou "prêmio em dinheiro"; "prizes" sozinho não conta
 PREMIO = re.compile(r"(us\s?\$|r\$|usd|€|£)\s?\d|\$\s?\d|\d\s?(usd|dolares|reais)\b|cash prize|prize pool|"
                     r"premio em dinheiro|premiacao em dinheiro|premios em dinheiro", re.I)
@@ -43,7 +43,8 @@ def coletar(conhecidos):
                 break
             time.sleep(1)
     org = [o.rstrip("/") for o in ORGANIZADORES]
-    for caminho, titulo, host in vistas.values():
+    # jams dos organizadores da lista vêm primeiro, para não ficarem fora do limite de MAX_ABERTAS
+    for caminho, titulo, host in sorted(vistas.values(), key=lambda j: j[2] not in org):
         ident = "itch:" + caminho.split("/jam/")[-1]
         if ident in conhecidos:
             continue
