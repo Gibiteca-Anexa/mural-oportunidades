@@ -9,10 +9,10 @@ Roda uma vez por dia no GitHub Actions:
 """
 import json, os, re, sys, time
 from comum import RAIZ, HOJE, sem_acento
-import fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost, fonte_run, fonte_fapeg, fonte_secultgo
+import fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost, fonte_run, fonte_fapeg, fonte_secultgo, fonte_youtube
 
 FONTES = [fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost,
-          fonte_run, fonte_fapeg, fonte_secultgo]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
+          fonte_run, fonte_fapeg, fonte_secultgo, fonte_youtube]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
 ARQ_ITENS = os.path.join(RAIZ, "dados", "itens.json")
 ARQ_FORA = os.path.join(RAIZ, "dados", "fora-do-filtro.json")
 ARQ_REGRAS = os.path.join(RAIZ, "robo", "regras.json")
