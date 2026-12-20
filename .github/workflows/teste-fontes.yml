@@ -35,3 +35,15 @@ jobs:
             -H "Accept-Language: pt-BR,pt;q=0.9" "$U"
           echo "== IPv6"; curl -6 -s -o /dev/null -w "%{http_code}\n" --max-time 30 "$U" || echo "sem IPv6"
           echo "== IP público do runner"; curl -s https://ipinfo.io/json || true
+      - name: Diário Oficial da União - busca de concursos de jogos
+        run: |
+          for u in \
+            "https://www.in.gov.br/consulta/-/buscar/dou?q=%22jogos+digitais%22&s=do3&exactDate=ano&sortType=0" \
+            "https://www.in.gov.br/consulta/-/buscar/dou?q=%22jogos+digitais%22&s=todos&exactDate=mes&sortType=0" \
+            "https://www.in.gov.br/leiturajornal" ; do
+            r=$(curl -4 -s -o /tmp/d -w "%{http_code} %{time_total}s" -L --max-time 90 -A "Mozilla/5.0 (mural-oportunidades)" "$u" || echo "falhou(curl $?)")
+            echo "$r $(wc -c < /tmp/d) bytes  $u"
+            grep -o '"title":"[^"]*"' /tmp/d | head -15
+            grep -o '"urlTitle":"[^"]*"' /tmp/d | head -5
+            grep -o '"pubDate":"[^"]*"' /tmp/d | head -5
+          done
