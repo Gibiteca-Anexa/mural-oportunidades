@@ -1,50 +1,23 @@
 name: Teste de acesso às novas fontes
-# Só confere se o GitHub consegue abrir cada fonte (status HTTP e tamanho). Não grava nada.
-# Rode pela aba Actions quando uma fonte parar de responder.
 on:
   workflow_dispatch:
 jobs:
   testar:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          for u in \
-            "https://www.gov.br/cultura/pt-br/assuntos/noticias" \
-            "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-abertas" \
-            "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026" \
-            "https://goias.gov.br/fapeg/feed/" \
-            "https://goias.gov.br/cultura/feed/" \
-            "https://www.rioverde.go.gov.br/secult/feed/" \
-            "https://eventos.ifgoiano.edu.br/" \
-            "https://itch.io/jams/upcoming" \
-            "https://devpost.com/api/hackathons?themes[]=Gaming&status[]=open" \
-            "https://events.run.world/" ; do
-            r=$(curl -4 -s -o /tmp/p -w "%{http_code} %{time_total}s" -L --max-time 90 -A "Mozilla/5.0 (mural-oportunidades)" "$u" || echo "falhou(curl $?)")
-            echo "$r $(wc -c < /tmp/p) bytes  $u"
-          done
-      - name: goias.gov.br - de onde vem o 403
+      - name: DOU - para onde redireciona
         run: |
-          U="https://goias.gov.br/fapeg/feed/"
-          echo "== cabeçalhos da resposta (UA simples)"
-          curl -4 -s -D - -o /tmp/b -A "Mozilla/5.0 (mural-oportunidades)" "$U" | head -25
-          echo "== início do corpo"; head -c 600 /tmp/b; echo
-          echo "== UA de navegador completo + cabeçalhos de navegador"
-          curl -4 -s -o /tmp/c -w "%{http_code}\n" --compressed \
-            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" \
-            -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" \
-            -H "Accept-Language: pt-BR,pt;q=0.9" "$U"
-          echo "== IPv6"; curl -6 -s -o /dev/null -w "%{http_code}\n" --max-time 30 "$U" || echo "sem IPv6"
-          echo "== IP público do runner"; curl -s https://ipinfo.io/json || true
-      - name: Diário Oficial da União - busca de concursos de jogos
-        run: |
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
           for u in \
             "https://www.in.gov.br/consulta/-/buscar/dou?q=%22jogos+digitais%22&s=do3&exactDate=ano&sortType=0" \
-            "https://www.in.gov.br/consulta/-/buscar/dou?q=%22jogos+digitais%22&s=todos&exactDate=mes&sortType=0" \
-            "https://www.in.gov.br/consulta/-/buscar/dou?q=%22concurso+p%C3%BAblico%22+%22jogos+digitais%22&s=do3&exactDate=personalizado&publishFrom=01-11-2026&publishTo=20-12-2026&sortType=0&delta=50" ; do
-            r=$(curl -4 -s -o /tmp/d -w "%{http_code} %{time_total}s %{url_effective}" -L --max-time 90 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" "$u" || echo "falhou(curl $?)")
-            echo "== $r $(wc -c < /tmp/d) bytes"
-            grep -o 'jsonArray.\{0,3000\}' /tmp/d | head -c 3000; echo
-            grep -c 'BuscaDouPortlet' /tmp/d || true
-            grep -o '<script id="[^"]*params[^"]*"[^>]*>.\{0,1500\}' /tmp/d | head -c 1500; echo
-            grep -o 'resultados\?[^<]\{0,80\}' /tmp/d | head -3
+            "https://www.in.gov.br/web/dou/-/portaria-mcti-n-10.606-de-12-de-dezembro-de-2026-744409514" \
+            "https://www.in.gov.br/leiturajornal?data=18-12-2026&secao=do3" \
+            "https://www.in.gov.br/" ; do
+            echo "=== $u"
+            for ip in 4 6; do
+              curl -$ip -s -o /tmp/d -D /tmp/h --max-time 40 -A "$UA" -H "Accept: text/html" -H "Accept-Language: pt-BR" "$u"; echo "IPv$ip rc=$?"
+              head -1 /tmp/h; grep -i '^location' /tmp/h; echo "$(wc -c < /tmp/d) bytes"
+              grep -o 'jsonArray.\{0,1500\}' /tmp/d | head -c 1500; echo
+            done
           done
+          echo "== IP"; curl -s https://ipinfo.io/json | head -8
