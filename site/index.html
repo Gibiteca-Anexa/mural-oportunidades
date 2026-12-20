@@ -276,6 +276,7 @@ html.ifull,html.ifull body{overflow:hidden}
 @media(max-width:640px){.ttl{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:0;font-size:30px;line-height:1}.selo{margin:0 0 4px;font-size:11px;padding:1px 8px}
  .tools{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:4px;overflow:visible}.tb{padding:4px 9px;font-size:13px;justify-content:center}
  .errb{font-size:13px}.tb{white-space:nowrap}.hm{display:none}}
+.row{scroll-margin-top:12px}
 </style>
 </head>
 <body>
@@ -353,7 +354,7 @@ let gid=0;
 function novoFill(it,x0,x1){const f=newFrac(it),id='nf'+(++gid),cut=(f*100).toFixed(1)+'%';
  return [`<defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x0}" y1="0" x2="${x1}" y2="0"><stop offset="0" stop-color="#e8452c"/><stop offset="${cut}" stop-color="#e8452c"/><stop offset="${cut}" stop-color="#9a9a9a"/><stop offset="1" stop-color="#9a9a9a"/></linearGradient></defs>`,`url(#${id})`,f]}
 function dotFlag(w,h){const s=h/26;return `<svg width="${w}" height="${h}" viewBox="0 0 34 26" role="img" aria-label="sem bandeira"><path d="M2 1 V25" stroke="#8f8f8f" stroke-width="2" stroke-dasharray="2.5 2.5"/><path d="M4 2 H32 L26 10 L32 18 H4Z" fill="none" stroke="#8f8f8f" stroke-width="1.6" stroke-dasharray="2.5 2.2" stroke-linejoin="round"/></svg>`}
-function flag(st,it){if(!st)return dotFlag(96,73);const[l,bg,fg]=ST[st];const w=Math.max(96,l.length*10+30);
+function flag(st,it){if(!st)return dotFlag(120,73);const[l,bg,fg]=ST[st];const w=120; // mesmo tamanho para todos os status (cabe "Recorrente")
  return `<svg width="${w}" height="48" viewBox="0 0 ${w} 48" role="img" aria-label="Status: ${l}"><rect width="4" height="48" fill="#8a6a43"/>${st==='novo'?(()=>{const[d,u,f]=novoFill(it,4,w-2);return d+`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${u}"><title>Inscrições: ${Math.round(f*100)}% do prazo restante</title></path>`})():`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${bg}"/>`}<text x="${(w-10)/2+2}" y="24" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="18" fill="${fg}">${l}</text></svg>`}
 // cor da medalha pelo valor (as cores de antes)
 function mc(v){return v>=10000?'#ff5a1f':v>=5000?'#ff9a2e':'#e2b33c'}
@@ -530,7 +531,12 @@ function act(e){
   if(prev&&prev.upd){prev.upd='';save()} // fechar (ou trocar de) item limpa o "!"
   if(sel===id){sel=null;frozen=null;render();return}
   pick=null;sel=null;frozen=layoutNow();sel=id;openAnim=true; // congela a ordem atual antes de mudar o item aberto
-  render();return}
+  render();
+  // ao trocar de item, o cartão de cima fecha e a linha "sobe": rola até a linha aberta se ela saiu da tela ou o cartão não cabe
+  requestAnimationFrame(()=>{if(full.innerHTML)return;const row=[...list.querySelectorAll('button.row')].find(b=>b.dataset.row===id);if(!row)return;
+   const b=row.getBoundingClientRect(),op=row.nextElementSibling,ob=op&&op.getBoundingClientRect();
+   if(b.top<0||(ob?ob.bottom:b.bottom)>innerHeight)row.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
+  return}
  const art=e.target.closest('.item');if(!art)return;const it=items.find(i=>i.id===art.dataset.id);
 }
 list.addEventListener('click',act);
