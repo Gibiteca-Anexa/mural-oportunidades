@@ -8,11 +8,11 @@ Roda uma vez por dia no GitHub Actions:
 5. Grava tudo em dados/itens.json, que o site lê.
 """
 import json, os, re, sys, time
-from comum import RAIZ, HOJE, sem_acento
-import fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost, fonte_run, fonte_fapeg, fonte_secultgo
+from comum import RAIZ, HOJE, sem_acento, cidade_km
+import fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost, fonte_run, fonte_fapeg, fonte_secultgo, fonte_dou
 
 FONTES = [fonte_pncp, fonte_minc, fonte_ifgoiano, fonte_rioverde, fonte_funarte, fonte_itchio, fonte_devpost,
-          fonte_run, fonte_fapeg, fonte_secultgo]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
+          fonte_run, fonte_fapeg, fonte_secultgo, fonte_dou]  # para incluir uma fonte: crie robo/fonte_x.py com NOME e coletar(conhecidos)
 ARQ_ITENS = os.path.join(RAIZ, "dados", "itens.json")
 ARQ_FORA = os.path.join(RAIZ, "dados", "fora-do-filtro.json")
 ARQ_REGRAS = os.path.join(RAIZ, "robo", "regras.json")
@@ -36,12 +36,13 @@ def fora_do_filtro(item, palavras):
 
 
 # ---------------- IA (Claude Haiku, em lote) ----------------
-TIPOS = ["hackathon", "game jam", "fomento", "contratação", "mostra ou feira", "SENAI"]
+TIPOS = ["concurso", "hackathon", "game jam", "fomento", "contratação", "mostra ou feira", "SENAI"]
 SISTEMA = (
     "Você lê o aviso de uma oportunidade pública (concurso, prêmio, edital) para o Mural de Oportunidades da "
     "Gibiteca Anexa: um desenvolvedor de jogos e software em Rio Verde-GO, instrutor do SENAI, com pós-graduação. "
     "Regras: use só o que o texto diz; dado ausente fica nulo. "
     f"Tipos possíveis: {', '.join(TIPOS)}; a lista pode ficar vazia se nenhum servir, não force um tipo. "
+    "'concurso' para concurso público ou seleção para cargo público (professor, técnico etc.). "
     "'SENAI' só quando o SENAI aparece como parceiro, vaga ou público. "
     "Valor sempre em reais: se vier em outra moeda, converta por 1 US$ = R$ 5,50 (ou 1 € = R$ 6) e cite o valor "
     "original no resumo. "
@@ -49,7 +50,7 @@ SISTEMA = (
     "Dinheiro: 'prêmio' para premiação, 'salário' para bolsa ou remuneração mensal, 'sem remuneração' se não houver. "
     "Cronograma: só etapas com data escrita no texto, datas no formato AAAA-MM-DD; 'artigo' é o artigo da etapa "
     "(o, a, os, as). Interessa = true se tiver relação com jogos, software, aplicativos, tecnologia, inovação, "
-    "gamificação, educação, SENAI, bolsas ou contratação de serviços que ele possa prestar. "
+    "gamificação, educação, SENAI, bolsas, contratação de serviços que ele possa prestar ou concurso para cargo em jogos digitais, design de games ou computação. "
     "Residência: 'municipio' se o texto exige que o participante more, tenha domicílio, sede ou atue num município; "
     "'estado' se exige isso num estado; 'regiao' se for numa região; 'nao' se não exige ou não diz. Tema local "
     "(fotos da cidade, trabalhos sobre o estado) não é exigência de residência. 'local_residencia' = o nome do lugar exigido, "
@@ -59,6 +60,9 @@ SISTEMA = (
     "chamada, seleção, bolsa, jam, hackathon) aberto ou que vai abrir; false para notícia institucional, resultado, "
     "balanço, lei aprovada ou evento sem inscrição. Evento ou curso só para servidores ou alunos da própria "
     "instituição também é false, porque ele não pode participar. "
+    "Local: a cidade da vaga, do campus ou da sede no formato Cidade-UF (ex.: Ituiutaba-MG); vazio se o texto não diz. "
+    "Site: o endereço oficial onde se faz a inscrição ou se lê o edital completo, citado no texto; vazio se não houver. "
+    "Num concurso, diga no resumo o cargo, a área, o número de vagas e a formação exigida. "
     "Título curto e claro em até 90 caracteres. Resumo em até 300 caracteres, em português simples."
 )
 SCHEMA = {
@@ -78,9 +82,11 @@ SCHEMA = {
         "residencia": {"type": "string", "enum": ["nao", "municipio", "estado", "regiao"]},
         "local_residencia": {"type": "string"},
         "oportunidade": {"type": "boolean"},
+        "local": {"type": "string"},
+        "site": {"type": "string"},
     },
     "required": ["oportunidade", "titulo", "resumo", "tipos", "dinheiro", "valor", "cronograma", "interessa", "motivo",
-                 "residencia", "local_residencia"],
+                 "residencia", "local_residencia", "local", "site"],
     "additionalProperties": False,
 }
 DATA_OK = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -106,6 +112,13 @@ def aplicar_ia(item, ia):
     item["oportunidade"] = ia["oportunidade"]
     item["residencia"] = ia["residencia"]
     item["local_residencia"] = ia["local_residencia"]
+    if item.get("local_da_ia"):  # fontes sem cidade nem link próprio (DOU): a IA diz onde é e o site oficial
+        cid, km = cidade_km(ia.get("local"))
+        if cid:
+            item["cid"], item["km"] = cid, km
+        site = (ia.get("site") or "").strip().rstrip(".")
+        if re.match(r"^(https?://)?(www\.)?[\w-]+(\.[\w-]+)+(/\S*)?$", site):
+            item["url"] = site if site.startswith("http") else "https://" + site
     item["ia"] = "claude-haiku-5-5"
 
 
