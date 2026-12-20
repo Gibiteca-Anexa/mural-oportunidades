@@ -582,12 +582,462 @@
   "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
   "em": "2026-12-19T06:28"
  },
+ "itch:gift-jam-2026": {
+  "t": "Gift Jam 2026",
+  "cid": "Online",
+  "url": "https://itch.io/jam/gift-jam-2026",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:defold-gamemaker-jam": {
+  "t": "Defold + GameMaker Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/defold-gamemaker-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:organic-matters-jam": {
+  "t": "The Organic Matters Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/organic-matters-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:trijam-404": {
+  "t": "Trijam #404: The 3 hour game jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/trijam-404",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:playjam-11": {
+  "t": "PlayJam 11",
+  "cid": "Online",
+  "url": "https://itch.io/jam/playjam-11",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:valenpy-2027": {
+  "t": "Valen'Py - Solodev Ren'Py Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/valenpy-2027",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:gdevelop-unofficial-creative-jam": {
+  "t": "GDevelop Creative Community Game Jam #1",
+  "cid": "Online",
+  "url": "https://itch.io/jam/gdevelop-unofficial-creative-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:gaming-like-its-1931": {
+  "t": "Gaming Like It's 1931",
+  "cid": "Online",
+  "url": "https://itch.io/jam/gaming-like-its-1931",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:new-year-new-jam-2027": {
+  "t": "New Year, New Jam 2027",
+  "cid": "Online",
+  "url": "https://itch.io/jam/new-year-new-jam-2027",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:size-game-index-jam-1": {
+  "t": "Size Game Index Jam #1",
+  "cid": "Online",
+  "url": "https://itch.io/jam/size-game-index-jam-1",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:pashtet-jam-11": {
+  "t": "Паштетный Джем #11",
+  "cid": "Online",
+  "url": "https://itch.io/jam/pashtet-jam-11",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:historically-accurate-game-jam-14": {
+  "t": "Historically Accurate Game Jam 14",
+  "cid": "Online",
+  "url": "https://itch.io/jam/historically-accurate-game-jam-14",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:furbruary2027-furry-visual-novel-jam": {
+  "t": "Furbruary 2027 Visual Novel Jam!",
+  "cid": "Online",
+  "url": "https://itch.io/jam/furbruary2027-furry-visual-novel-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:se-ttrpg-jam": {
+  "t": "S+E TTRPG Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/se-ttrpg-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:tiny-jumpy-jam": {
+  "t": "JUMPY JAM",
+  "cid": "Online",
+  "url": "https://itch.io/jam/tiny-jumpy-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:new-years-incremental-game-jam-2027": {
+  "t": "New Years Incremental Game Jam 2027",
+  "cid": "Online",
+  "url": "https://itch.io/jam/new-years-incremental-game-jam-2027",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:howljam": {
+  "t": "Howl.jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/howljam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:rolova-kukhnia-fentezi": {
+  "t": "Рольова кухня — фентезі",
+  "cid": "Online",
+  "url": "https://itch.io/jam/rolova-kukhnia-fentezi",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:the-transhet-jam-3": {
+  "t": "The Transhet Jam #3",
+  "cid": "Online",
+  "url": "https://itch.io/jam/the-transhet-jam-3",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:video-game-genre-jam": {
+  "t": "Video Game Genre Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/video-game-genre-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:retro-summer": {
+  "t": "Retro Summer #32BitJam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/retro-summer",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:shuukura-jam-winter-2027": {
+  "t": "Shuukura (週クラ) Jam Winter 2027",
+  "cid": "Online",
+  "url": "https://itch.io/jam/shuukura-jam-winter-2027",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:public-domain-day-2027": {
+  "t": "Public Domain Day 2027 Game Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/public-domain-day-2027",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:gic-secret-santa-1": {
+  "t": "GIC Secret Santa #1",
+  "cid": "Online",
+  "url": "https://itch.io/jam/gic-secret-santa-1",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "itch:hello-neighbor-game-jam": {
+  "t": "Hello, Neighbor! Gordon Peterson's Game Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/hello-neighbor-game-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-20T06:27"
+ },
+ "devpost:32430": {
+  "t": "AQX Sports Analytics Data Bowl 5.0",
+  "cid": "Online",
+  "url": "https://aqxanalyticsfive.devpost.com/",
+  "palavra": "Devpost: sem prêmio em dinheiro ou só para convidados",
+  "em": "2026-12-20T06:27"
+ },
+ "minc:assuntos/noticias/equipamento-cultural-do-minc-palacio-gustavo-capanema-conquista-premio-internacional-de-iluminacao": {
+  "t": "Palácio Gustavo Capanema vence prêmio internacional de iluminação",
+  "cid": "Nacional",
+  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/equipamento-cultural-do-minc-palacio-gustavo-capanema-conquista-premio-internacional-de-iluminacao",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-20T06:27",
+  "item": {
+   "id": "minc:assuntos/noticias/equipamento-cultural-do-minc-palacio-gustavo-capanema-conquista-premio-internacional-de-iluminacao",
+   "fonte": "MinC",
+   "orgao": "Ministério da Cultura",
+   "esfera": "federal",
+   "t": "Palácio Gustavo Capanema vence prêmio internacional de iluminação",
+   "d": [
+    "Notícia do Ministério da Cultura: o projeto de iluminação do Palácio Gustavo Capanema, no Rio de Janeiro, venceu o LIT Lighting Design Awards 2026. Não é uma oportunidade para inscrição.",
+    "Fora do perfil: Notícia institucional sobre premiação já concedida; não há inscrição, edital ou chamada aberta."
+   ],
+   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/equipamento-cultural-do-minc-palacio-gustavo-capanema-conquista-premio-internacional-de-iluminacao",
+   "cid": "Nacional",
+   "km": null,
+   "premio": null,
+   "salario": null,
+   "tipos": [],
+   "cron": [],
+   "publicado": "2026-12-03",
+   "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-12-03).\nTítulo: Equipamento cultural do MinC, Palácio Gustavo Capanema conquista prêmio internacional de iluminação\nResumo: Projeto desenvolvido pelos estúdios Luminarama, Âmbar e Draeger venceu o LIT Lighting Design Awards 2026 na categoria Heritage Lighting Design integra o processo de restauração do equipamento\nTexto: id=\"content-core\">\n O projeto de iluminação instalado no Palácio Gustavo Capanema, equipamento cultural do Ministério da Cultura (MinC), no Rio de Janeiro (RJ), venceu o LIT Lighting Design Awards 2026, na categoria Heritage Lighting Design, voltada a projetos em patrimônios históricos. A proposta foi desenvolvida para valorizar a arquitetura do edifício sem descaracterizar seus elementos originais e integrou o processo de restauração do Palácio.\n \"O Capanema ganhou vida nova, virou ponto de encontro e convergência. Hoje, recebe visitantes, estudantes, apaixonados pela arquitetura e pelas artes. O projeto de iluminação é fruto de um extenso estudo sobre a vida e obra de Lucio Costa, com objetivo de valorizar cada elemento utilizado por ele nesta obra. Essa é mais uma entrega do Ministério da Cultura e motivo de imenso orgulho para todos nós\", avalia a ministra da Cultura, Margareth Menezes.\n Reinaugurado em maio de 2025, o Palácio Gustavo Capanema, fica sob os cuidados da Secretaria-Executiva do MinC e reúne espaços culturais e áreas abertas à visitação pública, além de gabinetes e instituições vinculadas. “Com a restauração e a reabertura do Palácio Gustavo Capanema, o MinC devolveu à vida pública um dos edifícios mais emblemáticos da arquitetura moderna brasileira e reafirmou sua vocação como espaço de encontro entre o Estado, a cultura e a sociedade. A premiação do projeto de iluminação reconhece também esse trabalho de preservação e valorização do edifício\", afirma o secretário-Executivo do MinC, Márcio Tavares.\n O projeto foi desenvolvido pelos estúdios Luminarama, Estúdio Âmbar e Draeger Studio. Os designers principais são Christina Draeger, Debora Bello e Gabriel Fernandes Vinagre, com assistência de Karine Teixeira. A intervenção integrou o processo de restauração do Palácio feito pela Concrejato Engenharia e buscou recuperar a leitura noturna do edifício sem alterar suas características arquitetônicas.\n A equipe do projeto pesquisou registros históricos para compreender como as fachadas se revelavam em diferentes momentos do dia. Durante o dia, a face norte, marcada pelos brises, predomina nos registros. À noite, a transparência da fachada sul ganha protagonismo. A proposta recupera essa identidade noturna, valorizando a relação entre os espaços internos e externos e a permeabilidade do térreo. O projeto evita refletores externos e mantém sem iluminação os jardins de Burle Marx e as esculturas do entorno, respeitando a concepção do conjunto e reduzindo impactos sobre a fauna noturna e a emissão de luz para o céu.\n Outro desafio foi conciliar a preservação do patrimônio com a eficiência energética. As 140 luminárias históricas previstas por pavimento foram adaptadas para a tecnologia LED, com equipamentos menores integrados às peças originais, preservando sua escala e aparência. Também foram instaladas luminárias embutidas entre a estrutura e a fachada de vidro, que realçam as colunas internas e ajudam a controlar a dispersão da luz.\n Espaço público de cultura \n Construído entre 1937 e 1945 para sediar o então Ministério da Educação e Saúde, o Palácio Gustavo Capanema nasceu de um projeto coletivo liderado por Lucio Costa, com participação de Oscar Niemeyer, Affonso Eduardo Reidy, Carlos Leão, Jorge Moreira e Ernani Vasconcelos, além da consultoria de Le Corbusier. A arquitetura de pilotis, planta livre, fachadas envidraçadas e proteção solar transformou o edifício em referência internacional do modernismo. Seus jardins, projetados por Roberto Burle Marx, e as obras de artistas como Cândido Portinari e Bruno Giorgi integram arquitetura, paisagismo e artes visuais em uma mesma experiência. Tombado em 1948, o conjunto é parte fundamental da história do patrimônio cultural brasileiro.\n A recuperação do edifício combinou conservação e modernização. Conduzida pelo Instituto do Patrimônio Histórico e Artístico Nacional (Iphan), a obra recebeu investimento federal de R$ 84,3 milhões, por meio do Novo PAC. Foram recuperados jardins, mobiliário e espaços internos, além de atualizadas instalações elétricas, hidráulicas, sanitárias e de segurança. A intervenção preparou o Palácio para seguir cumprindo suas funções institucionais e, ao mesmo tempo, receber atividades culturais e visitação pública.\n Categoria \n Cultura, Artes, História e Esportes \n Tags: PALACIO GUSTAVO CAPANEMA SE ARQUITETURA IPHAN \n <div",
+   "entrou": "2026-12-17T07:16",
+   "atualizado": "2026-12-17T07:16",
+   "upd": "Item novo no mural (coleta de 17/12/2026).",
+   "exclusivo_residentes": false,
+   "interessa": false,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
+ "minc:assuntos/noticias/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade": {
+  "t": "Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade",
+  "cid": "Nacional",
+  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-20T06:27",
+  "item": {
+   "id": "minc:assuntos/noticias/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade",
+   "fonte": "MinC",
+   "orgao": "Ministério da Cultura",
+   "esfera": "federal",
+   "t": "Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade",
+   "d": [
+    "Notícia institucional: a Unesco aprovou o Ritual Yaokwa do povo Enawenê Nawê (Mato Grosso) na lista do Patrimônio Cultural Imaterial da Humanidade. Não há inscrição, prêmio ou edital.",
+    "Fora do perfil: Notícia sobre reconhecimento cultural indígena, sem inscrição, vaga ou oportunidade para o desenvolvedor."
+   ],
+   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade",
+   "cid": "Nacional",
+   "km": null,
+   "premio": null,
+   "salario": null,
+   "tipos": [],
+   "cron": [],
+   "publicado": "2026-12-03",
+   "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-12-03).\nTítulo: Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade\nResumo: A inscrição do ritual do povo Enawenê Nawê, do Mato Grosso, em lista da Unesco foi aprovada na madrugada desta quinta-feira (3), na China\nTexto: id=\"content-core\">\n Mais um título internacional para a cultura brasileira: um dia depois de reconhecer o Maracatu como Patrimônio da Humanidade , a Unesco (Organização das Nações Unidas para a Educação, a Ciência e a Cultura) acaba de aprovar também a inclusão do Ritual Yaokwa, do povo indígena Enawenê Nawê, do Mato Grosso, na mesma lista. A decisão do Comitê Intergovernamental para a Salvaguarda do Patrimônio Cultural Imaterial da Unesco se deu na madrugada desta quinta-feira (3), em Xiamen, na China. \n A inclusão na Lista Representativa do Patrimônio Cultural Imaterial da Humanidade significa um compromisso global de salvaguarda de uma expressão cultural que já conta com a proteção do Estado brasileiro. Em 2010, o Ritual Yaokwa foi registrado pelo Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) como Patrimônio Cultural do Brasil, inscrito no Livro das Celebrações. \n A própria Unesco já havia reconhecido formalmente o valor do Yaokwa há quinze anos, mas em contexto distinto, relacionado aos riscos socioambientais enfrentados pelos Enawenê Nawê. Como envolve atividades de pesca, o ritual depende de condições específicas que vêm sendo ameaçadas pelo desmatamento no entorno da terra indígena, por invasões ao território e pela construção de hidrelétricas na bacia do Rio Juruena, principal curso d’água da região. Por essa razão, em 2011, a Unesco havia incluído o ritual em sua Lista do Patrimônio Cultural Imaterial que Requer Medidas Urgentes de Salvaguarda, tornando-se então o único bem cultural brasileiro nessa categoria de extrema vulnerabilidade. \n A decisão tomada pelo Comitê da Unesco na madrugada desta quinta-feira foi a de transferir o ritual dos Enawenê Nawê para a outra lista, a representativa do Patrimônio Cultural Imaterial da Humanidade, com base na apresentação de iniciativas de salvaguarda desenvolvidas nos últimos anos pelos Enawenê Nawê para o enfrentamento desses riscos e a manutenção do seu modo de vida tradicional. \n Capacidade adaptação e resistência \n \"O povo Enawenê Nawê tem demonstrado grande capacidade de adaptação e resistência, construindo estratégias para garantir a continuidade dessa tradição, complementando recursos quando necessário e assegurando que o Yaokwa siga sendo realizado e transmitido às novas gerações, sem perder seus significados culturais fundamentais\", afirmou o presidente do Iphan, Deyvesson Gusmão, em seu discurso de comemoração pela decisão da Unesco. \"Destaco também o papel fundamental do Governo do Brasil na salvaguarda do Ritual Yaokwa. O Ministério da Cultura e o Instituto do Patrimônio Histórico e Artístico Nacional atuaram e continuarão atuando na articulação de políticas publicas que contribuam direta e indiretamente para garantir as condições de produção e reprodução desse patrimônio.\"\n Também presente à cerimônia, a diretora do Departamento de Patrimônio Imaterial do Iphan, Marina Lacerda, explica que o pedido de transferência de listas não teve como base a ausência dos riscos enfrentados - que não deixaram de existir - mas sim a comprovação de capacidade de organização dos Enawenê Nawê para fazer frente a esses riscos. Segundo ela, as ações que o povo indígena tem realizado nos últimos anos, com apoio do Iphan e outras instituições parceiras, como o Museu do Índio, a Universidade Federal do Mato Grosso e a Fundação Nacional dos Povos Indígenas (Funai), têm sido consistentes no sentido do fortalecimento de sua língua e cultura, da promoção de práticas agrícolas tradicionais e da elaboração de um plano de salvaguarda, lançado em 2024, que detalhava ações de curto, médio e longo prazo. \n Para a comitiva brasileira, além de valorizar a manifestação cultural dos Enawenê Nawê, o reconhecimento da Unesco também serviu para reafirmar \"a importância dos povos indígenas como guardiões da floresta, dos rios e da biodiversidade\". Nas palavras do presidente do Iphan, \"em um momento em que o mundo enfrenta os desafios das mudanças climáticas, os conhecimentos tradicionais dos povos indígenas oferecem caminhos concretos para uma relação mais equilibrada e sustentável com o meio ambiente. Proteger suas culturas é também preservar saberes que podem contribuir para as soluções que a humanidade tanto busca\", disse Gusmão.\n O Ritual Yaokwa \n O Ritual Yaokwa (também grafado como Yãkwa) é uma das celebrações mais importantes do ciclo anual do povo indígena Enawenê Nawê, habitante da bacia do rio Juruena, no Mato Grosso. Junto com os rituais Lerohi, Salomã e Kateoko, o Yaokwa compõe um sistema complexo de práticas espirituais e sociais que organizam o tempo, a vida coletiva e a relação com o mundo espiritual e com o território. \n Com duração de aproximadamente sete meses, o Yaokwa marca o início do calendário anual do povo, coincidindo com o período da seca. Nessa fase, os homens partem para realizar a principal pescaria ritual, usando barragens feitas com técnicas tradicionais. A realização do Yaokwa depende de condições ambientais específicas e mobiliza conhecimentos diversos — da agricultura à pesca, da culinária às práticas espirituais. \n Saiba mais sobre o ritual, veja fotos e vídeos no Bem Brasileiro , plataforma do Iphan sobre o Patrimônio Cultural Imaterial do Brasil. \n Categoria \n Cultura, Artes, História e Esportes \n Tags: IPHAN \n <div",
+   "entrou": "2026-12-17T07:16",
+   "atualizado": "2026-12-17T07:16",
+   "upd": "Item novo no mural (coleta de 17/12/2026).",
+   "exclusivo_residentes": false,
+   "interessa": false,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
+ "minc:assuntos/noticias/programa-ciclo-de-saberes-com-mestras-e-mestres-das-culturas-tradicionais-conheca-o-resultado-do-edital": {
+  "t": "Programa Ciclo de Saberes com Mestras e Mestres: resultado do edital",
+  "cid": "Nacional",
+  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/programa-ciclo-de-saberes-com-mestras-e-mestres-das-culturas-tradicionais-conheca-o-resultado-do-edital",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-20T06:27",
+  "item": {
+   "id": "minc:assuntos/noticias/programa-ciclo-de-saberes-com-mestras-e-mestres-das-culturas-tradicionais-conheca-o-resultado-do-edital",
+   "fonte": "MinC",
+   "orgao": "Ministério da Cultura",
+   "esfera": "federal",
+   "t": "Programa Ciclo de Saberes com Mestras e Mestres: resultado do edital",
+   "d": [
+    "O Ministério da Cultura divulgou em 2026-12-01 o resultado do edital que apoia projetos de universidades e institutos federais com mestres da cultura tradicional. O edital já foi concluído, com 13 instituições contempladas.",
+    "Fora do perfil: O edital já tem resultado divulgado e não há inscrições abertas. Além disso, o tema é cultura e educação, sem relação direta com jogos ou software."
+   ],
+   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/programa-ciclo-de-saberes-com-mestras-e-mestres-das-culturas-tradicionais-conheca-o-resultado-do-edital",
+   "cid": "Nacional",
+   "km": null,
+   "premio": 500000,
+   "salario": null,
+   "tipos": [
+    "fomento"
+   ],
+   "cron": [
+    [
+     "Divulgação do resultado do edital",
+     "2026-12-01",
+     null,
+     "o"
+    ]
+   ],
+   "publicado": "2026-12-01",
+   "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-12-01).\nTítulo: Programa Ciclo de Saberes com Mestras e Mestres das Culturas Tradicionais: conheça o resultado do edital\nResumo: Treze instituições foram contempladas pela iniciativa, cujo resultado foi divulgado nesta terça (1ª); estima-se que cerca de 6 mil estudantes da educação básica sejam impactados\nTexto: id=\"content-core\">\n Aproximar Instituições Federais de Ensino Superior ( IFs ), comunidades detentoras de saberes tradicionais e populares e escolas públicas de educação básica. Esse é o objetivo do Programa Ciclo de Saberes com Mestras e Mestres das Culturas Tradicionais e Populares e das Artes, que divulgou nesta terça-feira (1º) o resultado do edital de mesmo nome. Clique aqui e acesse a lista. \n A iniciativa do Ministério da Cultura (MinC), por meio da Secretaria de Formação Artística e Cultural, Livro e Leitura ( Sefli ) , e d a Secretaria de Ci dadania e Diversidade Cultural (SCDC) , e parceria com o Ministério da Educação (MEC), com a Secretaria em Ensino Superior (Sesu) , contempl a agora 13 instituições, sendo 11 universidades federais e duas IFs . \n Ao todo, o programa atende rá nove estados que, com seus projetos, atenderão pelo menos 57 municípios em todas as regiões do país. Serão c erca de 200 mestr a s e mestr e s em mais de 20 manifestações culturais distintas . \n Estima-se que mais de 60 escolas públicas e cerca de 6 mil estudantes da educação básica se jam impactados pela iniciativa , com aulas, oficinas e atividades diversas. \n O edital contou com a participação de 85 instituições distintas, sendo 56 universidades federais - o que representa mais de 80% das universidades do país -, 29 Institutos Federais ( mais de 70% dos IFs do país) . \n \"O Programa Ciclo de Saberes é uma ação pensada na perspectiva da política de formação, compreendo os saberes e as epistemologias desses mestres e mestras na educação brasileira, na promoção da diversid ade e no combate à desigualdade social. Esta ação conjunta é fruto de um acordo de cooperação técnica entre os dois ministérios, com um investimento de R$ 5 milhões \", afirmou o secretário de Formação Artística e Cultural, Livro e Leitura da Sefli , Fabiano Piúba . \n \"O número de inscritos revel ou uma fotografia , não só da demanda, mas uma cartografia que deve ser reconhecida, fomentada e ampliada pelas políticas públicas . Com este programa, estamos promovendo justiça epistêmica com os saberes, ciências e conhecimentos desses mestres lecionando em universidades, escolas e em seus próprios espaços , gerando renda com a definição mínima de 40% do valor dos projetos para remunerar suas aulas \", completou. \n Fabiano Piúba explica, ainda, que a ação fomenta rá uma rede nacional de instituições de ensino superior articuladas em torno do Notório Saber e de projetos que atuam com a presença de mestr a s e metr e s da cultura popular . \n \"Avaliar as propostas submetidas ao edital Ciclo de Saberes de Mestres e Mestras das Culturas Tradicionais e Populares foi um processo de imensa responsabilidade ética e técnica. O volume e a altíssima qualidade das 85 iniciativas inscritas revelam uma rede viva, ancestral e pulsante que pede passagem em todo o país \", afirmou o diretor de Promoção de Culturas Tradicionais e Populares da Secretaria de Cidadania e Diversidade Cultural (SCDC) do Ministério da Cultura (MinC), Tião Soares . \n O dirigente também chama a atenção para o desafio colocado aos avalia dores. \" F azer escolhas diante de projetos tão potentes, que reafirmam na prática a urgência de educar a cultura e culturalizar a educação , é o mais desafiador deste processo . Esse resultado histórico, que garante o protagonismo e o recurso direto na mão de quem detém o saber, demonstra a força da nossa diversidade e o compromisso de transformar resistência em política de Estado\", concluiu . \n Sobre o edital \n O edit al do Programa Ciclo de Saberes com Mestras e Mestres das Culturas Tradicionais e Populares e das Artes disponibilizará R$ 5 milhões de investimento para apoio aos projetos selecionados, distribuídos em duas categorias: A de Escala Ampliada de Impacto : a té 7 projetos, com valor de até R$ 500 mil por projeto ; e a B de Escala Focal de Impacto , a té 6 projetos, com valor de até R$ 250 mil por projeto. \n Os projetos deverão contemplar três linhas de atuação obrigatórias e complementares: Atividades das mestras e dos mestres nas universidades e institutos federais; nos espaços próprios das mestras e dos mestres e nas escolas públicas de educação básica \n O edital teve como objetivo s elecionar e apoiar projetos de Instituições Federais de Ensino Superior destinados à promoção, difusão e valorização dos saberes e fazeres das culturas tradicionais e populares brasileiras, mediante a realização de ciclos de saberes e conhecimentos com mestras e mestres das culturas tradicionais e populares e das artes, lecionando e dando aulas dentro das universidades (disciplinas, aulas-espetáculos, oficinas, compartilhamento de disciplinas com professores), nas escolas de tempo integral nos territórios e nos seus próprios espaços (ateliês, oficinas e terreiros). \n As ações contribuir ão para: \n aproximar os saberes tradicionais e populares das comunidades acadêmicas; \n valorizar as mestras e os mestres como detentores e transmissores de conhecimentos culturais; \n fortalecer a integração entre cultura e educação; \n promover a interação entre ensino, pesquisa e extensão; \n ampliar a participação das culturas tradicionais e populares nos processos formativos; \n fortalecer a relação entre instituições de ensino superior, escolas públicas e comunidades; \n promover a transmissão intergeracional de conhecimentos, histórias, saberes e fazeres; \n valorizar a diversidade cultural brasileira. \n Categoria \n Cultura, Artes, História e Esportes \n Tags: SCDC SEFLI MESTRAS E MESTRES POLITICAS TRADICIONAIS E POPULARES \n <div",
+   "entrou": "2026-12-17T07:16",
+   "atualizado": "2026-12-17T07:16",
+   "upd": "Item novo no mural (coleta de 17/12/2026).",
+   "exclusivo_residentes": false,
+   "interessa": false,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
+ "minc:assuntos/noticias/minc-retifica-resultado-final-do-edital-de-fomento-a-rede-de-pontoes-cultura-viva": {
+  "t": "MinC retifica resultado do Edital de Fomento à Rede de Pontões Cultura Viva",
+  "cid": "Nacional",
+  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-retifica-resultado-final-do-edital-de-fomento-a-rede-de-pontoes-cultura-viva",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-20T06:27",
+  "item": {
+   "id": "minc:assuntos/noticias/minc-retifica-resultado-final-do-edital-de-fomento-a-rede-de-pontoes-cultura-viva",
+   "fonte": "MinC",
+   "orgao": "Ministério da Cultura",
+   "esfera": "federal",
+   "t": "MinC retifica resultado do Edital de Fomento à Rede de Pontões Cultura Viva",
+   "d": [
+    "Retificação do resultado final do edital, com quatro projetos da Região Nordeste e Sudeste reposicionados. As convocações para cadastro no Transferegov já terminaram, por isso não há inscrição aberta.",
+    "Fora do perfil: Edital de fomento cultural para organizações da Rede de Pontões, sem relação com jogos, software ou gamificação. Notícia de retificação de resultado, com prazos já encerrados."
+   ],
+   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-retifica-resultado-final-do-edital-de-fomento-a-rede-de-pontoes-cultura-viva",
+   "cid": "Nacional",
+   "km": null,
+   "premio": null,
+   "salario": null,
+   "tipos": [
+    "fomento"
+   ],
+   "cron": [
+    [
+     "Convocação e cadastramento dos demais selecionados",
+     "2026-11-25",
+     "2026-12-01",
+     "a"
+    ],
+    [
+     "Convocação e cadastramento dos novos selecionados",
+     "2026-11-27",
+     "2026-12-03",
+     "a"
+    ],
+    [
+     "Reunião virtual de tira-dúvidas sobre o Transferegov",
+     "2026-11-27",
+     "2026-11-27",
+     "a"
+    ],
+    [
+     "Reunião virtual de tira-dúvidas sobre o Transferegov",
+     "2026-11-30",
+     "2026-11-30",
+     "a"
+    ]
+   ],
+   "publicado": "2026-11-27",
+   "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-11-27).\nTítulo: MinC retifica resultado final do Edital de Fomento à Rede de Pontões Cultura Viva\nResumo: Medida ajusta a classificação do Eixo 1 (Regional / Territorial), reposicionando quatro projetos nas regiões Nordeste e Sudeste\nTexto: id=\"content-core\">\n O Ministério da Cultura (MinC), por meio da Secretaria de Cidadania e Diversidade Cultural (SCDC), publicou em edição extra do Diário Oficial da União desta quinta-feira (26) uma retificação do resultado final da etapa de seleção do Edital de Fomento à Rede de Pontões Cultura Viva. A medida ajusta a classificação do Eixo 1 (Regional / Territorial), apenas nas categorias da Região Nordeste e Região Sudeste, para assegurar o cumprimento das regras de ações afirmativas do edital. Acesse aqui .\n A retificação afeta quatro projetos, ao reposicionar duas propostas que figuravam como classificadas para condição de selecionadas, provocando consequentemente o remanejamento de outros dois projetos para a lista de classificados em cada uma das categorias.\n Os novos proponentes selecionados já estão oficialmente convocados para a Etapa 3 (Convocação e Cadastramento) e devem incluir seus projetos no sistema Transferegov e a documentação exigida no edital no prazo de sete dias previstos no Edital; ou seja, no período de 27 de novembro a 3 de dezembro de 2026.\n Os demais proponentes selecionados no Resultado Final da Etapa de Seleção, que já foram convocados anteriormente, permanecem com o prazo de convocação inalterado, definido para o período de 25 de novembro a 1º de dezembro de 2026.\n Reuniões de orientação \n Para auxiliar as organizações culturais no preenchimento correto da plataforma, a SCDC realizará duas reuniões virtuais de tira-dúvidas sobre o cadastramento no Transferegov. Os encontros on-line ocorrerão nesta sexta-feira (27), das 15h às 19h, e na próxima segunda-feira (30), das 9h às 13h. Os links de acesso serão enviados diretamente aos e-mails cadastrados pelos proponentes no formulário de inscrição, e o tutorial de apoio já está disponível na pasta virtual do edital.\n O Ministério da Cultura recomenda que as instituições selecionadas verifiquem antecipadamente sua regularidade jurídica, fiscal e tributária. A assinatura final do Termo de Compromisso Cultural (TCC) e o repasse dos recursos dependerão da adimplência do proponente, de parecer técnico conclusivo de habilitação, de verificação jurídica favorável e da disponibilidade orçamentária da pasta.\n Acesse o edtial\n https://mapa.cultura.gov.br/oportunidade/11685 \n Categoria \n Cultura, Artes, História e Esportes \n Tags: SCDC PNCV PONTÕES DE CULTURA Conteúdo relacionado\n 2aretificacaoresultadofinaletapaselecaolistafinaleditalpontoes2026.pdf \n <div",
+   "entrou": "2026-12-17T07:16",
+   "atualizado": "2026-12-17T07:16",
+   "upd": "Item novo no mural (coleta de 17/12/2026).",
+   "exclusivo_residentes": false,
+   "interessa": false,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
+ "minc:assuntos/noticias/minc-divulga-resultado-da-analise-de-recursos-do-3o-lote-do-edital-de-intercambio-cultural-2026": {
+  "t": "MinC divulga resultado de recursos do 3º lote do Edital de Intercâmbio Cultural 2026",
+  "cid": "Nacional",
+  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-divulga-resultado-da-analise-de-recursos-do-3o-lote-do-edital-de-intercambio-cultural-2026",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-20T06:27",
+  "item": {
+   "id": "minc:assuntos/noticias/minc-divulga-resultado-da-analise-de-recursos-do-3o-lote-do-edital-de-intercambio-cultural-2026",
+   "fonte": "MinC",
+   "orgao": "Ministério da Cultura",
+   "esfera": "federal",
+   "t": "MinC divulga resultado de recursos do 3º lote do Edital de Intercâmbio Cultural 2026",
+   "d": [
+    "Notícia do MinC com o resultado da análise de recursos ao 3º lote do Edital de Intercâmbio Cultural 1/2026 (audiovisual no exterior). As contrarrazões podem ser enviadas de 27 a 30 de novembro de 2026 pelo Mapa da Cultura. As inscrições foram em julho de 2026.",
+    "Fora do perfil: Notícia institucional sobre resultado de recursos de um edital cujas inscrições já foram encerradas, sem tema ligado a jogos, software ou tecnologia."
+   ],
+   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-divulga-resultado-da-analise-de-recursos-do-3o-lote-do-edital-de-intercambio-cultural-2026",
+   "cid": "Nacional",
+   "km": null,
+   "premio": null,
+   "salario": null,
+   "tipos": [],
+   "cron": [
+    [
+     "Apresentação de contrarrazões pelo Mapa da Cultura",
+     "2026-11-27",
+     "2026-11-30",
+     "as"
+    ]
+   ],
+   "publicado": "2026-11-26",
+   "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-11-26).\nTítulo: MinC divulga resultado da análise de recursos do 3º lote do Edital de Intercâmbio Cultural 2026\nResumo: Prazo para apresentação de contrarrazões será de 27 a 30 de novembro de 2026\nTexto: id=\"content-core\">\n O Ministério da Cultura (MinC), por meio da Secretaria do Audiovisual (SAV), divulgou, nesta quinta-feira (26), o resultado da análise dos recursos interpostos ao Resultado Preliminar da 3ª Reunião de Enquadramento e Qualificação do Edital de Intercâmbio Cultural MinC nº 1/2026 – Circulação e Participação Audiovisual no Exterior .\n Como é previsto no subitem 15.5 do Edital, os proponentes poderão apresentar contrarrazões em dois dias úteis a partir deste resultado, isto é, de 27 a 30 de novembro.\n A publicação é resultado da análise dos recursos às propostas inscritas no período de 14 a 27 de julho de 2026. As contrarrazões deverão ser apresentadas por meio da plataforma Mapa da Cultura , na oportunidade específica disponibilizada para essa finalidade.\n Categoria \n Cultura, Artes, História e Esportes \n Tags: AUDIOVISUAL SAV INTERCAMBIO \n <div",
+   "entrou": "2026-12-17T07:16",
+   "atualizado": "2026-12-17T07:16",
+   "upd": "Item novo no mural (coleta de 17/12/2026).",
+   "exclusivo_residentes": false,
+   "interessa": false,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
+ "minc:assuntos/noticias/ministerio-da-cultura-abre-selecao-para-24-vagas-em-equipes-da-incubadora-de-organizacoes-culturais-populares-no-amazonas-e-em-rondonia": {
+  "t": "Seleção do MinC para 24 vagas na Incubadora Cultural no AM e em RO",
+  "cid": "Nacional",
+  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ministerio-da-cultura-abre-selecao-para-24-vagas-em-equipes-da-incubadora-de-organizacoes-culturais-populares-no-amazonas-e-em-rondonia",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-20T06:27",
+  "item": {
+   "id": "minc:assuntos/noticias/ministerio-da-cultura-abre-selecao-para-24-vagas-em-equipes-da-incubadora-de-organizacoes-culturais-populares-no-amazonas-e-em-rondonia",
+   "fonte": "MinC",
+   "orgao": "Ministério da Cultura",
+   "esfera": "federal",
+   "t": "Seleção do MinC para 24 vagas na Incubadora Cultural no AM e em RO",
+   "d": [
+    "Vagas remuneradas de R$ 1.800 a R$ 2.500 por mês na Incubadora de Organizações Culturais Populares (AM e RO). Inscrições gratuitas encerradas em 09/12/2026.",
+    "Por que interessa: Oferece bolsas e contratação de prestadores autônomos, mas as inscrições já se encerraram em 09/12/2026."
+   ],
+   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ministerio-da-cultura-abre-selecao-para-24-vagas-em-equipes-da-incubadora-de-organizacoes-culturais-populares-no-amazonas-e-em-rondonia",
+   "cid": "Nacional",
+   "km": null,
+   "premio": null,
+   "salario": 2500,
+   "tipos": [
+    "contratação"
+   ],
+   "cron": [
+    [
+     "Inscrições",
+     null,
+     "2026-12-09",
+     "as"
+    ]
+   ],
+   "publicado": "2026-11-26",
+   "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-11-26).\nTítulo: MinC abre seleção para 24 vagas em equipes da Incubadora de Organizações Culturais Populares no Amazonas e em Rondônia\nResumo: Inscrições gratuitas seguem até 09/12, com bolsas de até R$ 2,5 mil; iniciativa do Programa Nacional dos Comitês de Cultura fortalece coletivos e associações da Região Norte\nTexto: id=\"content-core\">\n Estão abertas, até o dia 9 de dezembro, as inscrições para dois processos seletivos voltados à formação das equipes da Incubadora de Organizações Culturais Populares no Amazonas e em Rondônia. A iniciativa integra o Programa Nacional dos Comitês de Cultura (PNCC), do Ministério da Cultura (MinC), e oferece 24 vagas imediatas, além de cadastro de reserva, com remuneração mensal entre R$ 1.800 e R$ 2.500 para carga horária de 80 horas por mês. \n Os editais são executados em parceria com o Instituto Federal do Amazonas (IFAM), o Instituto Federal de Rondônia (IFRO) e a Fundação de Apoio ao Ensino, Pesquisa, Extensão e Interiorização do IFAM (Faepi). As inscrições são gratuitas. \n Podem concorrer servidores públicos dos Institutos Federais ou de outros órgãos, que atuarão como bolsistas, além de profissionais sem vínculo com o serviço público, contratados como prestadores de serviço autônomos por prazo determinado. \n Incubadora de Organizações Culturais Populares \n Lançada pelo MinC durante o Encontro Regional Centro-Norte do PNCC , a Incubadora de Organizações Culturais Populares é uma estratégia para garantir que os recursos e as políticas culturais cheguem a quem mais precisa. \n Neste primeiro momento, o projeto atende coletivos, associações, redes e iniciativas culturais populares, formalizadas ou não, do Amazonas e de Rondônia, com foco em grupos que historicamente têm menos acesso às políticas públicas. \n A secretária de Articulação Federativa e Comitês de Cultura do MinC, Roberta Martins, destaca o alcance social da iniciativa para a democratização do acesso ao fomento cultural. \n “As incubadoras traduzem, na prática, como funciona um Ministério de portas abertas. Ao oferecermos capacitação técnica e apoio em gestão para os coletivos do Amazonas e de Rondônia estamos atendendo uma demanda importante da sociedade civil organizada. É uma forma também de garantir que a cultura popular tenha autonomia para acessar editais, dialogar com o poder público e fortalecer o Sistema Nacional de Cultura”, declarou. \n A Incubadora vai oferecer formação continuada, mentoria e assessoria técnica gratuita para estruturar a gestão dessas organizações. Entre os temas trabalhados estão a elaboração de projetos culturais, comunicação comunitária, prestação de contas e adequação ao Marco Regulatório das Organizações da Sociedade Civil (MROSC) - conjunto de regras que organiza as parcerias entre o poder público e entidades sem fins lucrativos. \n O projeto atua diretamente nos territórios, respeitando as realidades locais e fortalecendo a rede de fazedores de cultura da Região Norte. A pró-reitora de Extensão do IFAM professora Francisca de Morais, explica como o trabalho será conduzido em campo. \n “O IFAM será responsável pela execução do projeto contando com o apoio técnico do Instituto Federal de Rondônia. As ações incluem diagnóstico territorial, mobilização das organizações culturais, formação continuada, assessoria técnica, incubação institucional e produção de materiais metodológicos”, explicou. \n Ações afirmativas \n Os dois editais adotam medidas de ações afirmativas para promover a igualdade racial, de gênero, a acessibilidade e a valorização dos povos originários e comunidades tradicionais. Há reserva e prioridade de convocação para pessoas negras (pretas e pardas), indígenas e quilombolas (mínimo de 30% das vagas), pessoas com deficiência (mínimo de 10%) e mulheres, pessoas trans e travestis (mínimo de 50% de paridade na equipe). \n Além disso, candidatos autodeclarados indígenas, quilombolas, negros, pessoas com deficiência ou pessoas trans recebem acréscimo de 15% na pontuação curricular da primeira etapa, limitado ao teto de 100 pontos. No Amazonas, nas vagas dos municípios de São Gabriel da Cachoeira e Tabatinga, há ainda prioridade na classificação para candidatos indígenas pertencentes às etnias locais com atuação comunitária comprovada. \n Candidatos que enfrentarem dificuldades de acesso à internet podem contar com pontos de apoio presencial equipados com computador nas unidades do IFAM (em São Gabriel da Cachoeira, Tabatinga e Parintins) e do IFRO (em Porto Velho, Ji-Paraná e Cacoal), mediante agendamento prévio pelo e-mail de cada seleção. \n Serviço \n Processos seletivos da Incubadora de Organizações Culturais Populares \n Inscrições: até 9 de dezembro de 2026 (gratuitas e on-line) \n Bolsa: de R$ 1.800 a R$ 2.500 por mês (carga horária de 80 horas mensais, com período estimado de três meses) \n Editais completos e acompanhamento: https://faepi.org/editais-2026/ \n Amazonas – Edital nº 133/2026 (IFAM / Faepi / MinC) \n Vagas: 16 vagas imediatas + cadastro de reserva. \n Cidades contempladas: Manaus, Parintins, Tabatinga e São Gabriel da Cachoeira. \n Formulário de inscrição: forms.gle/115gK8TsUgUHxABa6 \n Dúvidas e agendamento de apoio presencial: incubadora-minc.proex@ifam.edu.br \n Rondônia – Edital nº 135/2026 (IFRO / IFAM / Faepi / MinC) \n Vagas: 8 vagas imediatas + cadastro de reserva. \n Cidades contempladas: Porto Velho, Ji-Paraná e Cacoal. \n Formulário de inscrição: forms.gle/TsTCZYFbDKM2D2dJ9 \n Dúvidas e agendamento de apoio presencial: incubadoraminc.proex@ifro.edu.br \n Categoria \n Cultura, Artes, História e Esportes \n Tags: SAFCC PNCC ESCRITORIO ESTADUAL DO MINC NO AMAZONAS ESCRITORIO ESTADUAL DO MINC EM RONDONIA \n <div",
+   "entrou": "2026-12-17T07:16",
+   "atualizado": "2026-12-17T07:16",
+   "upd": "Item novo no mural (coleta de 17/12/2026).",
+   "exclusivo_residentes": false,
+   "interessa": true,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
  "run:noir": {
   "t": "RUN.labs: Noir, desafio semanal gratuito de criação na RUN (26 ago a 2 set)",
   "cid": "Online",
   "url": "https://events.run.world/events/noir/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:noir",
    "fonte": "RUN",
@@ -650,7 +1100,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/octoberjam/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:octoberjam",
    "fonte": "RUN",
@@ -707,7 +1157,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/odyssey/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:odyssey",
    "fonte": "RUN",
@@ -764,7 +1214,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/outer-space/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:outer-space",
    "fonte": "RUN",
@@ -827,7 +1277,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/pirates/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:pirates",
    "fonte": "RUN",
@@ -878,7 +1328,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/run-labs-anime/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:run-labs-anime",
    "fonte": "RUN",
@@ -941,7 +1391,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/september-2026-jam/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:september-2026-jam",
    "fonte": "RUN",
@@ -979,7 +1429,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/silk-road/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:silk-road",
    "fonte": "RUN",
@@ -1036,7 +1486,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/stay-awhile/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:stay-awhile",
    "fonte": "RUN",
@@ -1105,7 +1555,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/tiny-worlds/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:tiny-worlds",
    "fonte": "RUN",
@@ -1157,7 +1607,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/trivia-night/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:trivia-night",
    "fonte": "RUN",
@@ -1220,7 +1670,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/viddy-jam/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:viddy-jam",
    "fonte": "RUN",
@@ -1258,7 +1708,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/weather/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:weather",
    "fonte": "RUN",
@@ -1321,7 +1771,7 @@
   "cid": "Goiânia-GO",
   "url": "https://goias.gov.br/cultura/secult-goias-seleciona-33-profissionais-para-oficina-de-pitching-audiovisual/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "secultgo:secult-goias-seleciona-33-profissionais-para-oficina-de-pitching-audiovisual",
    "fonte": "Secult GO",
@@ -1366,7 +1816,7 @@
   "cid": "Goiânia-GO",
   "url": "https://goias.gov.br/cultura/secult-goias-e-sebrae-oferecem-oficina-gratuita-de-pitching-para-profissionais-do-audiovisual/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "secultgo:secult-goias-e-sebrae-oferecem-oficina-gratuita-de-pitching-para-profissionais-do-audiovisual",
    "fonte": "Secult GO",
@@ -1421,7 +1871,7 @@
   "cid": "Goiânia-GO",
   "url": "https://goias.gov.br/cultura/goiania-recebe-72-pilotos-de-25-paises-para-o-goias-fim-intercontinental-games-2026/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "secultgo:goiania-recebe-72-pilotos-de-25-paises-para-o-goias-fim-intercontinental-games-2026",
    "fonte": "Secult GO",
@@ -1466,7 +1916,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-destaca-o-papel-da-arte-e-da-cultura-na-promocao-da-saude-mental",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "minc:assuntos/noticias/minc-destaca-o-papel-da-arte-e-da-cultura-na-promocao-da-saude-mental",
    "fonte": "MinC",
@@ -1515,7 +1965,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-destaca-a-forca-da-arte-popular-e-o-protagonismo-feminino-em-encontro-com-roxinha-lisboa",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "minc:assuntos/noticias/minc-destaca-a-forca-da-arte-popular-e-o-protagonismo-feminino-em-encontro-com-roxinha-lisboa",
    "fonte": "MinC",
@@ -1551,7 +2001,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ibercena-anuncia-selecao-de-projetos-brasileiros-de-teatro-danca-e-circo-na-convocatoria-2026-2027",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "minc:assuntos/noticias/ibercena-anuncia-selecao-de-projetos-brasileiros-de-teatro-danca-e-circo-na-convocatoria-2026-2027",
    "fonte": "MinC",
@@ -1587,7 +2037,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-atualiza-cronograma-do-programa-rouanet-nas-favelas-2",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "minc:assuntos/noticias/minc-atualiza-cronograma-do-programa-rouanet-nas-favelas-2",
    "fonte": "MinC",
@@ -1668,7 +2118,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-divulga-resultado-final-da-3a-reuniao-de-enquadramento-e-qualificacao-do-edital-de-intercambio-cultural",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "minc:assuntos/noticias/minc-divulga-resultado-final-da-3a-reuniao-de-enquadramento-e-qualificacao-do-edital-de-intercambio-cultural",
    "fonte": "MinC",
@@ -1704,7 +2154,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/programa-territorios-da-escrita-curso-nacional-de-escrita-literaria-recebeu-mais-de-22-mil-inscricoes",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "minc:assuntos/noticias/programa-territorios-da-escrita-curso-nacional-de-escrita-literaria-recebeu-mais-de-22-mil-inscricoes",
    "fonte": "MinC",
@@ -1759,7 +2209,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/festival-com-apoio-da-lei-rouanet-promove-laboratorios-formativos-gratuitos-de-artes-visuais-e-tecnologia",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "minc:assuntos/noticias/festival-com-apoio-da-lei-rouanet-promove-laboratorios-formativos-gratuitos-de-artes-visuais-e-tecnologia",
    "fonte": "MinC",
@@ -1808,7 +2258,7 @@
   "cid": "Goiânia-GO",
   "url": "https://eventos.ifgoiano.edu.br/cafe2026/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "ifgoiano:cafe2026",
    "fonte": "IF Goiano",
@@ -1851,7 +2301,7 @@
   "cid": "Ceres-GO",
   "url": "https://eventos.ifgoiano.edu.br/efpibidceres/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "ifgoiano:efpibidceres",
    "fonte": "IF Goiano",
@@ -1894,7 +2344,7 @@
   "cid": "Rio Verde-GO",
   "url": "https://www.rioverde.go.gov.br/mostra-fotografica-consciencia-negra-recebe-inscricoes-ate-17-de-novembro-em-rio-verde/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "rioverde:mostra-fotografica-consciencia-negra-recebe-inscricoes-ate-17-de-novembro-em-rio-verde",
    "fonte": "Rio Verde",
@@ -1938,7 +2388,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/programa-funarte-aberta",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "funarte:2026/programa-funarte-aberta",
    "fonte": "Funarte",
@@ -1973,7 +2423,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/premio-ibero-americano-de-danca",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "funarte:2026/premio-ibero-americano-de-danca",
    "fonte": "Funarte",
@@ -2008,7 +2458,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/programa-funarte-memoria-das-artes",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "funarte:2026/programa-funarte-memoria-das-artes",
    "fonte": "Funarte",
@@ -2043,7 +2493,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/laczos-artisticos-2013-chamada-especial-cplp",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "funarte:2026/laczos-artisticos-2013-chamada-especial-cplp",
    "fonte": "Funarte",
@@ -2078,7 +2528,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/build-in-public/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:build-in-public",
    "fonte": "RUN",
@@ -2140,7 +2590,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/cant-stop-now/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:cant-stop-now",
    "fonte": "RUN",
@@ -2177,7 +2627,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/doodle/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:doodle",
    "fonte": "RUN",
@@ -2239,7 +2689,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/eldritch/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:eldritch",
    "fonte": "RUN",
@@ -2289,7 +2739,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/fat-bear/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:fat-bear",
    "fonte": "RUN",
@@ -2345,7 +2795,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/feel-the-beat/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:feel-the-beat",
    "fonte": "RUN",
@@ -2407,7 +2857,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/folklore/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:folklore",
    "fonte": "RUN",
@@ -2457,7 +2907,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/food-fight/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:food-fight",
    "fonte": "RUN",
@@ -2507,7 +2957,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/full-throttle/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:full-throttle",
    "fonte": "RUN",
@@ -2569,7 +3019,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/glow/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:glow",
    "fonte": "RUN",
@@ -2625,7 +3075,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/harvest/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:harvest",
    "fonte": "RUN",
@@ -2681,7 +3131,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/heartlines/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:heartlines",
    "fonte": "RUN",
@@ -2749,7 +3199,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/heist/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:heist",
    "fonte": "RUN",
@@ -2811,7 +3261,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/idle-hands/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:idle-hands",
    "fonte": "RUN",
@@ -2885,7 +3335,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/liminal/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-19T06:28",
+  "em": "2026-12-20T06:27",
   "item": {
    "id": "run:liminal",
    "fonte": "RUN",
@@ -2923,6 +3373,101 @@
    "entrou": "2026-12-18T06:38",
    "atualizado": "2026-12-18T06:38",
    "upd": "Item novo no mural (coleta de 18/12/2026).",
+   "interessa": true,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
+ "itch:four-games-game-jam-2069": {
+  "t": "Four Games Game Jam 2069 (até US$ 500 em prêmios)",
+  "cid": "Online",
+  "url": "https://itch.io/jam/four-games-game-jam-2069",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-20T06:27",
+  "item": {
+   "id": "itch:four-games-game-jam-2069",
+   "fonte": "itch.io",
+   "orgao": "fourgamesab.itch.io",
+   "esfera": "",
+   "t": "Four Games Game Jam 2069 (até US$ 500 em prêmios)",
+   "d": [
+    "Game jam online de 72 horas com tema escolhido pela comunidade. Prêmios de até US$ 100 (cerca de R$ 550) por vencedor. Está adiada, sem data para voltar.",
+    "Por que interessa: Game jam de desenvolvimento de jogos em HTML5, relacionada ao trabalho com jogos, mas o evento está adiado e sem inscrições abertas."
+   ],
+   "url": "https://itch.io/jam/four-games-game-jam-2069",
+   "cid": "Online",
+   "km": null,
+   "premio": 550,
+   "salario": null,
+   "tipos": [
+    "game jam"
+   ],
+   "cron": [],
+   "cron_oficial": false,
+   "publicado": null,
+   "texto_aviso": "Fonte: itch.io, game jam organizada por https://fourgamesab.itch.io.\nTítulo: Four Games Game Jam 2069 ($500 in Prizes)\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> Four Games Game Jam 2069\n The jam is postponed until our community grows a bit bigger. Join the Discord to hear when it's back on! \r\n The Four Games Game Jam is a yearly game making marathon where individuals and teams make a game that fits a theme in just 72 hours , with up to $500 in prizes and a chance to get published on Steam.\n Beginners are very welcome. Jump in alone, or find a team on our Discord server .\n Quick Links\n Website Discord \n Prizes: Up to $500\n Four Games is exploring publishing and co-development . This jam is our chance to find games we'd love to support.\n 🏆 Community Winner $100 The top-rated game from community voting receives $100, which we hope they'll put toward publishing their game on Steam. \r\n 🍀 Four Games Picks $100 × 4 We'll hand-pick four games we love. Each winner receives $100, which we hope they'll put toward publishing their game on Steam. We may also reach out to discuss publishing. We value enjoyment and presentation the most. \r\n Prize details are still being finalized and may change before the jam begins.\n Theme\n The theme is picked by the community! Suggest ideas and vote on your favourites in our Discord server . The winning theme is revealed when the jam starts.\n Voting Categories\n This jam has four voting criteria:\n 🎯 Theme Does the game match the theme well? \r\n 🎮 Enjoyment Is the game fun to play? \r\n 🎨 Presentation How good does it look and sound? \r\n ♿ Accessibility How accessible is the game? \r\n For accessibility, check out the Game Accessibility Guidelines .\n Rules\n These rules keep the jam fair, fun and open to as many people as possible.\n 🕒 Your game must be made during the jam Everyone starts at the same time, so only begin making your game once the countdown ends and the theme is revealed.\nYou may use pre-existing code, art and audio assets that you have the legal right to use, but don't make anything ahead of time specifically for this jam. \r\n 🌐 Your game must be a Web (HTML5) build on itch.io Upload your game to itch.io as a web build that's playable right in the browser with keyboard and/or mouse, then submit it to the jam. Players shouldn't need to download anything or own any extra hardware.\nDon't host it somewhere else and link to it. Uploads on itch.io are locked during voting, so nobody can change their game after the jam ends.\nWant to add downloadable builds or controller support too? Go for it, as long as the web version works. \r\n Questions about the rules? Ask on our Discord server .\n Useful Stuff\n Other details \r\n The Four Games Game Jam is online, so anyone can join from anywhere, at any age.\n If you're under 13, a parent or guardian should upload the game.\n There's no limit on team size, and you can be in multiple teams. You can submit more than one game.\n Only one person needs to join the jam and submit the game. Teammates who join itch.io can be added as contributors (on your game's page: Edit → More → Admins).\n You can use any game engine you like. Godot, Unity and GameMaker are popular choices, and we recommend Godot !\n Online features like multiplayer servers and leaderboards are fine, but anything hosted outside itch.io must not be changed during voting, except to fix itch.io rule violations.\n Tools and assets \r\n Places to find art, fonts, music and sound effects. Check each asset's license before using it, and credit the creators in your game's description!\n Art \n OpenGameArt (2D + 3D)\n Kenney (2D + 3D)\n CraftPix (2D + 3D)\n Game-Icons (2D)\n Textures.com (Textures)\n Poliigon (Textures)\n Poly.pizza (3D)\n Mixamo (Animations)\n Fonts \n Fontsource \n Font Squirrel \n Google Fonts \n Audio \n Free Music Archive (Music)\n Freesound (SFX)\n OpenGameArt (Music + SFX)\n Kenney (Music + SFX)\n Sonniss (SFX)\n WeLoveIndies (Music + SFX)\n Tools \n BitFontMaker2 (Fonts)\n Photopea (Art)\n sfxr (SFX)\n Chiptone (SFX)\n Bosca Ceoil (Music)\n BeepBox (Music)\n Lospec (Palettes)\n Made with ♥ by Four Games · See you at the jam!",
+   "entrou": "2026-12-20T06:27",
+   "atualizado": "2026-12-20T06:27",
+   "upd": "Item novo no mural (coleta de 20/12/2026).",
+   "interessa": true,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
+ "itch:critterjam": {
+  "t": "Darwin's Critterjam: game jam sobre insetos",
+  "cid": "Online",
+  "url": "https://itch.io/jam/critterjam",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-20T06:27",
+  "item": {
+   "id": "itch:critterjam",
+   "fonte": "itch.io",
+   "orgao": "darwinjam.itch.io",
+   "esfera": "",
+   "t": "Darwin's Critterjam: game jam sobre insetos",
+   "d": [
+    "Game jam de uma semana sobre insetos e pequenas criaturas, organizada por Darwin. Prêmios de £25 por categoria e £75 para o favorito geral (cerca de R$ 150 e R$ 450, conversão não informada no texto). Jogos devem rodar no navegador e não usar IA.",
+    "Por que interessa: Game jam de desenvolvimento de jogos, alinhada ao trabalho do desenvolvedor de jogos."
+   ],
+   "url": "https://itch.io/jam/critterjam",
+   "cid": "Online",
+   "km": null,
+   "premio": null,
+   "salario": null,
+   "tipos": [
+    "game jam"
+   ],
+   "cron": [
+    [
+     "Início da jam",
+     "2027-01-15",
+     null,
+     "o"
+    ],
+    [
+     "Fim da jam",
+     "2027-01-23",
+     null,
+     "o"
+    ],
+    [
+     "Resultados",
+     "2027-01-24",
+     null,
+     "os"
+    ]
+   ],
+   "cron_oficial": false,
+   "publicado": null,
+   "texto_aviso": "Fonte: itch.io, game jam organizada por https://darwinjam.itch.io.\nTítulo: darwin's critterjam\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> hey, i'm darwin ! the critterjam is a week-long game development jam themed around bugs and insects and creepy\ncrawlies and in general just little guys. hosted by me \r\n theme\n i'd like whatever you make to have some sort theming around\n you could be playing as a bug, playing as a bug catcher, anything really! you could make an insect colony sim, a pikmin-like, or a fighting game where bugs battle to the death - it's just got to have bugs in it. or like, things that are adjacent to bugs. bug bug bug bug bug bug bug\nthere will be also be a second theme revealed when the jam begins. this theme may influence how your game plays.... winky face... that means it will.. do that. okay here it comes here's the second theme\n what? there's just a little guy where the theme should be who is that get him out of here\n winners\n every game submitted to the jam will be played and judged by me. they will be ranked in three different categories:\n gameplay - how fun your game is to play\n creativity - how unique / awesome / swag your idea is\n assets - art, music, etc.\n the winner of each category will win £25, and my overall favourite game will receive £75!\n rules\n your game must be made during the jam and should fit with the theme\n no ai!!! \n credit the things you didn't make in your game's description\n your game must run in-browser (i don't want malware on my computer sorry)\n keep your game appropriate no nsfw ok\n extra info\n if you win a prize, make sure you have linked your email on the submission form so i can contact you.\nif you want to contact me, send me an email: hello@darwinjam.com \nalternatively, if you have any questions you can also post them in the community tab of the jam! someone else may also have asked the same question : )\n times / dates: \n jam start: fri 15/1 at 5:30pm gmt\n jam end: sat 23/1 at 12:00am gmt\n results: sun 24/1 at 12:00pm gmt",
+   "entrou": "2026-12-20T06:27",
+   "atualizado": "2026-12-20T06:27",
+   "upd": "Item novo no mural (coleta de 20/12/2026).",
    "interessa": true,
    "oportunidade": false,
    "residencia": "nao",

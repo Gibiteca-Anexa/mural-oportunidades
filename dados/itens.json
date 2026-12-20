@@ -1,5 +1,197 @@
 [
  {
+  "id": "itch:psx-horror-jam-2027",
+  "fonte": "itch.io",
+  "orgao": "gmingassets.itch.io",
+  "esfera": "",
+  "t": "PSX Horror Jam 2027",
+  "d": [
+   "Game jam gratuita de horror com visual de PS1, organizada por G@mingAssets. Crie um jogo curto de terror em nove dias. Sem prêmio em dinheiro; os melhores são divulgados em devlog e redes.",
+   "Por que interessa: Game jam de criação de jogos de horror, com inscrição gratuita e tema relacionado a jogos e tecnologia."
+  ],
+  "url": "https://itch.io/jam/psx-horror-jam-2027",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "início da jam",
+    "2027-01-15",
+    null,
+    "o"
+   ],
+   [
+    "envio dos jogos",
+    null,
+    "2027-01-24",
+    "o"
+   ],
+   [
+    "votação",
+    null,
+    "2027-01-31",
+    "a"
+   ]
+  ],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://gmingassets.itch.io.\nTítulo: PSX Horror Jam 2027\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> Nine days. One theme. Make something that looks like it came off a scratched PS1 disc.\n Welcome to the PSX Horror Jam , hosted by G@mingAssets. Make a short horror game with that crunchy late-90s look: low-poly models, wobbly vertices, pixelated textures, fog and fear.\n Dates (UK time, GMT)\n Starts: Friday 15 January 2027, 18:00\n Submissions close: Sunday 24 January 2027, 18:00\n Voting: until Sunday 31 January 2027, 18:00\n Theme\n Revealed when the jam starts. Start thinking about fog, tapes and empty buildings...\n Rules\n Solo or teams, any size.\n Any engine.\n Use any assets you have the rights to, including free and paid packs from anyone. Credit them on your game page.\n AI-generated or AI-assisted content is allowed, but you must disclose it on your game page (itch's AI disclosure setting).\n No hateful content. Keep the horror scary, not gratuitous (roughly a 15 rating).\n Make the game during the jam. Reusing your own old code is fine; don't go overboard.\n Judging\n Entrants vote on three criteria, each scored 1 to 5:\n Atmosphere : does it unsettle you?\n PSX look : low-poly, wobbly, grainy, lovingly crunchy.\n Fun : is it worth finishing?\n Prizes\n No cash prizes. The best entries will be featured in a G@mingAssets devlog and shared on our X and Bluesky.\n Optional head start\n Want some free PS1-style horror assets? There is a free collection here: Free PSX Horror Assets (the sample packs are AI-assisted). Using it is entirely optional; use whatever you like.\n FAQ\n Is it free to enter? Yes.\n Do I have to use G@mingAssets packs? No. Any assets you have the rights to are fine.\n Can I use AI tools? Yes, but say so on your game page.\n Does it have to be 3D? No, but it should read as PS1-era horror.\n Questions? Ask in the jam's community tab.",
+  "entrou": "2026-12-20T06:27",
+  "atualizado": "2026-12-20T06:27",
+  "upd": "Item novo no mural (coleta de 20/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:bezi-jam-16",
+  "fonte": "itch.io",
+  "orgao": "bezihq.itch.io",
+  "esfera": "",
+  "t": "Bezi Jam 16: game jam mobile com prêmios de US$ 400+",
+  "d": [
+   "Game jam de quatro dias com tema mobile e uma reviravolta secreta. Prêmios em dinheiro, o 1º lugar recebe US$ 150 (R$ 825). Inscrições abertas para jogos feitos com qualquer engine.",
+   "Por que interessa: Game jam de desenvolvimento de jogos com premiação em dinheiro, aberta a todos os participantes, alinhada ao trabalho com jogos e software."
+  ],
+  "url": "https://itch.io/jam/bezi-jam-16",
+  "cid": "Online",
+  "km": null,
+  "premio": 825,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "Revelação dos desafios bônus no Discord",
+    "2027-01-21",
+    null,
+    "a"
+   ],
+   [
+    "Início da jam",
+    "2027-01-22",
+    null,
+    "o"
+   ]
+  ],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://bezihq.itch.io.\nTítulo: Bezi Jam 16 [$400 Prizes] | TAP TO PLAY\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> \n Welcome!\n Bezi Jam 16 is here , and it fits in your pocket. We are heading to PG Connects London , so this jam is all about mobile. Four days, $400+ in prizes, one theme, a secret twist revealed when the jam starts, and a set of bonus challenges you can take on for extra points. There is also a fan art competition running alongside the jam.\n Build your game with whatever engine and tools you like. It does not have to run on a phone. It just has to play like it belongs on one.\n We run these jams to support game developers and to promote good development habits. We are committed to contributing to the game dev community when and where we can, and a jam is one of our favorite ways to do that. Whether this is your first jam or your fiftieth, you are welcome here.\n Tap anywhere to begin. Try to stay focused. \n About Bezi\n A bit about who we are. We believe AI will never replace people. Bezi is a productivity tool, built to take the friction out of the work so you can spend more of your time on the creative decisions only you can make. It is made for game developers by game developers, by a team that has shipped games and knows where the hours really go.\n In practice, Bezi is a development assistant that integrates directly into your game engine, including Unity and Unreal Engine . It indexes your project to provide context-aware help. Whether you are debugging, building editor tools, or prototyping mechanics, it works from your actual project structure and coding style rather than generic answers. You can download Bezi here , or visit our itch.io page .\n Using Bezi is optional . We would love for you to try it and tell us how it fits your workflow, but it is not required to enter or to win.\n Just one more round. As long as nothing comes up. \n Theme\n This jam has a theme and a twist , and your game must use both . The theme is below. The twist stays sealed until the jam starts.\n The Theme \n TAP TO PLAY\n Make a mobile game \n Build a game that captures what mobile gaming is today. It does not have to run on a phone or use touch controls. A mouse click counts as a tap, a drag counts as a swipe, and keyboard controls are fine. What matters is that it plays like a mobile game: quick to pick up, easy to play in short bursts, and hard to put down.\n 📱 Ways to Read TAP TO PLAY One input, endless depth \n Tap, swipe, or hold. Simple to learn, tough to master Numbers go up \n Idle and incremental games where progress keeps building Merge it \n Combine two things into something bigger, again and again Just one more run \n Survivor-likes and roguelite runs that fit into a lunch break Collect 'em all \n Card battlers, creature collectors, and decks worth building Five-minute puzzles \n Bite-sized brain teasers you solve on the bus \r\n Just starting points, not a menu. Twist them, combine them, or ignore them. If it plays like a mobile game, it counts. \n 🎲 Take a swing. Mobile games are familiar territory, so the safe version of this theme is easy to make and easy to forget. The games that stand out take a mobile format somewhere nobody expected, like a merge game that is secretly a horror game, or an idle game that tells a love story. Taking a risk is one of the things every game is scored on, so a bold idea pays off. See Judging & Voting below for how it works.\n 🔒 There is a twist. \n When the jam starts on Friday, January 22 at 12:00am PST , we will reveal a mandatory twist that every game must include. It works alongside TAP TO PLAY and fits any genre, so plan your idea now. Just do not start building yet.\n Why keep it secret? It keeps the jam fair. Everyone starts building at the same moment.\n ⭐ Bonus Challenges\n There will be four optional bonus challenges , and each one you complete adds +1 point to your final score. They are revealed first on our Discord on Thursday, January 21 , 24 hours before the jam starts, and posted here when the jam begins.\n Bzzt. Bzzt. Ignore that for now. \n Join our Discord\n Join our Discord community to connect with fellow developers, find potential teammates, and share progress while you build. Jam updates and live judging days are announced in #community-announcements , and devlogs live in #bezi-showcase . For questions about Bezi, please use #general-discussion .\n Discord members see the bonus challenges first. They are revealed on Discord 24 hours before the jam starts.\n Prizes\n All winners receive cash prizes , and the pool is $400+ . Every game is played and judged live on stream . Best Devlog and Best Fan Art are chosen by the Bezi team.\n 🏆 Track 1: Best in Show\n Open to all participants . Every submitted game is played and scored live on Twitch and YouTube . Winners are announced live during the final judging stream and posted on our Discord .\n 🏆 Best in Show (Judged Live on Stream) 🥇 1st Place $150 🥈 2nd Place $100 🥉 3rd Place $50 \r\n 📝 Track 2: Best Devlog\n Judged by the Bezi team . Open to all participants who post a devlog in #bezi-showcase on our Discord .\n We frame this prize as a communication exercise . Knowing how to explain what you built and why you made the choices you made is a real skill, and it is one of the most valuable things you can show in a portfolio. A clear devlog tells a studio, a teammate, or a future collaborator how you think. That is what we are looking to reward here.\n 📝 Best Devlog (Bezi Team Judged) 🏆 Winner $50 \r\n Focus on your game first. The devlog is meant to be written during the voting period after the jam ends, not during the four days you are building. Finish your game, then tell the story of how you made it.\n Post your devlog in #bezi-showcase on our Discord with the Bezi Jam tag. Tell us about your game, how you built it, and the thinking behind your decisions. Screenshots, GIFs, and video help bring it to life.\n 📋 Devlog Format Game Name and a one-liner descri",
+  "entrou": "2026-12-20T06:27",
+  "atualizado": "2026-12-20T06:27",
+  "upd": "Item novo no mural (coleta de 20/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:webq3-browser-game-jam",
+  "fonte": "itch.io",
+  "orgao": "webq3-gaming.itch.io",
+  "esfera": "",
+  "t": "WEBQ3 Browser Game Jam",
+  "d": [
+   "Game jam online e gratuita para criar um jogo que roda no navegador, sem download nem conta para quem joga. Tema revelado em 2027-01-08; envios até 2027-01-17. Prêmios não são em dinheiro: destaque na página do webq3.games e divulgação.",
+   "Por que interessa: Jam de jogos para navegador (HTML5 ou WASM), alinhada ao trabalho com jogos e software."
+  ],
+  "url": "https://itch.io/jam/webq3-browser-game-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "início da jam e anúncio do tema",
+    "2027-01-08",
+    null,
+    "o"
+   ],
+   [
+    "prazo de envio dos jogos",
+    null,
+    "2027-01-17",
+    "o"
+   ],
+   [
+    "votação",
+    "2027-01-18",
+    "2027-01-23",
+    "a"
+   ],
+   [
+    "divulgação dos resultados",
+    "2027-01-24",
+    null,
+    "os"
+   ]
+  ],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://webq3-gaming.itch.io.\nTítulo: WEBQ3 Browser Game Jam\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> \n Ten days. One theme. A game that runs in the browser.\n WEBQ3 Browser Game Jam is a free, online jam for making a small game that plays in a web browser. No entry fee, no download required of players, no account required of players.\n The theme is announced when the jam starts, at 12:00 PM Central Time (America/Chicago) on Friday, January 8, 2027 . If you have already joined, you will get an email. It will also be posted in this jam's community tab.\n Hosted by WEBQ3 Gaming , a free home for independent games. Playing and publishing there are free. You do not have to publish on WEBQ3 to enter, to be rated, or to win.\n #WEBQ3Jam\n Dates\n All times are America/Chicago (CST, UTC−6 in January). The countdown at the top of this page shows the time in your own timezone. You can also use the converters below.\n Starts / theme drop: Friday, January 8, 2027, 12:00 PM CT (18:00 UTC) — convert \n Submissions close: Sunday, January 17, 2027, 11:59 PM CT (Monday, January 18, 05:59 UTC) — convert \n Voting: Monday, January 18 through Saturday, January 23, 2027, 11:59 PM CT (Sunday, January 24, 05:59 UTC) — convert \n Results: Sunday, January 24, 2027\n How to enter\n Create a free itch.io account if you do not have one, then click Join jam on this page.\n Wait for the theme at start, then make your game.\n Upload a playable browser build to an itch project (HTML5 or WASM is fine: a zip with index.html in the root, or your engine's web export). Mark it as playable in the browser.\n Submit that project to this jam before the deadline, and fill in the required fields (tools, credits, team).\n Solo or a team is fine. There is no team-size limit, but keep it human: everyone listed should have actually worked on the game.\n Rules\n It must run in a browser. HTML5 or WASM web builds only. Windows, Android or other downloads can exist as extras, but the entry we rate is the in-browser game. If it needs a download, a special plugin, or a store install to play, it is not eligible.\n Make it during the jam. Work starts when the theme drops. You may plan, gather reference, and set up an empty itch page beforehand. You may use an engine, framework, or code you already know. You may not submit a game that was already finished, or a slightly reskinned old project.\n Existing engines, libraries and asset packs are allowed if you are allowed to use them and you credit them. Name the tool, the pack, and the author, with a link when you can. Music, fonts and sounds are included.\n The game must be free to play in the browser. No paid unlock to finish the jam version.\n Content. Keep it suitable for players 13 and up. No sexual content, no hate speech, no real-world slurs aimed at a person or group, and no pornographic or gratuitously gory imagery. If your game has violence, jumpscares or heavy themes, say so on the page. Mark the itch project NSFW if it needs it. We will remove entries that break this.\n Be decent to other jammers. No harassment in the community tab, comments or ratings.\n One entry per person or team. You can help friends, but do not submit two games under different accounts.\n Generative AI. If you use generative AI for anything (art, audio, text or code), say so on your itch project's Generative AI disclosure and in your credits. You are still responsible for the result: no plagiarized styles billed as original, and no AI-only asset dumps with no game around them.\n Judging\n This is a ranked jam. After submissions close, anyone who submitted can rate other entries. Voting is submitters only , with a rating queue so each game has a fair chance of being seen. Your individual scores stay private.\n Rate on four criteria, each out of five stars:\n Fun — Is it enjoyable to play?\n Theme — Does it do something with the theme?\n Presentation — How does it look and sound for a jam game?\n Browser play — Does it actually run in a tab, with controls you can figure out, without a painful load?\n itch will also compute an Overall rank from those four. Hosts do not override community votes, except to disqualify a rule break.\n Please play a game for more than a few seconds before you rate it, and leave a short comment if you can. That is the most useful prize most of us get from a jam.\n Prizes\n There is no cash prize and no entry fee. These are the prizes, and they are all free:\n Homepage feature on webq3.games for top-rated entries (overall, plus a few category mentions if the field is large enough: theme, presentation, and a \"play this now\" pick).\n Spotlight posts on WEBQ3's X, Bluesky and Reddit, with real screenshots or footage from your game, never made-up art.\n Featured Dev interview with the overall winner, published by WEBQ3 and shared on those same channels.\n We will confirm the exact number of homepage slots once we see how many games come in, and we will name them when results go up on Sunday, January 24.\n Publishing on webq3.games is not a prize condition and it is not part of judging.\n A voluntary extra, after the jam\n If you want another free home for the browser build, you are welcome to publish it on webq3.games when you are ready. It is free, and it does not require a wallet or a paid account.\n This is optional. It does not change your rating, your eligibility, or your chances at the prizes above. If you would rather keep the game on itch only, that is completely fine.\n Tips\n Ship a small game that boots. A one-screen idea that runs beats a big idea that does not load.\n Put controls on the itch page, and in the first screen of the game if you can.\n Test in Chrome or Firefox, and in a private window, before you submit.\n Credit everyone, including yourself.\n FAQ\n Do I need to use a specific engine? No. Godot, Unity, GameMaker, Construct, Phaser, PlayCanvas, raw HTML and anything else is fine, as long as the playable entry is a browser build.\n Can I start before the ",
+  "entrou": "2026-12-20T06:27",
+  "atualizado": "2026-12-20T06:27",
+  "upd": "Item novo no mural (coleta de 20/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "devpost:32431",
+  "fonte": "Devpost",
+  "orgao": "NJhackers",
+  "esfera": "",
+  "t": "JerseyJam: hackathon online da NJhackers",
+  "d": [
+   "Hackathon online da NJhackers com prêmios de US$ 1.000 (R$ 5.500 convertidos). Temas: iniciante, design e jogos. Envio dos projetos de 23 a 30 de janeiro de 2027.",
+   "Por que interessa: Hackathon com tema de jogos (Gaming) e design, em formato online, compatível com desenvolvimento de jogos e software."
+  ],
+  "url": "https://jerseyjam.devpost.com/",
+  "cid": "Online",
+  "km": null,
+  "premio": 5500,
+  "salario": null,
+  "tipos": [
+   "hackathon"
+  ],
+  "cron": [
+   [
+    "envio dos projetos",
+    "2027-01-23",
+    "2027-01-30",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: Devpost (plataforma de hackathons).\nTítulo: JerseyJam\nHackathon de NJhackers. Prêmios: $ 1,000 (dólares). Temas: Beginner Friendly, Design, Gaming. Local: Online.\nEnvio dos projetos: Jan 23 - 30, 2027\nInscritos: 1",
+  "entrou": "2026-12-20T06:27",
+  "atualizado": "2026-12-20T06:27",
+  "upd": "Item novo no mural (coleta de 20/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "minc:assuntos/noticias/minc-mma-e-ufc-lancam-projeto-ecoar-territorios-no-cariri-cearense",
   "fonte": "MinC",
   "orgao": "Ministério da Cultura",
@@ -1406,151 +1598,14 @@
   "ia": "claude-haiku-5-5"
  },
  {
-  "id": "minc:assuntos/noticias/equipamento-cultural-do-minc-palacio-gustavo-capanema-conquista-premio-internacional-de-iluminacao",
-  "fonte": "MinC",
-  "orgao": "Ministério da Cultura",
-  "esfera": "federal",
-  "t": "Equipamento cultural do MinC, Palácio Gustavo Capanema conquista prêmio internacional de iluminação",
-  "d": [
-   "Projeto desenvolvido pelos estúdios Luminarama, Âmbar e Draeger venceu o LIT Lighting Design Awards 2026 na categoria Heritage Lighting Design integra o processo de restauração do equipamento"
-  ],
-  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/equipamento-cultural-do-minc-palacio-gustavo-capanema-conquista-premio-internacional-de-iluminacao",
-  "cid": "Nacional",
-  "km": null,
-  "premio": null,
-  "salario": null,
-  "tipos": [],
-  "cron": [],
-  "publicado": "2026-12-03",
-  "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-12-03).\nTítulo: Equipamento cultural do MinC, Palácio Gustavo Capanema conquista prêmio internacional de iluminação\nResumo: Projeto desenvolvido pelos estúdios Luminarama, Âmbar e Draeger venceu o LIT Lighting Design Awards 2026 na categoria Heritage Lighting Design integra o processo de restauração do equipamento\nTexto: id=\"content-core\">\n O projeto de iluminação instalado no Palácio Gustavo Capanema, equipamento cultural do Ministério da Cultura (MinC), no Rio de Janeiro (RJ), venceu o LIT Lighting Design Awards 2026, na categoria Heritage Lighting Design, voltada a projetos em patrimônios históricos. A proposta foi desenvolvida para valorizar a arquitetura do edifício sem descaracterizar seus elementos originais e integrou o processo de restauração do Palácio.\n \"O Capanema ganhou vida nova, virou ponto de encontro e convergência. Hoje, recebe visitantes, estudantes, apaixonados pela arquitetura e pelas artes. O projeto de iluminação é fruto de um extenso estudo sobre a vida e obra de Lucio Costa, com objetivo de valorizar cada elemento utilizado por ele nesta obra. Essa é mais uma entrega do Ministério da Cultura e motivo de imenso orgulho para todos nós\", avalia a ministra da Cultura, Margareth Menezes.\n Reinaugurado em maio de 2025, o Palácio Gustavo Capanema, fica sob os cuidados da Secretaria-Executiva do MinC e reúne espaços culturais e áreas abertas à visitação pública, além de gabinetes e instituições vinculadas. “Com a restauração e a reabertura do Palácio Gustavo Capanema, o MinC devolveu à vida pública um dos edifícios mais emblemáticos da arquitetura moderna brasileira e reafirmou sua vocação como espaço de encontro entre o Estado, a cultura e a sociedade. A premiação do projeto de iluminação reconhece também esse trabalho de preservação e valorização do edifício\", afirma o secretário-Executivo do MinC, Márcio Tavares.\n O projeto foi desenvolvido pelos estúdios Luminarama, Estúdio Âmbar e Draeger Studio. Os designers principais são Christina Draeger, Debora Bello e Gabriel Fernandes Vinagre, com assistência de Karine Teixeira. A intervenção integrou o processo de restauração do Palácio feito pela Concrejato Engenharia e buscou recuperar a leitura noturna do edifício sem alterar suas características arquitetônicas.\n A equipe do projeto pesquisou registros históricos para compreender como as fachadas se revelavam em diferentes momentos do dia. Durante o dia, a face norte, marcada pelos brises, predomina nos registros. À noite, a transparência da fachada sul ganha protagonismo. A proposta recupera essa identidade noturna, valorizando a relação entre os espaços internos e externos e a permeabilidade do térreo. O projeto evita refletores externos e mantém sem iluminação os jardins de Burle Marx e as esculturas do entorno, respeitando a concepção do conjunto e reduzindo impactos sobre a fauna noturna e a emissão de luz para o céu.\n Outro desafio foi conciliar a preservação do patrimônio com a eficiência energética. As 140 luminárias históricas previstas por pavimento foram adaptadas para a tecnologia LED, com equipamentos menores integrados às peças originais, preservando sua escala e aparência. Também foram instaladas luminárias embutidas entre a estrutura e a fachada de vidro, que realçam as colunas internas e ajudam a controlar a dispersão da luz.\n Espaço público de cultura \n Construído entre 1937 e 1945 para sediar o então Ministério da Educação e Saúde, o Palácio Gustavo Capanema nasceu de um projeto coletivo liderado por Lucio Costa, com participação de Oscar Niemeyer, Affonso Eduardo Reidy, Carlos Leão, Jorge Moreira e Ernani Vasconcelos, além da consultoria de Le Corbusier. A arquitetura de pilotis, planta livre, fachadas envidraçadas e proteção solar transformou o edifício em referência internacional do modernismo. Seus jardins, projetados por Roberto Burle Marx, e as obras de artistas como Cândido Portinari e Bruno Giorgi integram arquitetura, paisagismo e artes visuais em uma mesma experiência. Tombado em 1948, o conjunto é parte fundamental da história do patrimônio cultural brasileiro.\n A recuperação do edifício combinou conservação e modernização. Conduzida pelo Instituto do Patrimônio Histórico e Artístico Nacional (Iphan), a obra recebeu investimento federal de R$ 84,3 milhões, por meio do Novo PAC. Foram recuperados jardins, mobiliário e espaços internos, além de atualizadas instalações elétricas, hidráulicas, sanitárias e de segurança. A intervenção preparou o Palácio para seguir cumprindo suas funções institucionais e, ao mesmo tempo, receber atividades culturais e visitação pública.\n Categoria \n Cultura, Artes, História e Esportes \n Tags: PALACIO GUSTAVO CAPANEMA SE ARQUITETURA IPHAN \n <div",
-  "entrou": "2026-12-17T07:16",
-  "atualizado": "2026-12-17T07:16",
-  "upd": "Item novo no mural (coleta de 17/12/2026).",
-  "exclusivo_residentes": false
- },
- {
-  "id": "minc:assuntos/noticias/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade",
-  "fonte": "MinC",
-  "orgao": "Ministério da Cultura",
-  "esfera": "federal",
-  "t": "Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade",
-  "d": [
-   "A inscrição do ritual do povo Enawenê Nawê, do Mato Grosso, em lista da Unesco foi aprovada na madrugada desta quinta-feira (3), na China"
-  ],
-  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade",
-  "cid": "Nacional",
-  "km": null,
-  "premio": null,
-  "salario": null,
-  "tipos": [],
-  "cron": [],
-  "publicado": "2026-12-03",
-  "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-12-03).\nTítulo: Ritual indígena Yaokwa é declarado Patrimônio Cultural da Humanidade\nResumo: A inscrição do ritual do povo Enawenê Nawê, do Mato Grosso, em lista da Unesco foi aprovada na madrugada desta quinta-feira (3), na China\nTexto: id=\"content-core\">\n Mais um título internacional para a cultura brasileira: um dia depois de reconhecer o Maracatu como Patrimônio da Humanidade , a Unesco (Organização das Nações Unidas para a Educação, a Ciência e a Cultura) acaba de aprovar também a inclusão do Ritual Yaokwa, do povo indígena Enawenê Nawê, do Mato Grosso, na mesma lista. A decisão do Comitê Intergovernamental para a Salvaguarda do Patrimônio Cultural Imaterial da Unesco se deu na madrugada desta quinta-feira (3), em Xiamen, na China. \n A inclusão na Lista Representativa do Patrimônio Cultural Imaterial da Humanidade significa um compromisso global de salvaguarda de uma expressão cultural que já conta com a proteção do Estado brasileiro. Em 2010, o Ritual Yaokwa foi registrado pelo Instituto do Patrimônio Histórico e Artístico Nacional (Iphan) como Patrimônio Cultural do Brasil, inscrito no Livro das Celebrações. \n A própria Unesco já havia reconhecido formalmente o valor do Yaokwa há quinze anos, mas em contexto distinto, relacionado aos riscos socioambientais enfrentados pelos Enawenê Nawê. Como envolve atividades de pesca, o ritual depende de condições específicas que vêm sendo ameaçadas pelo desmatamento no entorno da terra indígena, por invasões ao território e pela construção de hidrelétricas na bacia do Rio Juruena, principal curso d’água da região. Por essa razão, em 2011, a Unesco havia incluído o ritual em sua Lista do Patrimônio Cultural Imaterial que Requer Medidas Urgentes de Salvaguarda, tornando-se então o único bem cultural brasileiro nessa categoria de extrema vulnerabilidade. \n A decisão tomada pelo Comitê da Unesco na madrugada desta quinta-feira foi a de transferir o ritual dos Enawenê Nawê para a outra lista, a representativa do Patrimônio Cultural Imaterial da Humanidade, com base na apresentação de iniciativas de salvaguarda desenvolvidas nos últimos anos pelos Enawenê Nawê para o enfrentamento desses riscos e a manutenção do seu modo de vida tradicional. \n Capacidade adaptação e resistência \n \"O povo Enawenê Nawê tem demonstrado grande capacidade de adaptação e resistência, construindo estratégias para garantir a continuidade dessa tradição, complementando recursos quando necessário e assegurando que o Yaokwa siga sendo realizado e transmitido às novas gerações, sem perder seus significados culturais fundamentais\", afirmou o presidente do Iphan, Deyvesson Gusmão, em seu discurso de comemoração pela decisão da Unesco. \"Destaco também o papel fundamental do Governo do Brasil na salvaguarda do Ritual Yaokwa. O Ministério da Cultura e o Instituto do Patrimônio Histórico e Artístico Nacional atuaram e continuarão atuando na articulação de políticas publicas que contribuam direta e indiretamente para garantir as condições de produção e reprodução desse patrimônio.\"\n Também presente à cerimônia, a diretora do Departamento de Patrimônio Imaterial do Iphan, Marina Lacerda, explica que o pedido de transferência de listas não teve como base a ausência dos riscos enfrentados - que não deixaram de existir - mas sim a comprovação de capacidade de organização dos Enawenê Nawê para fazer frente a esses riscos. Segundo ela, as ações que o povo indígena tem realizado nos últimos anos, com apoio do Iphan e outras instituições parceiras, como o Museu do Índio, a Universidade Federal do Mato Grosso e a Fundação Nacional dos Povos Indígenas (Funai), têm sido consistentes no sentido do fortalecimento de sua língua e cultura, da promoção de práticas agrícolas tradicionais e da elaboração de um plano de salvaguarda, lançado em 2024, que detalhava ações de curto, médio e longo prazo. \n Para a comitiva brasileira, além de valorizar a manifestação cultural dos Enawenê Nawê, o reconhecimento da Unesco também serviu para reafirmar \"a importância dos povos indígenas como guardiões da floresta, dos rios e da biodiversidade\". Nas palavras do presidente do Iphan, \"em um momento em que o mundo enfrenta os desafios das mudanças climáticas, os conhecimentos tradicionais dos povos indígenas oferecem caminhos concretos para uma relação mais equilibrada e sustentável com o meio ambiente. Proteger suas culturas é também preservar saberes que podem contribuir para as soluções que a humanidade tanto busca\", disse Gusmão.\n O Ritual Yaokwa \n O Ritual Yaokwa (também grafado como Yãkwa) é uma das celebrações mais importantes do ciclo anual do povo indígena Enawenê Nawê, habitante da bacia do rio Juruena, no Mato Grosso. Junto com os rituais Lerohi, Salomã e Kateoko, o Yaokwa compõe um sistema complexo de práticas espirituais e sociais que organizam o tempo, a vida coletiva e a relação com o mundo espiritual e com o território. \n Com duração de aproximadamente sete meses, o Yaokwa marca o início do calendário anual do povo, coincidindo com o período da seca. Nessa fase, os homens partem para realizar a principal pescaria ritual, usando barragens feitas com técnicas tradicionais. A realização do Yaokwa depende de condições ambientais específicas e mobiliza conhecimentos diversos — da agricultura à pesca, da culinária às práticas espirituais. \n Saiba mais sobre o ritual, veja fotos e vídeos no Bem Brasileiro , plataforma do Iphan sobre o Patrimônio Cultural Imaterial do Brasil. \n Categoria \n Cultura, Artes, História e Esportes \n Tags: IPHAN \n <div",
-  "entrou": "2026-12-17T07:16",
-  "atualizado": "2026-12-17T07:16",
-  "upd": "Item novo no mural (coleta de 17/12/2026).",
-  "exclusivo_residentes": false
- },
- {
-  "id": "minc:assuntos/noticias/programa-ciclo-de-saberes-com-mestras-e-mestres-das-culturas-tradicionais-conheca-o-resultado-do-edital",
-  "fonte": "MinC",
-  "orgao": "Ministério da Cultura",
-  "esfera": "federal",
-  "t": "Programa Ciclo de Saberes com Mestras e Mestres das Culturas Tradicionais: conheça o resultado do edital",
-  "d": [
-   "Treze instituições foram contempladas pela iniciativa, cujo resultado foi divulgado nesta terça (1ª); estima-se que cerca de 6 mil estudantes da educação básica sejam impactados"
-  ],
-  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/programa-ciclo-de-saberes-com-mestras-e-mestres-das-culturas-tradicionais-conheca-o-resultado-do-edital",
-  "cid": "Nacional",
-  "km": null,
-  "premio": null,
-  "salario": null,
-  "tipos": [],
-  "cron": [],
-  "publicado": "2026-12-01",
-  "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-12-01).\nTítulo: Programa Ciclo de Saberes com Mestras e Mestres das Culturas Tradicionais: conheça o resultado do edital\nResumo: Treze instituições foram contempladas pela iniciativa, cujo resultado foi divulgado nesta terça (1ª); estima-se que cerca de 6 mil estudantes da educação básica sejam impactados\nTexto: id=\"content-core\">\n Aproximar Instituições Federais de Ensino Superior ( IFs ), comunidades detentoras de saberes tradicionais e populares e escolas públicas de educação básica. Esse é o objetivo do Programa Ciclo de Saberes com Mestras e Mestres das Culturas Tradicionais e Populares e das Artes, que divulgou nesta terça-feira (1º) o resultado do edital de mesmo nome. Clique aqui e acesse a lista. \n A iniciativa do Ministério da Cultura (MinC), por meio da Secretaria de Formação Artística e Cultural, Livro e Leitura ( Sefli ) , e d a Secretaria de Ci dadania e Diversidade Cultural (SCDC) , e parceria com o Ministério da Educação (MEC), com a Secretaria em Ensino Superior (Sesu) , contempl a agora 13 instituições, sendo 11 universidades federais e duas IFs . \n Ao todo, o programa atende rá nove estados que, com seus projetos, atenderão pelo menos 57 municípios em todas as regiões do país. Serão c erca de 200 mestr a s e mestr e s em mais de 20 manifestações culturais distintas . \n Estima-se que mais de 60 escolas públicas e cerca de 6 mil estudantes da educação básica se jam impactados pela iniciativa , com aulas, oficinas e atividades diversas. \n O edital contou com a participação de 85 instituições distintas, sendo 56 universidades federais - o que representa mais de 80% das universidades do país -, 29 Institutos Federais ( mais de 70% dos IFs do país) . \n \"O Programa Ciclo de Saberes é uma ação pensada na perspectiva da política de formação, compreendo os saberes e as epistemologias desses mestres e mestras na educação brasileira, na promoção da diversid ade e no combate à desigualdade social. Esta ação conjunta é fruto de um acordo de cooperação técnica entre os dois ministérios, com um investimento de R$ 5 milhões \", afirmou o secretário de Formação Artística e Cultural, Livro e Leitura da Sefli , Fabiano Piúba . \n \"O número de inscritos revel ou uma fotografia , não só da demanda, mas uma cartografia que deve ser reconhecida, fomentada e ampliada pelas políticas públicas . Com este programa, estamos promovendo justiça epistêmica com os saberes, ciências e conhecimentos desses mestres lecionando em universidades, escolas e em seus próprios espaços , gerando renda com a definição mínima de 40% do valor dos projetos para remunerar suas aulas \", completou. \n Fabiano Piúba explica, ainda, que a ação fomenta rá uma rede nacional de instituições de ensino superior articuladas em torno do Notório Saber e de projetos que atuam com a presença de mestr a s e metr e s da cultura popular . \n \"Avaliar as propostas submetidas ao edital Ciclo de Saberes de Mestres e Mestras das Culturas Tradicionais e Populares foi um processo de imensa responsabilidade ética e técnica. O volume e a altíssima qualidade das 85 iniciativas inscritas revelam uma rede viva, ancestral e pulsante que pede passagem em todo o país \", afirmou o diretor de Promoção de Culturas Tradicionais e Populares da Secretaria de Cidadania e Diversidade Cultural (SCDC) do Ministério da Cultura (MinC), Tião Soares . \n O dirigente também chama a atenção para o desafio colocado aos avalia dores. \" F azer escolhas diante de projetos tão potentes, que reafirmam na prática a urgência de educar a cultura e culturalizar a educação , é o mais desafiador deste processo . Esse resultado histórico, que garante o protagonismo e o recurso direto na mão de quem detém o saber, demonstra a força da nossa diversidade e o compromisso de transformar resistência em política de Estado\", concluiu . \n Sobre o edital \n O edit al do Programa Ciclo de Saberes com Mestras e Mestres das Culturas Tradicionais e Populares e das Artes disponibilizará R$ 5 milhões de investimento para apoio aos projetos selecionados, distribuídos em duas categorias: A de Escala Ampliada de Impacto : a té 7 projetos, com valor de até R$ 500 mil por projeto ; e a B de Escala Focal de Impacto , a té 6 projetos, com valor de até R$ 250 mil por projeto. \n Os projetos deverão contemplar três linhas de atuação obrigatórias e complementares: Atividades das mestras e dos mestres nas universidades e institutos federais; nos espaços próprios das mestras e dos mestres e nas escolas públicas de educação básica \n O edital teve como objetivo s elecionar e apoiar projetos de Instituições Federais de Ensino Superior destinados à promoção, difusão e valorização dos saberes e fazeres das culturas tradicionais e populares brasileiras, mediante a realização de ciclos de saberes e conhecimentos com mestras e mestres das culturas tradicionais e populares e das artes, lecionando e dando aulas dentro das universidades (disciplinas, aulas-espetáculos, oficinas, compartilhamento de disciplinas com professores), nas escolas de tempo integral nos territórios e nos seus próprios espaços (ateliês, oficinas e terreiros). \n As ações contribuir ão para: \n aproximar os saberes tradicionais e populares das comunidades acadêmicas; \n valorizar as mestras e os mestres como detentores e transmissores de conhecimentos culturais; \n fortalecer a integração entre cultura e educação; \n promover a interação entre ensino, pesquisa e extensão; \n ampliar a participação das culturas tradicionais e populares nos processos formativos; \n fortalecer a relação entre instituições de ensino superior, escolas públicas e comunidades; \n promover a transmissão intergeracional de conhecimentos, histórias, saberes e fazeres; \n valorizar a diversidade cultural brasileira. \n Categoria \n Cultura, Artes, História e Esportes \n Tags: SCDC SEFLI MESTRAS E MESTRES POLITICAS TRADICIONAIS E POPULARES \n <div",
-  "entrou": "2026-12-17T07:16",
-  "atualizado": "2026-12-17T07:16",
-  "upd": "Item novo no mural (coleta de 17/12/2026).",
-  "exclusivo_residentes": false
- },
- {
-  "id": "minc:assuntos/noticias/minc-retifica-resultado-final-do-edital-de-fomento-a-rede-de-pontoes-cultura-viva",
-  "fonte": "MinC",
-  "orgao": "Ministério da Cultura",
-  "esfera": "federal",
-  "t": "MinC retifica resultado final do Edital de Fomento à Rede de Pontões Cultura Viva",
-  "d": [
-   "Medida ajusta a classificação do Eixo 1 (Regional / Territorial), reposicionando quatro projetos nas regiões Nordeste e Sudeste"
-  ],
-  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-retifica-resultado-final-do-edital-de-fomento-a-rede-de-pontoes-cultura-viva",
-  "cid": "Nacional",
-  "km": null,
-  "premio": null,
-  "salario": null,
-  "tipos": [],
-  "cron": [],
-  "publicado": "2026-11-27",
-  "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-11-27).\nTítulo: MinC retifica resultado final do Edital de Fomento à Rede de Pontões Cultura Viva\nResumo: Medida ajusta a classificação do Eixo 1 (Regional / Territorial), reposicionando quatro projetos nas regiões Nordeste e Sudeste\nTexto: id=\"content-core\">\n O Ministério da Cultura (MinC), por meio da Secretaria de Cidadania e Diversidade Cultural (SCDC), publicou em edição extra do Diário Oficial da União desta quinta-feira (26) uma retificação do resultado final da etapa de seleção do Edital de Fomento à Rede de Pontões Cultura Viva. A medida ajusta a classificação do Eixo 1 (Regional / Territorial), apenas nas categorias da Região Nordeste e Região Sudeste, para assegurar o cumprimento das regras de ações afirmativas do edital. Acesse aqui .\n A retificação afeta quatro projetos, ao reposicionar duas propostas que figuravam como classificadas para condição de selecionadas, provocando consequentemente o remanejamento de outros dois projetos para a lista de classificados em cada uma das categorias.\n Os novos proponentes selecionados já estão oficialmente convocados para a Etapa 3 (Convocação e Cadastramento) e devem incluir seus projetos no sistema Transferegov e a documentação exigida no edital no prazo de sete dias previstos no Edital; ou seja, no período de 27 de novembro a 3 de dezembro de 2026.\n Os demais proponentes selecionados no Resultado Final da Etapa de Seleção, que já foram convocados anteriormente, permanecem com o prazo de convocação inalterado, definido para o período de 25 de novembro a 1º de dezembro de 2026.\n Reuniões de orientação \n Para auxiliar as organizações culturais no preenchimento correto da plataforma, a SCDC realizará duas reuniões virtuais de tira-dúvidas sobre o cadastramento no Transferegov. Os encontros on-line ocorrerão nesta sexta-feira (27), das 15h às 19h, e na próxima segunda-feira (30), das 9h às 13h. Os links de acesso serão enviados diretamente aos e-mails cadastrados pelos proponentes no formulário de inscrição, e o tutorial de apoio já está disponível na pasta virtual do edital.\n O Ministério da Cultura recomenda que as instituições selecionadas verifiquem antecipadamente sua regularidade jurídica, fiscal e tributária. A assinatura final do Termo de Compromisso Cultural (TCC) e o repasse dos recursos dependerão da adimplência do proponente, de parecer técnico conclusivo de habilitação, de verificação jurídica favorável e da disponibilidade orçamentária da pasta.\n Acesse o edtial\n https://mapa.cultura.gov.br/oportunidade/11685 \n Categoria \n Cultura, Artes, História e Esportes \n Tags: SCDC PNCV PONTÕES DE CULTURA Conteúdo relacionado\n 2aretificacaoresultadofinaletapaselecaolistafinaleditalpontoes2026.pdf \n <div",
-  "entrou": "2026-12-17T07:16",
-  "atualizado": "2026-12-17T07:16",
-  "upd": "Item novo no mural (coleta de 17/12/2026).",
-  "exclusivo_residentes": false
- },
- {
-  "id": "minc:assuntos/noticias/minc-divulga-resultado-da-analise-de-recursos-do-3o-lote-do-edital-de-intercambio-cultural-2026",
-  "fonte": "MinC",
-  "orgao": "Ministério da Cultura",
-  "esfera": "federal",
-  "t": "MinC divulga resultado da análise de recursos do 3º lote do Edital de Intercâmbio Cultural 2026",
-  "d": [
-   "Prazo para apresentação de contrarrazões será de 27 a 30 de novembro de 2026"
-  ],
-  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-divulga-resultado-da-analise-de-recursos-do-3o-lote-do-edital-de-intercambio-cultural-2026",
-  "cid": "Nacional",
-  "km": null,
-  "premio": null,
-  "salario": null,
-  "tipos": [],
-  "cron": [],
-  "publicado": "2026-11-26",
-  "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-11-26).\nTítulo: MinC divulga resultado da análise de recursos do 3º lote do Edital de Intercâmbio Cultural 2026\nResumo: Prazo para apresentação de contrarrazões será de 27 a 30 de novembro de 2026\nTexto: id=\"content-core\">\n O Ministério da Cultura (MinC), por meio da Secretaria do Audiovisual (SAV), divulgou, nesta quinta-feira (26), o resultado da análise dos recursos interpostos ao Resultado Preliminar da 3ª Reunião de Enquadramento e Qualificação do Edital de Intercâmbio Cultural MinC nº 1/2026 – Circulação e Participação Audiovisual no Exterior .\n Como é previsto no subitem 15.5 do Edital, os proponentes poderão apresentar contrarrazões em dois dias úteis a partir deste resultado, isto é, de 27 a 30 de novembro.\n A publicação é resultado da análise dos recursos às propostas inscritas no período de 14 a 27 de julho de 2026. As contrarrazões deverão ser apresentadas por meio da plataforma Mapa da Cultura , na oportunidade específica disponibilizada para essa finalidade.\n Categoria \n Cultura, Artes, História e Esportes \n Tags: AUDIOVISUAL SAV INTERCAMBIO \n <div",
-  "entrou": "2026-12-17T07:16",
-  "atualizado": "2026-12-17T07:16",
-  "upd": "Item novo no mural (coleta de 17/12/2026).",
-  "exclusivo_residentes": false
- },
- {
-  "id": "minc:assuntos/noticias/ministerio-da-cultura-abre-selecao-para-24-vagas-em-equipes-da-incubadora-de-organizacoes-culturais-populares-no-amazonas-e-em-rondonia",
-  "fonte": "MinC",
-  "orgao": "Ministério da Cultura",
-  "esfera": "federal",
-  "t": "MinC abre seleção para 24 vagas em equipes da Incubadora de Organizações Culturais Populares no Amazonas e em Rondônia",
-  "d": [
-   "Inscrições gratuitas seguem até 09/12, com bolsas de até R$ 2,5 mil; iniciativa do Programa Nacional dos Comitês de Cultura fortalece coletivos e associações da Região Norte"
-  ],
-  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ministerio-da-cultura-abre-selecao-para-24-vagas-em-equipes-da-incubadora-de-organizacoes-culturais-populares-no-amazonas-e-em-rondonia",
-  "cid": "Nacional",
-  "km": null,
-  "premio": null,
-  "salario": null,
-  "tipos": [],
-  "cron": [],
-  "publicado": "2026-11-26",
-  "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-11-26).\nTítulo: MinC abre seleção para 24 vagas em equipes da Incubadora de Organizações Culturais Populares no Amazonas e em Rondônia\nResumo: Inscrições gratuitas seguem até 09/12, com bolsas de até R$ 2,5 mil; iniciativa do Programa Nacional dos Comitês de Cultura fortalece coletivos e associações da Região Norte\nTexto: id=\"content-core\">\n Estão abertas, até o dia 9 de dezembro, as inscrições para dois processos seletivos voltados à formação das equipes da Incubadora de Organizações Culturais Populares no Amazonas e em Rondônia. A iniciativa integra o Programa Nacional dos Comitês de Cultura (PNCC), do Ministério da Cultura (MinC), e oferece 24 vagas imediatas, além de cadastro de reserva, com remuneração mensal entre R$ 1.800 e R$ 2.500 para carga horária de 80 horas por mês. \n Os editais são executados em parceria com o Instituto Federal do Amazonas (IFAM), o Instituto Federal de Rondônia (IFRO) e a Fundação de Apoio ao Ensino, Pesquisa, Extensão e Interiorização do IFAM (Faepi). As inscrições são gratuitas. \n Podem concorrer servidores públicos dos Institutos Federais ou de outros órgãos, que atuarão como bolsistas, além de profissionais sem vínculo com o serviço público, contratados como prestadores de serviço autônomos por prazo determinado. \n Incubadora de Organizações Culturais Populares \n Lançada pelo MinC durante o Encontro Regional Centro-Norte do PNCC , a Incubadora de Organizações Culturais Populares é uma estratégia para garantir que os recursos e as políticas culturais cheguem a quem mais precisa. \n Neste primeiro momento, o projeto atende coletivos, associações, redes e iniciativas culturais populares, formalizadas ou não, do Amazonas e de Rondônia, com foco em grupos que historicamente têm menos acesso às políticas públicas. \n A secretária de Articulação Federativa e Comitês de Cultura do MinC, Roberta Martins, destaca o alcance social da iniciativa para a democratização do acesso ao fomento cultural. \n “As incubadoras traduzem, na prática, como funciona um Ministério de portas abertas. Ao oferecermos capacitação técnica e apoio em gestão para os coletivos do Amazonas e de Rondônia estamos atendendo uma demanda importante da sociedade civil organizada. É uma forma também de garantir que a cultura popular tenha autonomia para acessar editais, dialogar com o poder público e fortalecer o Sistema Nacional de Cultura”, declarou. \n A Incubadora vai oferecer formação continuada, mentoria e assessoria técnica gratuita para estruturar a gestão dessas organizações. Entre os temas trabalhados estão a elaboração de projetos culturais, comunicação comunitária, prestação de contas e adequação ao Marco Regulatório das Organizações da Sociedade Civil (MROSC) - conjunto de regras que organiza as parcerias entre o poder público e entidades sem fins lucrativos. \n O projeto atua diretamente nos territórios, respeitando as realidades locais e fortalecendo a rede de fazedores de cultura da Região Norte. A pró-reitora de Extensão do IFAM professora Francisca de Morais, explica como o trabalho será conduzido em campo. \n “O IFAM será responsável pela execução do projeto contando com o apoio técnico do Instituto Federal de Rondônia. As ações incluem diagnóstico territorial, mobilização das organizações culturais, formação continuada, assessoria técnica, incubação institucional e produção de materiais metodológicos”, explicou. \n Ações afirmativas \n Os dois editais adotam medidas de ações afirmativas para promover a igualdade racial, de gênero, a acessibilidade e a valorização dos povos originários e comunidades tradicionais. Há reserva e prioridade de convocação para pessoas negras (pretas e pardas), indígenas e quilombolas (mínimo de 30% das vagas), pessoas com deficiência (mínimo de 10%) e mulheres, pessoas trans e travestis (mínimo de 50% de paridade na equipe). \n Além disso, candidatos autodeclarados indígenas, quilombolas, negros, pessoas com deficiência ou pessoas trans recebem acréscimo de 15% na pontuação curricular da primeira etapa, limitado ao teto de 100 pontos. No Amazonas, nas vagas dos municípios de São Gabriel da Cachoeira e Tabatinga, há ainda prioridade na classificação para candidatos indígenas pertencentes às etnias locais com atuação comunitária comprovada. \n Candidatos que enfrentarem dificuldades de acesso à internet podem contar com pontos de apoio presencial equipados com computador nas unidades do IFAM (em São Gabriel da Cachoeira, Tabatinga e Parintins) e do IFRO (em Porto Velho, Ji-Paraná e Cacoal), mediante agendamento prévio pelo e-mail de cada seleção. \n Serviço \n Processos seletivos da Incubadora de Organizações Culturais Populares \n Inscrições: até 9 de dezembro de 2026 (gratuitas e on-line) \n Bolsa: de R$ 1.800 a R$ 2.500 por mês (carga horária de 80 horas mensais, com período estimado de três meses) \n Editais completos e acompanhamento: https://faepi.org/editais-2026/ \n Amazonas – Edital nº 133/2026 (IFAM / Faepi / MinC) \n Vagas: 16 vagas imediatas + cadastro de reserva. \n Cidades contempladas: Manaus, Parintins, Tabatinga e São Gabriel da Cachoeira. \n Formulário de inscrição: forms.gle/115gK8TsUgUHxABa6 \n Dúvidas e agendamento de apoio presencial: incubadora-minc.proex@ifam.edu.br \n Rondônia – Edital nº 135/2026 (IFRO / IFAM / Faepi / MinC) \n Vagas: 8 vagas imediatas + cadastro de reserva. \n Cidades contempladas: Porto Velho, Ji-Paraná e Cacoal. \n Formulário de inscrição: forms.gle/TsTCZYFbDKM2D2dJ9 \n Dúvidas e agendamento de apoio presencial: incubadoraminc.proex@ifro.edu.br \n Categoria \n Cultura, Artes, História e Esportes \n Tags: SAFCC PNCC ESCRITORIO ESTADUAL DO MINC NO AMAZONAS ESCRITORIO ESTADUAL DO MINC EM RONDONIA \n <div",
-  "entrou": "2026-12-17T07:16",
-  "atualizado": "2026-12-17T07:16",
-  "upd": "Item novo no mural (coleta de 17/12/2026).",
-  "exclusivo_residentes": false
- },
- {
   "id": "minc:assuntos/editais/inscricoes-abertas/edital-biblioteca-comunitaria-e-cultura-viva1/edital-biblioteca-comunitaria-e-cultura-viva",
   "fonte": "MinC",
   "orgao": "Ministério da Cultura",
   "esfera": "federal",
   "t": "Edital Biblioteca Comunitária é Cultura Viva",
   "d": [
-   "id=\"content-core\">\n Edital Biblioteca Comunitária é Cultura Viva \n Anexo I - Perguntas do Cadastro SNBP \n Anexo II - Formulário de Recurso \n Guia do cadastro do SNBP \n O que é? \n Duas certificações ocorrerão em um único processo: a primeira, como Biblioteca Comunitária (no âmbito do Sistema Nacional"
+   "Inscrições permanentes e gratuitas pela internet para certificar bibliotecas comunitárias como Biblioteca Comunitária (SNBP) e Ponto de Cultura. Podem se inscrever bibliotecas mantidas pela comunidade com pelo menos dois anos de atividades de leitura.",
+   "Fora do perfil: Destinado a bibliotecas comunitárias de organizações da sociedade civil. Não oferece vaga, prêmio, bolsa ou contratação de serviços de tecnologia ou jogos."
   ],
   "url": "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-abertas/edital-biblioteca-comunitaria-e-cultura-viva1/edital-biblioteca-comunitaria-e-cultura-viva",
   "cid": "Nacional",
@@ -1564,7 +1619,12 @@
   "entrou": "2026-12-17T07:16",
   "atualizado": "2026-12-17T07:16",
   "upd": "Item novo no mural (coleta de 17/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": false,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "21087648000117-1-000023/2026",
