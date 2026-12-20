@@ -32,6 +32,9 @@ jobs:
         timeout-minutes: 45  # uma fonte travada não segura o robô por horas
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          # cadastro gratuito no INLABS (Diário Oficial da União); sem ele a fonte DOU é pulada
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
           # Rodada manual: vale a escolha do botão. Rodada diária: IA ligada (decisão de 15/12/2026); para desligar, crie a variável IA_DIARIA=nao.
           USAR_IA: ${{ github.event_name == 'schedule' && (vars.IA_DIARIA || 'sim') || inputs.usar_ia || 'nao' }}
           MAX_IA: ${{ vars.MAX_IA || '40' }}

@@ -1,23 +1,37 @@
 name: Teste de acesso às novas fontes
+# Só confere se o GitHub consegue abrir cada fonte (status HTTP e tamanho). Não grava nada.
+# Rode pela aba Actions quando uma fonte parar de responder.
 on:
   workflow_dispatch:
 jobs:
   testar:
     runs-on: ubuntu-latest
     steps:
-      - name: DOU - INLABS e outros caminhos
-        run: |
-          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+      - run: |
           for u in \
-            "https://inlabs.in.gov.br/" \
-            "https://inlabs.in.gov.br/logar.php" \
-            "https://inlabs.in.gov.br/acessar.php" \
-            "https://pesquisa.in.gov.br/imprensa/core/start.action" \
-            "https://in.gov.br/web/guest" \
-            "https://www.gov.br/imprensanacional/pt-br" ; do
-            echo "=== $u"
-            curl -4 -s -o /tmp/d -D /tmp/h --max-time 40 -A "$UA" "$u"; echo "rc=$?"
-            head -1 /tmp/h; grep -i '^location' /tmp/h; echo "$(wc -c < /tmp/d) bytes"
-            grep -o '<title>[^<]*' /tmp/d | head -2
-            grep -io 'href="[^"]*\(dou\|diario\|consulta\|busca\|pesquisa\)[^"]*"' /tmp/d | sort -u | head -15
+            "https://www.gov.br/cultura/pt-br/assuntos/noticias" \
+            "https://www.gov.br/cultura/pt-br/assuntos/editais/inscricoes-abertas" \
+            "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026" \
+            "https://goias.gov.br/fapeg/feed/" \
+            "https://goias.gov.br/cultura/feed/" \
+            "https://www.rioverde.go.gov.br/secult/feed/" \
+            "https://eventos.ifgoiano.edu.br/" \
+            "https://itch.io/jams/upcoming" \
+            "https://devpost.com/api/hackathons?themes[]=Gaming&status[]=open" \
+            "https://events.run.world/" ; do
+            r=$(curl -4 -s -o /tmp/p -w "%{http_code} %{time_total}s" -L --max-time 90 -A "Mozilla/5.0 (mural-oportunidades)" "$u" || echo "falhou(curl $?)")
+            echo "$r $(wc -c < /tmp/p) bytes  $u"
           done
+      - name: goias.gov.br - de onde vem o 403
+        run: |
+          U="https://goias.gov.br/fapeg/feed/"
+          echo "== cabeçalhos da resposta (UA simples)"
+          curl -4 -s -D - -o /tmp/b -A "Mozilla/5.0 (mural-oportunidades)" "$U" | head -25
+          echo "== início do corpo"; head -c 600 /tmp/b; echo
+          echo "== UA de navegador completo + cabeçalhos de navegador"
+          curl -4 -s -o /tmp/c -w "%{http_code}\n" --compressed \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" \
+            -H "Accept: text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8" \
+            -H "Accept-Language: pt-BR,pt;q=0.9" "$U"
+          echo "== IPv6"; curl -6 -s -o /dev/null -w "%{http_code}\n" --max-time 30 "$U" || echo "sem IPv6"
+          echo "== IP público do runner"; curl -s https://ipinfo.io/json || true

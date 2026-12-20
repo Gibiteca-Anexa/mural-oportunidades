@@ -87,3 +87,28 @@ def ler_rss(xml):
                       "texto": texto_limpo(campo("content:encoded") or campo("description")),
                       "categorias": re.findall(r"<category><!\[CDATA\[(.*?)\]\]>", it)})
     return saida
+
+
+_MUNICIPIOS = None
+
+
+def cidade_km(local):
+    """'Ituiutaba-MG' (ou 'Ituiutaba/MG', 'Ituiutaba (MG)') -> ('Ituiutaba-MG', km de Rio Verde). Usa a lista do IBGE."""
+    global _MUNICIPIOS
+    m = re.match(r"\s*(.+?)\s*[-/(,]\s*([A-Za-z]{2})\)?\s*$", local or "")
+    if not m:
+        return None, None
+    if _MUNICIPIOS is None:
+        try:
+            lista = pegar_json("https://servicodados.ibge.gov.br/api/v1/localidades/municipios", "IBGE", 2)
+            _MUNICIPIOS = {}
+            for x in lista:
+                uf = ((x.get("microrregiao") or {}).get("mesorregiao") or {}).get("UF") or \
+                     ((x.get("regiao-imediata") or {}).get("regiao-intermediaria") or {}).get("UF") or {}
+                _MUNICIPIOS[(sem_acento(x["nome"]), (uf.get("sigla") or "").upper())] = str(x["id"])
+        except Exception as e:
+            print(f"  aviso (IBGE): {e}")
+            _MUNICIPIOS = {}
+    nome, uf = m[1].strip(), m[2].upper()
+    ibge = _MUNICIPIOS.get((sem_acento(nome), uf))
+    return f"{nome}-{uf}", DIST.get(ibge) if ibge else None
