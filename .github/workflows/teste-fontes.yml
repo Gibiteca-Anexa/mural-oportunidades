@@ -40,10 +40,11 @@ jobs:
           for u in \
             "https://www.in.gov.br/consulta/-/buscar/dou?q=%22jogos+digitais%22&s=do3&exactDate=ano&sortType=0" \
             "https://www.in.gov.br/consulta/-/buscar/dou?q=%22jogos+digitais%22&s=todos&exactDate=mes&sortType=0" \
-            "https://www.in.gov.br/leiturajornal" ; do
-            r=$(curl -4 -s -o /tmp/d -w "%{http_code} %{time_total}s" -L --max-time 90 -A "Mozilla/5.0 (mural-oportunidades)" "$u" || echo "falhou(curl $?)")
-            echo "$r $(wc -c < /tmp/d) bytes  $u"
-            grep -o '"title":"[^"]*"' /tmp/d | head -15
-            grep -o '"urlTitle":"[^"]*"' /tmp/d | head -5
-            grep -o '"pubDate":"[^"]*"' /tmp/d | head -5
+            "https://www.in.gov.br/consulta/-/buscar/dou?q=%22concurso+p%C3%BAblico%22+%22jogos+digitais%22&s=do3&exactDate=personalizado&publishFrom=01-11-2026&publishTo=20-12-2026&sortType=0&delta=50" ; do
+            r=$(curl -4 -s -o /tmp/d -w "%{http_code} %{time_total}s %{url_effective}" -L --max-time 90 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" "$u" || echo "falhou(curl $?)")
+            echo "== $r $(wc -c < /tmp/d) bytes"
+            grep -o 'jsonArray.\{0,3000\}' /tmp/d | head -c 3000; echo
+            grep -c 'BuscaDouPortlet' /tmp/d || true
+            grep -o '<script id="[^"]*params[^"]*"[^>]*>.\{0,1500\}' /tmp/d | head -c 1500; echo
+            grep -o 'resultados\?[^<]\{0,80\}' /tmp/d | head -3
           done
