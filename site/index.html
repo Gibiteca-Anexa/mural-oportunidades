@@ -12,7 +12,7 @@
 body{margin:0;background:var(--wall);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
 .wrap{max-width:900px;margin:0 auto;padding:16px}
 h1{font:400 clamp(32px,5vw,46px)/1.05 'Patrick Hand',cursive;margin:8px 0;display:flex;align-items:center;gap:12px}
-.bang{font:700 16px Inter;background:#cf3620;color:#fff;border-radius:999px;padding:2px 10px}
+.bang{font:700 16px Inter;background:#e8452c;color:#fff;border-radius:999px;padding:2px 10px}
 .board{background:var(--board);color:var(--chalk);border:12px solid #8a6a43;border-radius:8px;padding:20px 24px 32px}
 .bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
 .bar button{font:400 19px 'Patrick Hand',cursive;color:var(--chalk);background:transparent;border:2px solid #f4f1e855;border-radius:6px;padding:6px 14px;min-height:44px;cursor:pointer}
@@ -133,7 +133,7 @@ background:repeating-linear-gradient(115deg,transparent 0 5px,#ffffff55 5px 6px)
 .mode{position:relative}.rst{position:absolute;top:6px;right:6px;width:40px;height:40px;display:grid;place-items:center;background:none;border:0;border-radius:50%;color:var(--dim);cursor:pointer}.rst:hover{color:var(--chalk);background:#ffffff14}.rst:hover svg{transform:rotate(-90deg)}.rst svg{transition:transform .3s}@media(prefers-reduced-motion:reduce){.rst svg{transition:none}}
 .rst{color:var(--chalk)}.rst.dim2{color:var(--dim);opacity:.6}
 .foot{margin-top:20px}
-.ano{margin-top:28px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;font-size:12px}.ano h3{grid-column:1/-1;margin:0 0 4px;font-size:15px}.ano div{border:1px solid #ccc;border-radius:4px;padding:4px;min-height:60px}.ano div.agora{border:2px solid #cf3620}.ano b{display:block;text-transform:uppercase;font-size:11px;margin-bottom:2px}.ano a{display:block;color:inherit;margin-bottom:3px;line-height:1.2;overflow-wrap:anywhere}
+.ano{margin-top:28px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;font-size:12px}.ano h3{grid-column:1/-1;margin:0 0 4px;font-size:15px}.ano div{border:1px solid #ccc;border-radius:4px;padding:4px;min-height:60px}.ano div.agora{border:2px solid #e8452c}.ano b{display:block;text-transform:uppercase;font-size:11px;margin-bottom:2px}.ano a{display:block;color:inherit;margin-bottom:3px;line-height:1.2;overflow-wrap:anywhere}
 @media(max-width:800px){.ano{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:560px){.item{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.b1{grid-area:1/1}.b2{grid-area:1/1/2/3}.b3{grid-area:1/2}.a4{grid-area:2/1/3/3}.a5{grid-area:3/1/4/3}.a6{grid-area:4/1/5/3;border-left:0;border-top:1px solid #cfcfcf;padding:8px 0 0}.b7{grid-area:5/1}.b8{grid-area:5/2}.b9{grid-area:6/1/7/3}}
 .row{grid-template-columns:22px 36px 92px minmax(0,1fr) 80px 96px 104px 170px 76px;gap:8px}.row .up,.row .fl{display:flex;align-items:center;justify-content:center;padding:0;min-height:26px}
@@ -178,23 +178,13 @@ background:repeating-linear-gradient(115deg,transparent 0 5px,#ffffff55 5px 6px)
  .fbtn:focus-visible,.fclose:focus-visible{outline:3px solid #ffe066;outline-offset:2px}
 }
 @media(prefers-reduced-motion:reduce){.side{transition:none!important}}
-/* ===== melhorias de UX e UI (consultoria de 19/12) ===== */
+/* ===== melhorias de UX e UI (consultoria de 19/12); as cores continuam as de antes ===== */
+.src a{display:inline-block;padding:8px 0}
 .a5{text-align:left;hyphens:manual}
-.vazio{color:#666;font-size:13px}
 .logo{font-size:12px}.a6 em{font-size:11px}.row .sn{font-size:12px}
-.src a{color:#1d1d1b;display:inline-block;padding:8px 0}
-.a6 li.hoje{background:#f1f1ee;outline:2px solid #1d1d1b;outline-offset:-2px}
-:focus-visible{outline:3px solid #fff!important;outline-offset:2px;box-shadow:0 0 0 6px #2563eb!important}
-.row[aria-current=true]{outline:3px solid var(--chalk);outline-offset:2px}
-.ano div.agora{border:2px solid var(--chalk)}
-.pop .chip[aria-pressed=true]{box-shadow:0 0 0 2px #2563eb}
-/* lugar na lista: texto simples (a placa verde fica só no item aberto) */
-.row .pl{background:none;color:#374151;font-weight:600;text-align:left;padding:0}
 .row .dy small{font:600 12px/1.15 Inter;color:#555;display:block;text-align:right}
 /* tags: letra de giz só em título; dado em Inter. Tag desligada = contorno tracejado, nada transparente */
 .chip,.chip .ci{font-family:Inter,system-ui,sans-serif!important;font-weight:600}.chip{font-size:14px!important}.chip .tp{font:600 13px Inter!important}
-.side .chip[aria-pressed=false]{opacity:1;background:transparent;color:var(--chalk);outline:2px dashed #f4f1e899;outline-offset:-2px;text-decoration:line-through}
-.side .chip[aria-pressed=false]>svg,.side .chip[aria-pressed=false] .tp,.side .chip[aria-pressed=false] .msign,.side .chip[aria-pressed=false] .logo,.side .chip[aria-pressed=false] .stamp,.side .chip[aria-pressed=false] .rsd{filter:grayscale(1);opacity:.55}
 /* cabeçalho de uma linha */
 .top{align-items:stretch;text-align:left;gap:6px;padding:10px 20px}
 .tline{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px}
@@ -204,9 +194,10 @@ background:repeating-linear-gradient(115deg,transparent 0 5px,#ffffff55 5px 6px)
 .tb{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;font:600 14px Inter;color:var(--chalk);background:transparent;border:1.5px solid #f4f1e877;border-radius:999px;cursor:pointer;text-decoration:none}
 .tb:hover{background:#ffffff1a}
 .top .hint{margin:0;font-size:13px;color:var(--dim)}.hint summary{cursor:pointer;width:max-content;max-width:100%}.hint p{margin:4px 0 0}
-.errb{background:#f4f1e8;color:#1d1d1b;border-left:6px solid #b45309;border-radius:6px;padding:6px 10px;font-size:14px}
-/* painel em modo edição: papel claro, título e botão de voltar */
-.mode.ed{background:#f4f1e8;color:#1d1d1b;outline:2px dashed #1d1d1b55;outline-offset:-2px}.mode.ed b{color:#1d1d1b}.mode.ed i{display:block;font:700 14px/1.3 Inter;font-style:normal;margin:2px 0 4px}
+.errb{color:#ffd23f;font-size:14px}
+/* painel em modo edição: título com o nome do item e botão de voltar */
+.mode.ed{background:#ffffff12;color:var(--dim)}.mode.ed b{color:var(--chalk)}.mode.ed i{color:var(--chalk)}
+.mode.ed i{display:block;font:700 14px/1.3 Inter;font-style:normal;margin:2px 0 4px}
 .mode .back2{justify-self:start;margin-top:4px;color:#1d1d1b;border:1.5px solid #1d1d1b;background:#fff;min-height:40px;font-size:14px}
 /* barra de prazo */
 .pz{margin:0 0 8px}.pz small{display:block;font:600 12px/1.3 Inter;color:#1d1d1b;text-align:center}
@@ -217,7 +208,7 @@ background:repeating-linear-gradient(115deg,transparent 0 5px,#ffffff55 5px 6px)
 .av[aria-pressed=true]{border-color:#1d1d1b;background:#f4f1e8}.av .stamp{margin:-4px 0}
 .acts{grid-area:5/1/6/4;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;border-top:1px solid #e2e2dc;padding-top:10px;margin-top:4px}
 .ab{min-height:44px;padding:6px 16px;font:600 15px Inter;border-radius:8px;cursor:pointer;background:#fff;color:#1d1d1b;border:2px solid #1d1d1b}
-.ab-inscrever[aria-pressed=true]{background:#f2c230}.ab-inscrito[aria-pressed=true]{background:#23803f;color:#fff;border-color:#23803f}.ab-descartado[aria-pressed=true]{background:#9a9a9a}
+.ab-inscrever[aria-pressed=true]{background:#f2c230}.ab-inscrito[aria-pressed=true]{background:#2f9a4f;color:#fff;border-color:#2f9a4f}.ab-descartado[aria-pressed=true]{background:#9a9a9a}
 .ab:hover,.av:hover{background:#f4f1e8}
 .item [data-z]:hover::after,.item [data-z]:focus-visible::after{content:'';position:absolute;top:-4px;right:-4px;width:18px;height:18px;border-radius:50%;background:#1d1d1b url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4 20h4L19 9l-4-4L4 16z' fill='%23fff'/%3E%3C/svg%3E") center/12px no-repeat}
 @container (max-width:520px){.acts{grid-area:7/1/8/3}}
@@ -276,20 +267,15 @@ html.ifull,html.ifull body{overflow:hidden}
 [data-skin=padrao] .tb{border-color:#d1d5db;background:#fff}[data-skin=padrao] .tb:hover{background:#f3f4f6}
 [data-skin=padrao] .mode{background:#f3f4f6}
 [data-skin=padrao] .chip{background:#fff;border:1px solid #d1d5db!important}
-[data-skin=padrao] .side .chip[aria-pressed=false]{outline-color:#9ca3af;border-color:transparent!important}
 [data-skin=padrao] .pi,[data-skin=padrao] .stamp{transform:none}
 [data-skin=padrao] .fullbar,[data-skin=padrao] .itemfull{background:#f3f4f6}
 @media(max-width:1000px){[data-skin=padrao] .side{border-top:1px solid #d1d5db;background:#fff}}
 [data-skin=padrao] .back,[data-skin=padrao] .fbtn{background:#1d1d1b;color:#fff;border-color:#1d1d1b}
-[data-skin=padrao] .errb{background:#fff7ed}
-/* tag desligada: papel mais escuro, contorno tracejado e risco; tudo legível */
-.side .chip[aria-pressed=false]{opacity:1;background:#cfccc2;color:#3f3f3f;outline:2px dashed #1d1d1b77;outline-offset:-4px;text-decoration:line-through}
-.side .chip[aria-pressed=false] .tp{color:#3f3f3f;border-color:#3f3f3f}
-[data-skin=padrao] .side .chip[aria-pressed=false]{background:#e5e7eb;outline-color:#6b7280}
+[data-skin=padrao] .errb{color:#92400e}
 [data-skin=padrao] .chip svg text{font-size:10.5px}
 @media(max-width:640px){.ttl{display:flex;flex-direction:column-reverse;align-items:flex-start;gap:0;font-size:30px;line-height:1}.selo{margin:0 0 4px;font-size:11px;padding:1px 8px}
  .tools{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:4px;overflow:visible}.tb{padding:4px 9px;font-size:13px;justify-content:center}
- .errb{font-size:13px;padding:4px 8px}.tb{white-space:nowrap}.hm{display:none}}
+ .errb{font-size:13px}.tb{white-space:nowrap}.hm{display:none}}
 </style>
 </head>
 <body>
@@ -319,7 +305,7 @@ html.ifull,html.ifull body{overflow:hidden}
 <hr><p>Apagar volta o mural ao estado de quem nunca usou. Não tem desfazer.</p><button id="resetall" class="rall" type="button">Apagar minhas marcações</button></dialog>
 <script>
 (async()=>{
-const ST={novo:['Novo','#cf3620','#fff'],recorrente:['Recorrente','#8e5bd6','#fff'],inscrever:['Inscrever','#f2c230','#1d1d1b'],inscrito:['Inscrito','#23803f','#fff'],descartado:['Descartado','#9a9a9a','#1d1d1b']};
+const ST={novo:['Novo','#e8452c','#fff'],recorrente:['Recorrente','#8e5bd6','#fff'],inscrever:['Inscrever','#f2c230','#1d1d1b'],inscrito:['Inscrito','#2f9a4f','#fff'],descartado:['Descartado','#9a9a9a','#fff']};
 const ORD=['novo','recorrente','inscrever','inscrito','','descartado'];
 const ICON={hackathon:'<circle cx="20" cy="23" r="14" fill="#1f3d33"/><rect x="16" y="3" width="8" height="5" fill="#1f3d33"/><path d="M20 23 V14" stroke="#fff" stroke-width="3"/>',
 'game jam':'<rect x="4" y="12" width="32" height="18" rx="9" fill="#1f3d33"/><path d="M11 18v6M8 21h6" stroke="#fff" stroke-width="2.5"/><circle cx="27" cy="19" r="2" fill="#fff"/><circle cx="31" cy="23" r="2" fill="#fff"/>',
@@ -347,7 +333,7 @@ const items=raw.map(r=>{const cron=(r.cron||[]).map(([n,a,b,g])=>[n,ISO(a)||ISO(
  el.innerHTML='<h3>Calendário do ano: quando cada prêmio costuma abrir</h3>'+MES.map((m,i)=>`<div class="${i===today.getMonth()?'agora':''}"><b>${m}</b>${recor.filter(r=>r.mes===i+1).map(r=>`<a href="${r.link}" target="_blank" rel="noopener" title="${(r.janela||'').replace(/"/g,'')}">${r.nome}</a>`).join('')}</div>`).join('')+(sem.length?`<p class="dim" style="grid-column:1/-1;margin:4px 0 0">Mês a confirmar: ${sem.map(r=>r.nome).join(', ')}.</p>`:'')}}
 if(coleta.coleta){const fo=coleta.fontes||['PNCP'];document.getElementById('coltxt').textContent=`Atualizado em ${coleta.coleta.slice(8,10)}/${coleta.coleta.slice(5,7)}, às ${coleta.coleta.slice(11,16)} · ${fo.length} ${fo.length===1?'fonte':'fontes'}`;
  document.getElementById('coldet').textContent=`Fontes: ${fo.join(', ')}. O robô coleta todo dia às 6h. Distâncias em linha reta a partir de Rio Verde. Suas marcações ficam só neste navegador (veja "Meus dados").`}
-if(coleta.erro){const eb=document.getElementById('errb');eb.innerHTML='<b>Aviso da coleta</b>';eb.append(' '+coleta.erro);eb.hidden=false}
+if(coleta.erro){const eb=document.getElementById('errb');eb.innerHTML='<b>Aviso da coleta:</b>';eb.append(' '+coleta.erro);eb.hidden=false}
 const F=['res','mot','st','premio','salario','_v','tipos','cid','km','dec','fonte'];
 let visto={};try{visto=JSON.parse(localStorage.getItem('mural-visto')||'{}')}catch(e){}
 const MANUAL='Notificação marcada por você.';
@@ -365,12 +351,12 @@ function next(it){ // etapa atual ou próxima
 function newFrac(it){const c=it&&it.cron.find(x=>x[2]);if(!c)return 1;const tot=c[2]-c[1];if(tot<=0)return today<=c[2]?1:0;return Math.max(0,Math.min(1,(c[2]-today)/tot))}
 let gid=0;
 function novoFill(it,x0,x1){const f=newFrac(it),id='nf'+(++gid),cut=(f*100).toFixed(1)+'%';
- return [`<defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x0}" y1="0" x2="${x1}" y2="0"><stop offset="0" stop-color="#cf3620"/><stop offset="${cut}" stop-color="#cf3620"/><stop offset="${cut}" stop-color="#9a9a9a"/><stop offset="1" stop-color="#9a9a9a"/></linearGradient></defs>`,`url(#${id})`,f]}
+ return [`<defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x0}" y1="0" x2="${x1}" y2="0"><stop offset="0" stop-color="#e8452c"/><stop offset="${cut}" stop-color="#e8452c"/><stop offset="${cut}" stop-color="#9a9a9a"/><stop offset="1" stop-color="#9a9a9a"/></linearGradient></defs>`,`url(#${id})`,f]}
 function dotFlag(w,h){const s=h/26;return `<svg width="${w}" height="${h}" viewBox="0 0 34 26" role="img" aria-label="sem bandeira"><path d="M2 1 V25" stroke="#8f8f8f" stroke-width="2" stroke-dasharray="2.5 2.5"/><path d="M4 2 H32 L26 10 L32 18 H4Z" fill="none" stroke="#8f8f8f" stroke-width="1.6" stroke-dasharray="2.5 2.2" stroke-linejoin="round"/></svg>`}
 function flag(st,it){if(!st)return dotFlag(96,73);const[l,bg,fg]=ST[st];const w=Math.max(96,l.length*10+30);
  return `<svg width="${w}" height="48" viewBox="0 0 ${w} 48" role="img" aria-label="Status: ${l}"><rect width="4" height="48" fill="#8a6a43"/>${st==='novo'?(()=>{const[d,u,f]=novoFill(it,4,w-2);return d+`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${u}"><title>Inscrições: ${Math.round(f*100)}% do prazo restante</title></path>`})():`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${bg}"/>`}<text x="${(w-10)/2+2}" y="24" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="18" fill="${fg}">${l}</text></svg>`}
-// escala do valor: azul-claro (pouco) a laranja vibrante (R$ 20 mil ou mais), combinada em 14/12
-function mc(v){const t=Math.max(0,Math.min(1,v/20000)),S=[[168,216,240],[246,195,139],[255,106,0]],i=t<.5?0:1,u=t<.5?t*2:(t-.5)*2;return 'rgb('+S[i].map((a,k)=>Math.round(a+(S[i+1][k]-a)*u)).join(',')+')'}
+// cor da medalha pelo valor (as cores de antes)
+function mc(v){return v>=10000?'#ff5a1f':v>=5000?'#ff9a2e':'#e2b33c'}
 function brl(v,rs){if(v<1000)return 'R$ '+v.toLocaleString('pt-BR');const m=v/1000,k=(m<10&&m%1?m.toLocaleString('pt-BR',{maximumFractionDigits:1}):Math.round(m))+' mil';return rs?'R$ '+k:k}
 function lugar(c){return c==='Nacional'?'Todo o Brasil':c}
 const hx=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -378,7 +364,7 @@ function money(it){
  if(it.premio){const v=it.premio,c=mc(v),k=brl(v);
   return `<svg width="80" height="84" viewBox="0 0 90 96" role="img" aria-label="Prêmio de ${brl(v,1)}"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="${c}"/><circle cx="45" cy="40" r="24" fill="#fff9"/><text x="45" y="46" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="${k.length>7?13:16}" fill="#1d1d1b">${k}</text></svg>`}
  if(it.salario){const k='R$ '+it.salario.toLocaleString('pt-BR');
-  return `<svg width="104" height="56" viewBox="0 0 104 56" role="img" aria-label="Salário de ${k}"><rect x="2" y="6" width="100" height="44" rx="4" fill="${mc(it.salario)}"/><rect x="7" y="11" width="90" height="34" rx="2" fill="none" stroke="#1d1d1b66" stroke-width="1.5"/><circle cx="20" cy="28" r="7" fill="none" stroke="#1d1d1b66" stroke-width="1.5"/><text x="60" y="33" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="17" fill="#1d1d1b">${k}</text></svg>`}
+  return `<svg width="104" height="56" viewBox="0 0 104 56" role="img" aria-label="Salário de ${k}"><rect x="2" y="6" width="100" height="44" rx="4" fill="#5fae6e"/><rect x="7" y="11" width="90" height="34" rx="2" fill="none" stroke="#e8f5ea" stroke-width="1.5"/><circle cx="20" cy="28" r="7" fill="none" stroke="#e8f5ea" stroke-width="1.5"/><text x="60" y="33" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="17" fill="#fff">${k}</text></svg>`}
  return ''}
 function sign(it){return `<svg width="140" height="50" viewBox="0 0 140 50" role="img" aria-label="${it.cid}${it.km==null?'':', '+it.km+' km'}"><rect x="1" y="1" width="138" height="48" rx="6" fill="#0b7a3e"/><rect x="4" y="4" width="132" height="42" rx="4" fill="none" stroke="#fff" stroke-width="1.5"/><text x="70" y="22" text-anchor="middle" font-family="Inter" font-weight="600" font-size="${lugar(it.cid).length>17?11:lugar(it.cid).length>14?12.5:14}" fill="#fff">${lugar(it.cid)}</text><text x="70" y="39" text-anchor="middle" font-family="Inter" font-size="12" fill="#fff">${it.km==null?'':it.km.toLocaleString('pt-BR')+' km'}</text></svg>`}
 function tipo(t){return t==='SENAI'?'<span class="tp" style="border-color:#e30613;color:#e30613;font:700 15px Inter;padding:4px 10px">SENAI</span>':`<span class="tp"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true">${ICON[t]}</svg>${t}</span>`}
@@ -413,8 +399,8 @@ function card(it){
 <div class="acts">${[['inscrever','Quero me inscrever'],['inscrito','Já me inscrevi'],['descartado','Descartar']].map(([v,l])=>`<button class="ab ab-${v}" type="button" data-st="${v}" aria-pressed="${it.st===v}">${it.st===v?'✓ ':''}${l}</button>`).join('')}</div></article>`}
 const NOME={Dinheiro:'Valor',Lugar:'Local','Sua decisão':'Minha avaliação'};
 const FAM=[
- ['Status',it=>it.st||'novo',[['novo','Novo','#cf3620'],['recorrente','Recorrente','#8e5bd6'],['inscrever','Inscrever','#f2c230'],['inscrito','Inscrito','#23803f'],['descartado','Descartado','#9a9a9a']]],
- ['Dinheiro',it=>it.premio?'premio':it.salario?'salario':'sem',[['premio','prêmio (medalha)','#ff9a2e'],['salario','salário (cédula)','#f6c38b'],['sem','valor não informado','#ffffff']]],
+ ['Status',it=>it.st||'novo',[['novo','Novo','#e8452c'],['recorrente','Recorrente','#8e5bd6'],['inscrever','Inscrever','#f2c230'],['inscrito','Inscrito','#2f9a4f'],['descartado','Descartado','#9a9a9a']]],
+ ['Dinheiro',it=>it.premio?'premio':it.salario?'salario':'sem',[['premio','prêmio (medalha)','#ff9a2e'],['salario','salário (cédula)','#5fae6e'],['sem','valor não informado','#ffffff']]],
  ['Tipo',it=>it.tipos,Object.keys(ICON).map(k=>[k,k,'#ffffff'])],
  ['Lugar',it=>it.cid,[...new Set(items.map(i=>i.cid))].map(k=>[k,k,'#0b7a3e'])],
  ['Sua decisão',it=>it.dec||'nenhum',[['fav','favorito','#c9a8f0'],['sem','sem chance','#c9b3b3'],['nenhum','sem marca','#ffffff']]],
@@ -444,7 +430,7 @@ function setTag(it,f,v){
 const sorted=v=>v.slice().sort((a,b)=>(enc(a)-enc(b))||ORD.indexOf(a.st)-ORD.indexOf(b.st)||((next(a)?.dd??999)-(next(b)?.dd??999)));
 const slots=v=>v.map(it=>`<div class="slot">${card(it)}</div>`).join('');
 function row(it){const nx=next(it),st=it.st?ST[it.st]:['aberto','#eee','#1d1d1b'];
- const mn=it.premio?`<svg width="16" height="20" viewBox="0 0 90 96" aria-hidden="true"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="${mc(it.premio)}"/><circle cx="45" cy="40" r="20" fill="#fff9"/></svg>${brl(it.premio,1)}`:it.salario?`<svg width="24" height="14" viewBox="0 0 104 56" aria-hidden="true"><rect x="2" y="6" width="100" height="44" rx="4" fill="${mc(it.salario)}"/><circle cx="20" cy="28" r="9" fill="none" stroke="#1d1d1b66" stroke-width="4"/></svg>R$ ${it.salario.toLocaleString('pt-BR')}`:'';
+ const mn=it.premio?`<svg width="16" height="20" viewBox="0 0 90 96" aria-hidden="true"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="${mc(it.premio)}"/><circle cx="45" cy="40" r="20" fill="#fff9"/></svg>${brl(it.premio,1)}`:it.salario?`<svg width="24" height="14" viewBox="0 0 104 56" aria-hidden="true"><rect x="2" y="6" width="100" height="44" rx="4" fill="#5fae6e"/><circle cx="20" cy="28" r="9" fill="none" stroke="#e8f5ea" stroke-width="4"/></svg>R$ ${it.salario.toLocaleString('pt-BR')}`:'';
  const tps=it.tipos.map(t=>t==='SENAI'?'<span class="sn" title="SENAI">SENAI</span>':`<svg width="20" height="20" viewBox="0 0 40 40" role="img" aria-label="${t}"><title>${t}</title>${ICON[t]}</svg>`).join('');
  return `<button class="row${it.st==='descartado'?' off':''}" data-row="${it.id}" aria-current="${sel===it.id}"><span class="up"${it.upd?` data-q="${it.id}" title="clique para marcar como visto"`:''}>${it.upd?quest(22):''}</span><span class="fl">${it.st?miniFlag(it.st,it):dotFlag(34,26)}</span><span class="lg"><span class="logo">${it.fonte}</span></span><b>${it.t}${it.res?' <span class="rsd mini">exige morar em outra cidade</span>':''}</b><span class="meta"><span class="tt">${tps}</span><span class="dc">${it.dec==='fav'?heart(22):it.dec==='sem'?'<span class="stamp mini">Sem chance</span>':''}</span><span class="mn">${mn}</span><span class="pl">${lugar(it.cid)}${it.km==null?'':' · '+it.km.toLocaleString('pt-BR')+' km'}</span></span><span class="dy">${it.semPrazo?'<small>prazo não informado</small>':enc(it)&&it.st!=='inscrito'?'encerrado':nx?(nx.dd===0?'hoje':nx.dd+(nx.dd===1?' dia':' dias')):'encerrado'}</span></button>`+(sel===it.id&&!narrow()?`<div class="rowopen slot${openAnim?' anim':''}">${card(it)}</div>`:'')}
 function enc(it){if(it.semPrazo)return false;const c=it.cron.find(x=>x[2])||it.cron[0];return (c[2]||c[1])<today} // prazo de inscrição passou
@@ -454,7 +440,7 @@ function miniFlag(st,it){let bg=ST[st][1],d='';if(st==='novo'&&it){const r=novoF
 function ico(f,v,l,c){
  if(f==='Status'){if(v==='aberto')return dotFlag(34,26)+`<span class="ci">sem bandeira</span>`;const[t,bg,fg]=ST[v];return `<svg width="70" height="26" viewBox="0 0 70 26" aria-hidden="true"><rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H68 L60 11 L68 20 H3Z" fill="${bg}"/><text x="33" y="15" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="13" fill="${fg}">${t}</text></svg>`}
  if(f==='Dinheiro'){if(v==='premio')return `<svg width="22" height="26" viewBox="0 0 90 96" aria-hidden="true"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="#ff9a2e"/><circle cx="45" cy="40" r="22" fill="#fff9"/></svg><span class="ci">prêmio</span>`;
-  if(v==='salario')return `<svg width="34" height="20" viewBox="0 0 104 56" aria-hidden="true"><rect x="2" y="6" width="100" height="44" rx="4" fill="#f6c38b"/><circle cx="20" cy="28" r="8" fill="none" stroke="#1d1d1b66" stroke-width="3"/></svg><span class="ci">salário</span>`;return `<span class="ci">valor não informado</span>`}
+  if(v==='salario')return `<svg width="34" height="20" viewBox="0 0 104 56" aria-hidden="true"><rect x="2" y="6" width="100" height="44" rx="4" fill="#5fae6e"/><circle cx="20" cy="28" r="8" fill="none" stroke="#e8f5ea" stroke-width="3"/></svg><span class="ci">salário</span>`;return `<span class="ci">valor não informado</span>`}
  if(f==='Tipo')return tipo(v);
  if(f==='Lugar')return `<span class="msign">${lugar(l)}</span>`;
  if(f==='Sua decisão')return v==='fav'?heart(20)+'<span class="ci">favorito</span>':v==='sem'?'<span class="stamp mini">Sem chance</span>':'<span class="ci">sem marca</span>';
@@ -561,7 +547,7 @@ list.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('butto
 const LEGST={novo:'Chegou e você ainda não decidiu. A parte vermelha encolhe e fica cinza conforme o prazo de inscrição passa.',recorrente:'Prêmio ou edital que abre todo ano e ainda não chegou à data de costume. Na data vira Novo sozinho.',inscrever:'Você quer participar e ainda não se inscreveu.',inscrito:'Você já se inscreveu.',descartado:'Não serve para você. Vai para o fim da lista.'};
 function legenda(){const L=(a,b)=>`<li><span class="lgi">${a}</span><span>${b}</span></li>`;
  document.getElementById('legbody').innerHTML=`<h3>Bandeiras (status)</h3><ul class="lgl">${Object.keys(ST).map(k=>L(flag(k,null),LEGST[k])).join('')}</ul>
- <h3>Sinais</h3><ul class="lgl">${L(quest(30),'Novidade: item novo no mural, retificação ou documento novo. Some quando você abre e fecha o item.')}${L(money({premio:3000}),'Prêmio. A cor vai do azul-claro (pouco dinheiro) ao laranja (R$ 20 mil ou mais).')}${L(money({salario:5200}),'Salário ou bolsa mensal, na mesma escala de cor.')}${L(sign({cid:'Goiânia-GO',km:210}),'Cidade e distância em linha reta a partir de Rio Verde.')}${L(heart(28),'Favorito.')}${L('<span class="stamp mini">Sem chance</span>','Você acha que não tem chance.')}${L('<span class="rsd">exige morar em outra cidade</span>','O edital pede residência em outro município. Fica escondido por padrão.')}</ul>
+ <h3>Sinais</h3><ul class="lgl">${L(quest(30),'Novidade: item novo no mural, retificação ou documento novo. Some quando você abre e fecha o item.')}${L(money({premio:3000}),'Prêmio. Amarelo até R$ 5 mil, laranja até R$ 10 mil e laranja forte acima disso.')}${L(money({salario:5200}),'Salário ou bolsa mensal.')}${L(sign({cid:'Goiânia-GO',km:210}),'Cidade e distância em linha reta a partir de Rio Verde.')}${L(heart(28),'Favorito.')}${L('<span class="stamp mini">Sem chance</span>','Você acha que não tem chance.')}${L('<span class="rsd">exige morar em outra cidade</span>','O edital pede residência em outro município. Fica escondido por padrão.')}</ul>
  <h3>Tipos</h3><ul class="lgl">${Object.keys(ICON).filter(k=>ICON[k]&&k!=='recorrente').map(k=>L(tipo(k),{hackathon:'Maratona de programação, em geral de 24 a 48 horas.','game jam':'Criar um jogo num prazo curto, com tema dado.',fomento:'Bolsa, edital ou prêmio que financia um projeto.','contratação':'Compra ou contratação pública (PNCP).','mostra ou feira':'Evento para mostrar ou publicar trabalhos.'}[k]||'')).join('')}${L(tipo('SENAI'),'Oportunidade para fazer com os estudantes do SENAI.')}</ul>`}
 const dl=document.getElementById('dlg-leg'),dd2=document.getElementById('dlg-dados');
 for(const d of [dl,dd2])d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x]'))d.close()});
