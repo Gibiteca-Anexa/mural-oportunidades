@@ -5,19 +5,19 @@ jobs:
   testar:
     runs-on: ubuntu-latest
     steps:
-      - name: DOU - para onde redireciona
+      - name: DOU - INLABS e outros caminhos
         run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
           for u in \
-            "https://www.in.gov.br/consulta/-/buscar/dou?q=%22jogos+digitais%22&s=do3&exactDate=ano&sortType=0" \
-            "https://www.in.gov.br/web/dou/-/portaria-mcti-n-10.606-de-12-de-dezembro-de-2026-744409514" \
-            "https://www.in.gov.br/leiturajornal?data=18-12-2026&secao=do3" \
-            "https://www.in.gov.br/" ; do
+            "https://inlabs.in.gov.br/" \
+            "https://inlabs.in.gov.br/logar.php" \
+            "https://inlabs.in.gov.br/acessar.php" \
+            "https://pesquisa.in.gov.br/imprensa/core/start.action" \
+            "https://in.gov.br/web/guest" \
+            "https://www.gov.br/imprensanacional/pt-br" ; do
             echo "=== $u"
-            for ip in 4 6; do
-              curl -$ip -s -o /tmp/d -D /tmp/h --max-time 40 -A "$UA" -H "Accept: text/html" -H "Accept-Language: pt-BR" "$u"; echo "IPv$ip rc=$?"
-              head -1 /tmp/h; grep -i '^location' /tmp/h; echo "$(wc -c < /tmp/d) bytes"
-              grep -o 'jsonArray.\{0,1500\}' /tmp/d | head -c 1500; echo
-            done
+            curl -4 -s -o /tmp/d -D /tmp/h --max-time 40 -A "$UA" "$u"; echo "rc=$?"
+            head -1 /tmp/h; grep -i '^location' /tmp/h; echo "$(wc -c < /tmp/d) bytes"
+            grep -o '<title>[^<]*' /tmp/d | head -2
+            grep -io 'href="[^"]*\(dou\|diario\|consulta\|busca\|pesquisa\)[^"]*"' /tmp/d | sort -u | head -15
           done
-          echo "== IP"; curl -s https://ipinfo.io/json | head -8
