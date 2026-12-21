@@ -306,8 +306,12 @@ html.ifull,html.ifull body{overflow:hidden}
 <hr><p>Apagar volta o mural ao estado de quem nunca usou. Não tem desfazer.</p><button id="resetall" class="rall" type="button">Apagar minhas marcações</button></dialog>
 <script>
 (async()=>{
-const ST={novo:['Novo','#e8452c','#fff'],recorrente:['Recorrente','#8e5bd6','#fff'],inscrever:['Inscrever','#f2c230','#1d1d1b'],inscrito:['Inscrito','#2f9a4f','#fff'],descartado:['Descartado','#9a9a9a','#fff']};
-const ORD=['novo','recorrente','inscrever','inscrito','','descartado'];
+const ST={novo:['Novo','#e8452c','#fff'],inscrever:['Inscrever','#f2c230','#1d1d1b'],inscrito:['Inscrito','#2f9a4f','#fff'],descartado:['Descartado','#9a9a9a','#fff']};
+const ORD=['novo','inscrever','inscrito','','descartado'];
+// prêmios do calendário (recorrentes): roxo com borda neon da cor do status; lilás quando descartado
+const RXO='#8e5bd6',LILAS='#cdb8f0',NEON={novo:'#ff2b4a',inscrever:'#ffe81a',inscrito:'#39ff14'};
+const rx=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const recDe=(r,recor)=>recor.find(c=>(c.link&&r.url===c.link)||[c.nome,...(c.busca||[])].some(n=>rx(n)&&(' '+rx(r.t)+' ').includes(' '+rx(n)+' ')));
 const ICON={concurso:'<path d="M4 15 L20 5 L36 15Z" fill="#1f3d33"/><rect x="7" y="17" width="4" height="13" fill="#1f3d33"/><rect x="15" y="17" width="4" height="13" fill="#1f3d33"/><rect x="23" y="17" width="4" height="13" fill="#1f3d33"/><rect x="31" y="17" width="4" height="13" fill="#1f3d33"/><rect x="4" y="31" width="32" height="4" fill="#1f3d33"/>',hackathon:'<circle cx="20" cy="23" r="14" fill="#1f3d33"/><rect x="16" y="3" width="8" height="5" fill="#1f3d33"/><path d="M20 23 V14" stroke="#fff" stroke-width="3"/>',
 'game jam':'<rect x="4" y="12" width="32" height="18" rx="9" fill="#1f3d33"/><path d="M11 18v6M8 21h6" stroke="#fff" stroke-width="2.5"/><circle cx="27" cy="19" r="2" fill="#fff"/><circle cx="31" cy="23" r="2" fill="#fff"/>',
 fomento:'<path d="M20 36 V18" stroke="#1f3d33" stroke-width="3"/><path d="M20 22 C8 22 6 12 8 8 C16 8 20 14 20 22Z M20 18 C22 8 30 6 34 8 C34 16 26 20 20 18Z" fill="#1f3d33"/>',
@@ -322,14 +326,15 @@ try{raw=await (await fetch('dados/itens.json',{cache:'no-store'})).json();coleta
 try{recor=(await (await fetch('dados/recorrentes.json',{cache:'no-store'})).json()).itens||[]}catch(e){}
 // calendário anual: cartão "previsto" de 30 dias antes até 45 dias depois da abertura costumeira
 const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
-for(const r of recor){if(!r.mes)continue;for(const y of [today.getFullYear()-1,today.getFullYear(),today.getFullYear()+1]){
+const reais=new Set(raw.map(r=>recDe(r,recor)).filter(Boolean));
+for(const r of recor){if(!r.mes||reais.has(r))continue;for(const y of [today.getFullYear()-1,today.getFullYear(),today.getFullYear()+1]){
  const ab=new Date(y,r.mes-1,r.dia||1),de=(today-ab)/864e5;if(de<-30||de>45)continue;
  const iso=`${y}-${String(r.mes).padStart(2,'0')}-${String(r.dia||1).padStart(2,'0')}`;
  raw.push({id:`rec:${r.nome}:${y}`,fonte:'Calendário',t:`${r.nome} (previsto)`,d:[r.sobre,`Abertura prevista: ${r.dia?r.dia+'/':''}${MES[r.mes-1]}/${y}. ${r.janela||''} Quando o edital real sair, ele aparece como item próprio.`],
   url:r.link,cid:'Online',km:null,tipos:[r.tipo,'recorrente'].filter(t=>t&&ICON[t]!==undefined),cron:[['abertura prevista',iso,null,'a'],['inscrições (janela estimada)',iso,new Date(ab.getTime()+45*864e5).toISOString().slice(0,10),'as']],publicado:iso})}}
 const items=raw.map(r=>{const cron=(r.cron||[]).map(([n,a,b,g])=>[n,ISO(a)||ISO(b),ISO(b),g||'o']).filter(c=>c[1]);
  const semPrazo=!cron.length;if(semPrazo)cron.push(['publicação',ISO(r.publicado)||today,null,'a']);
- return {semPrazo,id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,rec:r.fonte==='Calendário',resLocal:r.local_residencia||''}});
+ return {semPrazo,id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,rec:r.fonte==='Calendário'||!!recDe(r,recor),prev:r.fonte==='Calendário',resLocal:r.local_residencia||''}});
 {const el=document.getElementById('ano');if(el&&recor.length){const sem=recor.filter(r=>!r.mes);
  el.innerHTML='<h3>Calendário do ano: quando cada prêmio costuma abrir</h3>'+MES.map((m,i)=>`<div class="${i===today.getMonth()?'agora':''}"><b>${m}</b>${recor.filter(r=>r.mes===i+1).map(r=>`<a href="${r.link}" target="_blank" rel="noopener" title="${(r.janela||'').replace(/"/g,'')}">${r.nome}</a>`).join('')}</div>`).join('')+(sem.length?`<p class="dim" style="grid-column:1/-1;margin:4px 0 0">Mês a confirmar: ${sem.map(r=>r.nome).join(', ')}.</p>`:'')}}
 if(coleta.coleta){const fo=coleta.fontes||['PNCP'];document.getElementById('coltxt').textContent=`Atualizado em ${coleta.coleta.slice(8,10)}/${coleta.coleta.slice(5,7)}, às ${coleta.coleta.slice(11,16)} · ${fo.length} ${fo.length===1?'fonte':'fontes'}`;
@@ -340,8 +345,7 @@ let visto={};try{visto=JSON.parse(localStorage.getItem('mural-visto')||'{}')}cat
 const MANUAL='Notificação marcada por você.';
 for(const it of items){const v=visto[it.id];if(v==='manual')it.upd=MANUAL;else if(v&&v===it.atualizado)it.upd=''} // o "!" volta quando o robô registra novidade
 let saved={},saved2={};try{saved=JSON.parse(localStorage.getItem('mural-itens-r')||'{}');saved2=JSON.parse(localStorage.getItem('mural-itens2-r')||'{}')}catch(e){}
-for(const it of items){if(saved[it.id]!==undefined)it.st=saved[it.id];if(saved2[it.id])Object.assign(it,saved2[it.id]);if(!ST[it.st])it.st='novo';
- if(it.rec&&['novo','recorrente'].includes(it.st))it.st=it.cron[0][1]>today?'recorrente':'novo'} // calendário: roxo até a data costumeira de abertura, depois Novo; se você mudou para Inscrever, Inscrito ou Descartado, fica como você deixou
+for(const it of items){if(saved[it.id]!==undefined)it.st=saved[it.id];if(saved2[it.id])Object.assign(it,saved2[it.id]);if(!ST[it.st])it.st='novo'} // o antigo status "recorrente" vira Novo (a cor roxa agora vem de ser um prêmio do calendário)
 const save=()=>{try{for(const i of items){if(!i.upd)visto[i.id]=i.atualizado;else if(i.upd===MANUAL)visto[i.id]='manual';else delete visto[i.id]}localStorage.setItem('mural-visto',JSON.stringify(visto));localStorage.setItem('mural-itens-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,i.st]))));localStorage.setItem('mural-itens2-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,Object.fromEntries(F.map(k=>[k,i[k]]))]))))}catch(e){}};
 const days=(a,b)=>Math.round((b-a)/864e5);
 const f=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
@@ -354,7 +358,11 @@ let gid=0;
 function novoFill(it,x0,x1){const f=newFrac(it),id='nf'+(++gid),cut=(f*100).toFixed(1)+'%';
  return [`<defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x0}" y1="0" x2="${x1}" y2="0"><stop offset="0" stop-color="#e8452c"/><stop offset="${cut}" stop-color="#e8452c"/><stop offset="${cut}" stop-color="#9a9a9a"/><stop offset="1" stop-color="#9a9a9a"/></linearGradient></defs>`,`url(#${id})`,f]}
 function dotFlag(w,h){const s=h/26;return `<svg width="${w}" height="${h}" viewBox="0 0 34 26" role="img" aria-label="sem bandeira"><path d="M2 1 V25" stroke="#8f8f8f" stroke-width="2" stroke-dasharray="2.5 2.5"/><path d="M4 2 H32 L26 10 L32 18 H4Z" fill="none" stroke="#8f8f8f" stroke-width="1.6" stroke-dasharray="2.5 2.2" stroke-linejoin="round"/></svg>`}
-function flag(st,it){if(!st)return dotFlag(120,73);const[l,bg,fg]=ST[st];const w=120; // mesmo tamanho para todos os status (cabe "Recorrente")
+function neon(st,id){const c=NEON[st];return c?[`<defs><filter id="${id}" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`,c]:['','']}
+function recFlag(st,w,h,d,lab){const[df,c]=neon(st,'ng'+(++gid)),bg=st==='descartado'?LILAS:RXO,fg=st==='descartado'?'#3d2a5c':'#fff';
+ return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Recorrente: ${ST[st][0]}">${df}<rect width="${d.pole}" height="${h}" fill="#8a6a43"/><path d="${d.path}" fill="${bg}"${c?` stroke="${c}" stroke-width="${d.sw}" stroke-linejoin="round" filter="url(#ng${gid})"`:''}/>${lab?`<text x="${d.tx}" y="${d.ty}" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="${d.fs}" fill="${fg}">${ST[st][0]}</text>`:''}</svg>`}
+function flag(st,it,rec){if(!st)return dotFlag(120,73);const[l,bg,fg]=ST[st];const w=120; // mesmo tamanho para todos os status
+ if(rec||(it&&it.rec))return recFlag(st,w,48,{pole:4,path:`M6 5 H${w-4} L${w-15} 18 L${w-4} 31 H6 Z`,sw:3,tx:(w-10)/2+2,ty:24,fs:18},1);
  return `<svg width="${w}" height="48" viewBox="0 0 ${w} 48" role="img" aria-label="Status: ${l}"><rect width="4" height="48" fill="#8a6a43"/>${st==='novo'?(()=>{const[d,u,f]=novoFill(it,4,w-2);return d+`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${u}"><title>Inscrições: ${Math.round(f*100)}% do prazo restante</title></path>`})():`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${bg}"/>`}<text x="${(w-10)/2+2}" y="24" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="18" fill="${fg}">${l}</text></svg>`}
 // cor da medalha pelo valor (as cores de antes)
 function mc(v){return v>=10000?'#ff5a1f':v>=5000?'#ff9a2e':'#e2b33c'}
@@ -400,7 +408,7 @@ function card(it){
 <div class="acts">${[['inscrever','Quero me inscrever'],['inscrito','Já me inscrevi'],['descartado','Descartar']].map(([v,l])=>`<button class="ab ab-${v}" type="button" data-st="${v}" aria-pressed="${it.st===v}">${it.st===v?'✓ ':''}${l}</button>`).join('')}</div></article>`}
 const NOME={Dinheiro:'Valor',Lugar:'Local','Sua decisão':'Minha avaliação'};
 const FAM=[
- ['Status',it=>it.st||'novo',[['novo','Novo','#e8452c'],['recorrente','Recorrente','#8e5bd6'],['inscrever','Inscrever','#f2c230'],['inscrito','Inscrito','#2f9a4f'],['descartado','Descartado','#9a9a9a']]],
+ ['Status',it=>it.st||'novo',[['novo','Novo','#e8452c'],['inscrever','Inscrever','#f2c230'],['inscrito','Inscrito','#2f9a4f'],['descartado','Descartado','#9a9a9a']]],
  ['Dinheiro',it=>it.premio?'premio':it.salario?'salario':'sem',[['premio','prêmio (medalha)','#ff9a2e'],['salario','salário (cédula)','#5fae6e'],['sem','valor não informado','#ffffff']]],
  ['Tipo',it=>it.tipos,Object.keys(ICON).map(k=>[k,k,'#ffffff'])],
  ['Lugar',it=>it.cid,[...new Set(items.map(i=>i.cid))].map(k=>[k,k,'#0b7a3e'])],
@@ -437,7 +445,7 @@ function row(it){const nx=next(it),st=it.st?ST[it.st]:['aberto','#eee','#1d1d1b'
 function enc(it){if(it.semPrazo)return false;const c=it.cron.find(x=>x[2])||it.cron[0];return (c[2]||c[1])<today} // prazo de inscrição passou
 function quest(H){return `<svg width="${Math.round(H*.55)}" height="${H}" viewBox="0 0 22 40" role="img" aria-label="atualização"><path d="M4 3 H18 L15 26 H7Z" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="11" cy="33.5" r="4.5" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5"/></svg>`}
 function heart(W){return `<svg width="${W}" height="${W}" viewBox="0 0 24 24" role="img" aria-label="favorito"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.4h2c.7-1.1 2.1-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="#ff4f9a"/></svg>`}
-function miniFlag(st,it){let bg=ST[st][1],d='';if(st==='novo'&&it){const r=novoFill(it,3,32);d=r[0];bg=r[1]}return `<svg width="34" height="26" viewBox="0 0 34 26" role="img" aria-label="${ST[st][0]}">${d}<rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H32 L26 10 L32 18 H3Z" fill="${bg}"/></svg>`}
+function miniFlag(st,it){if(it&&it.rec)return recFlag(st,34,26,{pole:3,path:'M5 3 H31 L25.5 10 L31 17 H5Z',sw:2},0);let bg=ST[st][1],d='';if(st==='novo'&&it){const r=novoFill(it,3,32);d=r[0];bg=r[1]}return `<svg width="34" height="26" viewBox="0 0 34 26" role="img" aria-label="${ST[st][0]}">${d}<rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H32 L26 10 L32 18 H3Z" fill="${bg}"/></svg>`}
 function ico(f,v,l,c){
  if(f==='Status'){if(v==='aberto')return dotFlag(34,26)+`<span class="ci">sem bandeira</span>`;const[t,bg,fg]=ST[v];return `<svg width="70" height="26" viewBox="0 0 70 26" aria-hidden="true"><rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H68 L60 11 L68 20 H3Z" fill="${bg}"/><text x="33" y="15" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="13" fill="${fg}">${t}</text></svg>`}
  if(f==='Dinheiro'){if(v==='premio')return `<svg width="22" height="26" viewBox="0 0 90 96" aria-hidden="true"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="#ff9a2e"/><circle cx="45" cy="40" r="22" fill="#fff9"/></svg><span class="ci">prêmio</span>`;
@@ -449,7 +457,7 @@ function ico(f,v,l,c){
  if(f==='Residência')return `<span class="rsd">${l}</span>`;
  if(f==='Atualização')return v==='upd'?quest(20)+'<span class="ci">retificação ou novo documento</span>':'<span class="ci">sem atualização</span>';
  return l}
-const SEC=[['U','Atualizações',i=>!!i.upd],['FV','Favoritos',i=>i.dec==='fav'],['D','Abertos',i=>['novo','recorrente','inscrever',''].includes(i.st)&&!enc(i)&&!i.res],['R','Exige morar em outra cidade',i=>['novo','recorrente','inscrever',''].includes(i.st)&&!enc(i)],['D2','Inscritos',i=>i.st==='inscrito'],['D3','Encerrados',i=>['novo','recorrente','inscrever',''].includes(i.st)&&enc(i)],['D4','Descartados',i=>i.st==='descartado']];
+const SEC=[['U','Atualizações',i=>!!i.upd],['FV','Favoritos',i=>i.dec==='fav'],['D','Abertos',i=>['novo','inscrever',''].includes(i.st)&&!enc(i)&&!i.res],['R','Exige morar em outra cidade',i=>['novo','inscrever',''].includes(i.st)&&!enc(i)],['D2','Inscritos',i=>i.st==='inscrito'],['D3','Encerrados',i=>['novo','inscrever',''].includes(i.st)&&enc(i)],['D4','Descartados',i=>i.st==='descartado']];
 const home=i=>SEC.find(x=>x[2](i))[0]; // cada item aparece só na primeira seção que combina
 // posição congelada: enquanto um item está aberto, a lista não se reorganiza; reorganiza ao fechar ou ao abrir outro
 let frozen=null;
@@ -475,7 +483,7 @@ function render(){
  const empty='<p class="dim">Nenhum item com essas tags ativas.</p>';
  let h='';
  if(lay==='lista'||lay==='grade')h=`<div class="list ${lay==='grade'?'grade':''}" style="margin-top:44px">${slots(v)||empty}</div>`;
- else if(lay==='quadro')h=`<div class="kan">${['novo','recorrente','inscrever','inscrito','','descartado'].map(st=>{const c=v.filter(i=>i.st===st);return `<div class="col"><h3><span>${st?ST[st][0]:'sem status'}</span><span>${c.length}</span></h3><div class="list">${slots(c)}</div></div>`}).join('')}</div>`;
+ else if(lay==='quadro')h=`<div class="kan">${['novo','inscrever','inscrito','','descartado'].map(st=>{const c=v.filter(i=>i.st===st);return `<div class="col"><h3><span>${st?ST[st][0]:'sem status'}</span><span>${c.length}</span></h3><div class="list">${slots(c)}</div></div>`}).join('')}</div>`;
  else if(lay==='prazo'){const g=[['Até 7 dias',x=>x!==null&&x<=7],['De 8 a 30 dias',x=>x!==null&&x>7&&x<=30],['Mais de 30 dias',x=>x!==null&&x>30],['Encerrados',x=>x===null]];
   h=g.map(([l,t])=>{const c=v.filter(i=>t(next(i)?.dd??null));return c.length?`<div class="grp"><h3><span>${l}</span><span>${c.length}</span></h3><div class="list">${slots(c)}</div></div>`:''}).join('')||empty;h='<div style="margin-top:20px">'+h+'</div>'}
  else{const L=(sel&&frozen)?frozen:layoutNow();
@@ -487,7 +495,7 @@ function render(){
  openAnim=false;popAnim=false;
  if(refocus){const el=document.querySelector(refocus);if(el)el.focus({preventScroll:true});refocus=null}
  
- const n=items.filter(i=>i.st==='novo').length;bang.textContent='! '+n;bang.style.display=n?'':'none';
+ const n=items.filter(i=>i.st==='novo'&&!(i.prev&&i.cron[0][1]>today)).length;bang.textContent='! '+n;bang.style.display=n?'':'none';
  foot.textContent='Dúvida sobre um símbolo? Abra a Legenda, no topo da página.';
 }
 layEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){lay=b.dataset.l;keep();render()}});
@@ -512,7 +520,7 @@ famEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retu
  render()});
 function act(e){
  {const t=e.target.closest('[data-row],[data-st],[data-av],[data-z]');if(t){const a=['data-row','data-st','data-av','data-z'].find(x=>t.hasAttribute(x));const box=t.closest('.item');refocus=(box&&a!=='data-row'?`.item[data-id="${CSS.escape(box.dataset.id)}"] `:'')+`[${a}="${CSS.escape(t.getAttribute(a))}"]`}}
- const sb=e.target.closest('[data-st]');if(sb){const it=items.find(i=>i.id===sb.closest('.item').dataset.id);const v=sb.dataset.st;snap(it);it.st=it.st===v?(it.rec&&it.cron[0][1]>today?'recorrente':'novo'):v;save();pick=null;render();toast(`Status: ${stName(it)}.`);return}
+ const sb=e.target.closest('[data-st]');if(sb){const it=items.find(i=>i.id===sb.closest('.item').dataset.id);const v=sb.dataset.st;snap(it);it.st=it.st===v?'novo':v;save();pick=null;render();toast(`Status: ${stName(it)}.`);return}
  const av=e.target.closest('[data-av]');if(av){const it=items.find(i=>i.id===av.closest('.item').dataset.id);const v=av.dataset.av;snap(it);it.dec=it.dec===v?'':v;save();pick=null;render();toast(it.dec==='fav'?'Marcado como favorito.':it.dec==='sem'?'Marcado como sem chance.':'Avaliação retirada.');return}
  if(e.target.closest('[data-money],[data-cid],[data-km],[data-mot]'))return;
  const dz=e.target.closest('[data-dec]');if(dz){const it=items.find(i=>i.id===dz.dataset.dec);it.dec=it.dec===''||!it.dec?'fav':it.dec==='fav'?'sem':'';save();pick=null;render();return} // zona 9: alterna sem marca > favorito > sem chance
@@ -550,9 +558,9 @@ document.addEventListener('keydown',e=>{if(e.key!=='Escape'||document.querySelec
  else if(sel){const p=items.find(i=>i.id===sel);if(p&&p.upd){p.upd='';save()}refocus=`[data-row="${CSS.escape(sel)}"]`;sel=null;frozen=null;render()}});
 list.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))act(e)});
 // legenda: desenhada pelas mesmas funções da lista, para nunca ficar desatualizada
-const LEGST={novo:'Chegou e você ainda não decidiu. A parte vermelha encolhe e fica cinza conforme o prazo de inscrição passa.',recorrente:'Prêmio ou edital que abre todo ano e ainda não chegou à data de costume. Na data vira Novo sozinho.',inscrever:'Você quer participar e ainda não se inscreveu.',inscrito:'Você já se inscreveu.',descartado:'Não serve para você. Vai para o fim da lista.'};
+const LEGST={novo:'Chegou e você ainda não decidiu. A parte vermelha encolhe e fica cinza conforme o prazo de inscrição passa.',inscrever:'Você quer participar e ainda não se inscreveu.',inscrito:'Você já se inscreveu.',descartado:'Não serve para você. Vai para o fim da lista.'};
 function legenda(){const L=(a,b)=>`<li><span class="lgi">${a}</span><span>${b}</span></li>`;
- document.getElementById('legbody').innerHTML=`<h3>Bandeiras (status)</h3><ul class="lgl">${Object.keys(ST).map(k=>L(flag(k,null),LEGST[k])).join('')}</ul>
+ document.getElementById('legbody').innerHTML=`<h3>Bandeiras (status)</h3><ul class="lgl">${Object.keys(ST).map(k=>L(flag(k,null),LEGST[k])).join('')}</ul><h3>Prêmios que abrem todo ano (calendário)</h3><ul class="lgl">${L(flag('novo',null,1),'Recorrente que você ainda não decidiu (borda vermelha). Vale para o cartão previsto e para o edital real quando ele sai.')}${L(flag('inscrever',null,1),'Recorrente que você quer fazer (borda amarela).')}${L(flag('inscrito',null,1),'Recorrente em que você já se inscreveu (borda verde).')}${L(flag('descartado',null,1),'Recorrente descartado: fica lilás até sair o próximo edital.')}</ul>
  <h3>Sinais</h3><ul class="lgl">${L(quest(30),'Novidade: item novo no mural, retificação ou documento novo. Some quando você abre e fecha o item.')}${L(money({premio:3000}),'Prêmio. Amarelo até R$ 5 mil, laranja até R$ 10 mil e laranja forte acima disso.')}${L(money({salario:5200}),'Salário ou bolsa mensal.')}${L(sign({cid:'Goiânia-GO',km:210}),'Cidade e distância em linha reta a partir de Rio Verde.')}${L(heart(28),'Favorito.')}${L('<span class="stamp mini">Sem chance</span>','Você acha que não tem chance.')}${L('<span class="rsd">exige morar em outra cidade</span>','O edital pede residência em outro município. Fica escondido por padrão.')}</ul>
  <h3>Tipos</h3><ul class="lgl">${Object.keys(ICON).filter(k=>ICON[k]&&k!=='recorrente').map(k=>L(tipo(k),{hackathon:'Maratona de programação, em geral de 24 a 48 horas.','game jam':'Criar um jogo num prazo curto, com tema dado.',fomento:'Bolsa, edital ou prêmio que financia um projeto.','contratação':'Compra ou contratação pública (PNCP).','mostra ou feira':'Evento para mostrar ou publicar trabalhos.'}[k]||'')).join('')}${L(tipo('SENAI'),'Oportunidade para fazer com os estudantes do SENAI.')}</ul>`}
 const dl=document.getElementById('dlg-leg'),dd2=document.getElementById('dlg-dados');
