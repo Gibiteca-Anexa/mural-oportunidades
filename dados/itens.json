@@ -1,17 +1,159 @@
 [
  {
+  "id": "itch:crowjam-2-new-year",
+  "fonte": "itch.io",
+  "orgao": "ghxstate.itch.io",
+  "esfera": "",
+  "t": "CrowJam №2 - New Year Edition",
+  "d": [
+   "Game jam mensal de 7 dias para criar jogos gratuitos, com tema revelado no início. Prêmio de €20 (R$ 120) para o primeiro lugar e prêmios de consolação de €5 (R$ 30) para alguns jogos. Aberta a iniciantes e experientes.",
+   "Por que interessa: Game jam de criação de jogos, com prêmio em dinheiro e inscrição aberta a iniciantes e experientes."
+  ],
+  "url": "https://itch.io/jam/crowjam-2-new-year",
+  "cid": "Online",
+  "km": null,
+  "premio": 120,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://ghxstate.itch.io.\nTítulo: CrowJam №2 - New Year Edition\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> CROWJAM №2 New Year Edition \n New year. New ideas. Seven days.\n CrowJam is a monthly game jam about creativity, experimentation and making games together.\n Beginners and experienced developers are equally welcome.\n 🎯 Theme \n To Be Announced \n The theme will be revealed when the jam begins. \n 🎁 Prizes \n €20 — First Place\n - Optional €5 consolation prizes for selected entries.\n - The winner chooses the theme for the next CrowJam.\n All games must be free to play or download.\n To receive a prize, enable the $0 or Donate pricing option. Prizes are paid through itch.io donations before applicable fees, taxes and currency conversion costs.\n 📅 How It Works \n 1. Discover the theme.\n 2. Create your game in seven days.\n 3. Submit before the deadline.\n 4. Play and rate other games.\n 5. Final rankings determine the winner.\n 📜 Rules \n - Solo developers and teams are welcome.\n - Any engine or programming language is allowed.\n - Follow the announced theme.\n - Core development must take place during the jam.\n - Third-party assets require appropriate licenses and credits.\n - AI assistance is allowed under the policy below.\n 🤖 AI Policy \n Creativity First\n AI is allowed as a supporting tool for programming, artwork, audio, brainstorming and other development tasks.\n Your game should reflect your own creativity, decisions and effort.\n - Disclose AI usage in your game's description.\n - Participants may skip rating obvious AI slop.\n - Organizers reserve the right to disqualify low-effort AI-generated submissions with minimal human contribution.\n Using AI alone is never a reason for disqualification.\n 🗳️ Voting \n Voting takes place on itch.io after submissions close.\n Play other entries, share constructive feedback and support fellow developers.\n 🏆 Hall of Fame \n CrowJam №1 — Broken Perspective\n December 2026 · 19 Games · 121 Ratings\n 🥇 Sleepy Shore — dyakymov\n 🥈 Paperspective — heavybro & chihez\n 🥉 Bad Times Elimination — Spot\n 💬 Community \n Find teammates, share your progress and meet other developers.\n Telegram: https://t.me/crowjam \n Discord: https://discord.gg/6GWs34UDJ \n Make something truly yours. \n Create. Experiment. Submit. Repeat. \n Happy New Year, developers!",
+  "entrou": "2026-12-21T06:49",
+  "atualizado": "2026-12-21T06:49",
+  "upd": "Item novo no mural (coleta de 21/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:kamas-jam",
+  "fonte": "itch.io",
+  "orgao": "kaplay.itch.io",
+  "esfera": "",
+  "t": "KA-Mas Jam: game jam de inverno com KAPLAY",
+  "d": [
+   "Game jam de inverno com KAPLAY (JavaScript/TypeScript), tema secreto revelado no Dia de KA-Mas. Prêmios de US$ 6 a US$ 70 e US$ 100 no desafio multiplayer (até R$ 550). Times de qualquer tamanho; IA generativa proibida.",
+   "Por que interessa: Game jam de desenvolvimento de jogos com a engine KAPLAY, em JavaScript, com prêmios em dinheiro e desafio multiplayer."
+  ],
+  "url": "https://itch.io/jam/kamas-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": 550,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://kaplay.itch.io.\nTítulo: KA-Mas Jam\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> \r\n Welcome to KA-Mas Jam ! The first ever done Winter edition of the KAPLAY Jam .\n Christmas is approaching in KAWorld, and what's a better gift for yourself than experiencing the creation of a game? With KAPLAY, it's twice the fun!\n Marklaus continues travelling through the North Pole, and we're awaiting our gift, the Theme of the Jam .\nBreaking News! Breaking News! Breaking News!\r\n Theme of the Jam\n In our letter to Marklaus (Or Santa Cheese , depending on your language) we asked for something from another world , mysterious , supernatural and over all the things, original . We will wait for Santa Cheese to bring us the gift on KA-Mas day , at 12:00pm in KAWorld timezone ( UTC ).\n KAPLAY\n Okay, but this is the KAPLAY Winter Jam, and what's KAPLAY? KAPLAY is a JavaScript/TypeScript toolkit that helps you create games quickly in a fun way.\n Resources\n You can check the KAPLAY Guides for introduction to KAPLAY and start making your game in KAPLAYGROUND (optional), the official web editor with straight export to an index.html file. Also, there are some other resources:\n KAPLAY Crew a collection of royalty-free sprites, sounds and even lore for your game, find inspiration if you've run out of ideas!\n KAPLAY Discord Server where you can ask for help and share your game with the community! There’s always someone ready to lend you a hand with your game! 😀\n Prizes!! \n 1st : 70 USD + Game key + Discord KA-Mas Jam exclusive role\n 2nd : 45 USD + Game key + Discord KA-Mas Jam exclusive role\n 3rd : 35 USD + Game key + Discord KA-Mas Jam exclusive role\n 4th : 25 USD + Game key + Discord KA-Mas Jam exclusive role\n 5th : 15 USD + Game key + Discord KA-Mas Jam exclusive role\n 6th : 10 USD + Game key + Discord KA-Mas Jam exclusive role\n Multiplayer Challenge : 100 USD + 1 free month of Colyseus Cloud + Game key + Discord KA-Mas Jam exclusive role\nFor those who want to try out making a multiplayer game with Colyseus .\n Cash prizes are awarded via Open Collective . Prize pool distribution may be subject to change.\n Rules\n The game must be made using KAPLAY .\n Any team size is okay!\n The theme must be applied somehow, it's not optional .\n AI generated content (code or assets) is not allowed .\n Game should be made from scratch, templates and plugins are allowed, but not previous coded mechanics or game content.\n Use your own assets or free assets, don't break their copyright rules.\n NSFW games are disallowed! \n Contribute to KAPLAY\n KAPLAY is free and open-source for all the community. We depend on your donations to maintain the development. If you want to, you can Become a Supporter on Open Collective .\n Do you want to sponsor this jam? Get in touch at contact@kaplayjs.com or send a message to @lajbel on Discord.\n Become a Sponsor \r\n Become a Sponsor",
+  "entrou": "2026-12-21T06:49",
+  "atualizado": "2026-12-21T06:49",
+  "upd": "Item novo no mural (coleta de 21/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:gamedevs-against-cancer-2027-02-february",
+  "fonte": "itch.io",
+  "orgao": "mackmakesgames1.itch.io",
+  "esfera": "",
+  "t": "Gamedevs Against Cancer — February 2027 (game jam de bundle beneficente)",
+  "d": [
+   "Jam online aberta a todos para enviar jogos de qualquer gênero ao bundle mensal da MackMakesGames. Metade da venda vai para pesquisa sobre câncer e metade para os desenvolvedores, dividida por jogo. Sem votação ou ranking. Datas de inscrição não informadas.",
+   "Por que interessa: Jam de jogos aberta a qualquer desenvolvedor, com repasse de parte da venda do bundle a quem submete jogos."
+  ],
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-02-february",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — February 2027\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> Submit your game to the February 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+  "entrou": "2026-12-21T06:49",
+  "atualizado": "2026-12-21T06:49",
+  "upd": "Item novo no mural (coleta de 21/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:luxodd-jam-chapter-v",
+  "fonte": "itch.io",
+  "orgao": "luxodd-games.itch.io",
+  "esfera": "",
+  "t": "One More Run V: Vulgar Mode (game jam arcade para bares 21+)",
+  "d": [
+   "Game jam para criar um jogo arcade curto sobre o tema Vulgar Mode, em uma semana. Os melhores vão para máquinas Luxodd em dois bares; o público vota. 1º lugar: US$ 20 (cerca de R$ 110) e 14 dias de máquina. Envio até 12/02/2027.",
+   "Por que interessa: Game jam de jogos arcade em HTML, com envio gratuito e prêmios ligados a jogos digitais, o que combina com o perfil de desenvolvedor de jogos."
+  ],
+  "url": "https://itch.io/jam/luxodd-jam-chapter-v",
+  "cid": "Online",
+  "km": null,
+  "premio": 110,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "Semana de criação do jogo",
+    "2027-02-05",
+    "2027-02-12",
+    "a"
+   ],
+   [
+    "Prazo final para envio dos jogos",
+    "2027-02-12",
+    null,
+    "o"
+   ]
+  ],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://luxodd-games.itch.io.\nTítulo: One More Run V: Vulgar Mode\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> \r\n Luxodd arcade game jam · Chapter V Make them hit RETRY. \n Your game. In a real bar.\nEarning real money. \n Build a short arcade game for a 21+ bar crowd in one week. The best entries go onto real Luxodd cabinets in two bars, the people playing them pick the winners, and the winners keep 100% of their paid plays during their run, after the venue share and card fees.\n Winners keep 100% of paid plays 7 day build Free in the browser Gamepad ready Solo or team Any engine with a web export \n Join the Discord Add the dates to your calendar \n Now\n Join any time\n Sign up before you build a thing.\n Fri Feb 5 · 5 PM PT\n Build week opens\n Seven days to make it.\n Fri Feb 12 · 5 PM PT\n Submissions close\n Swap in new builds until then.\n Then\n Bar playtests\n Winners announced after both.\n The theme\n What is Vulgar Mode?\n Whatever makes a room full of adults laugh, groan and slam the retry button. How you play it is your call.\n Go for it\n Swearing Crude jokes Gore Partial nudity Games that roast the player \n Off the table\n Explicit sex Hardcore sexual content \n Strong adult themes? Mark your game as adult content on its itch.io page.\n What to build\n Built for one more go\n 01\n Short runs\n Into the action in seconds, with a clear goal and a restart one button away.\n 02\n Gamepad first\n It has to play on a standard gamepad. List your start, play and retry buttons on your page, plus keys if you support a keyboard.\n 03\n A reason to retry\n A score to beat, a level to master, or a trick to try on the next run.\n Prizes\n Win a run on a real cabinet\n 1st place\n 20 USD\n + a 14 day run as the featured game\n 2nd place\n 10 USD\n + a 5 day run\n 3rd place\n 3 day run\n on a real Luxodd cabinet\n Keep 100% of your game's paid plays during your run.\n After the venue's share and card fees. You choose the Luxodd arcade, and we pay within 30 days of your run ending.\n FIRST PLACE / BONUS PRIZE\n Even a bathroom door deserves boss music.\n First prize includes one Steam key for 1BITDRAGON. Lay down a drum loop and a bass line that says “You’re not gonna make it.”\n The key works worldwide and never expires.\n See 1BITDRAGON on Steam \n Top five games\n A year of art for your next game\n The five most-played games across both bars win a year of CraftPix Premium. Solo developers qualify. Teams get one membership per person, up to five per game.\n Browse sprites, tilesets and more \n Up to ten interested finalists\n Take Godot with you on iPad\n Want a year of Xogot? We’ll offer one subscription per interested finalist in placement order, up to ten in all.\n Anyone in the jam can also request a free month for the build week .\n Judging\n The bar picks the winners\n 1 We shortlist\n We play every entry and pick the most replayable games, the funniest takes on Vulgar Mode, and the easiest to pick up.\n 2 It goes on a cabinet\n We work with each shortlisted team on one integration pass. It has to start, play and restart on real arcade controls.\n 3 The bar votes by playing\n Finalists are free to play in two 21+ bars. The three games with the most plays win.\n No source code needed to enter. Winners who take their prize run sign a short trial agreement and share their source privately with Luxodd.\n How to enter\n Four steps. That's it.\n 1 Join now\n Hit Join jam at the top of this page. Want feedback? Share your idea in one sentence before the seven-day build starts February 5 at 5 p.m. Pacific.\n 2 Publish on itch.io\n An HTML project, free to play in the browser. One HTML file, or a ZIP with index.html at the top. Add controls, a description and credits, then set it to Public.\n 3 Test it signed out\n Open your game while signed out. Play a run, then restart.\n 4 Submit\n Submit from this page during build week. You can swap in a new build until the deadline.\n Is your build packaged right?\n Our offline build checker reads your HTML file or ZIP and tells you. Your files never leave your device.\n Get the build checker \n Engine tips\n Godot 4 (GDScript): Compatibility renderer, Web export preset, Thread Support off. Godot C# can't export to the web yet.\n Unity: follow the web build walkthrough .\n DragonRuby is offering everyone a free lifetime Standard license starting Feb 3 at 11:03 a.m. Pacific. You can still build with any engine.\n Building on iPad or iPhone? Jam entrants can request a free month of Xogot . Use Share Game → Export to save a web ZIP for itch.io.\n itch.io HTML upload guide · Cabinet controls · Godot web export guide \n See it in action\n What a winner looks like\n Bombers and Baddies by Davison Games took 3rd in Chapter IV. Watch on YouTube and look for the hands on the stick at 6:28.\n Watch How Star Carrier Catalyst went from PC to cabinet Watch Tower Rush on the floor at Portland Retro Gaming Expo \r\n Need a teammate or a playtest?\n Say hi in #dev-chat with what you make, who you need and your time zone. Post your build in #game-showcase to swap playtests.\n Join the Discord or ask a host on itch.io \r\n Quick answers\n FAQ\n Can I work in a team? Yes. Solo or any size team.\n Which engine can I use? Any engine that exports a browser game.\n Do I need an arcade stick? No. A standard gamepad is enough to build and test with.\n Can I update after submitting? Yes, until Fri Feb 12 at 5 PM Pacific.\n Do I have to share my source code? Not to enter. Only winners who take their prize run share it, privately, with Luxodd.\n What if my entry is missing? Ask a host and we'll check it.\n Running a game dev club? Grab the one page flyer (PDF) \n #LuxoddJamV",
+  "entrou": "2026-12-21T06:49",
+  "atualizado": "2026-12-21T06:49",
+  "upd": "Item novo no mural (coleta de 21/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:zkei-jam",
   "fonte": "itch.io",
   "orgao": "real-kdev.itch.io",
   "esfera": "",
-  "t": "Zōkei Jam🌸",
+  "t": "Zōkei Jam: jam de modelagem 3D de salas",
   "d": [
-   "class=\"jam_content user_formatted\"> Give your imagination a form.\n Welcome to Zōkei Jam , a 3D Room Modelling Jam organised in association with OpenCode '26, GeekHaven, IIITA! \n Your challenge is simple: create a 3D room inspired by a common theme that will be revealed when the jam begins.\n Your roo"
+   "Jam em que cada participante cria uma sala 3D original sobre um tema revelado no início. Pode usar qualquer software e estilo. Não vale usar assets de terceiros nem IA generativa no ambiente final. Prêmios: US$ 25, US$ 15 e US$ 10 (cerca de R$ 138, R$ 83 e R$ 55). Não há datas escritas no texto.",
+   "Por que interessa: Jam de modelagem 3D para ambientes de jogos e design de cenários, com prêmios em dinheiro. Combina com o trabalho de desenvolvimento de jogos."
   ],
   "url": "https://itch.io/jam/zkei-jam",
   "cid": "Online",
   "km": null,
-  "premio": null,
+  "premio": 138,
   "salario": null,
   "tipos": [
    "game jam"
@@ -23,7 +165,12 @@
   "entrou": "2026-12-20T13:14",
   "atualizado": "2026-12-20T13:14",
   "upd": "Item novo no mural (coleta de 20/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "itch:byog",
@@ -32,7 +179,8 @@
   "esfera": "",
   "t": "BYOG × AniMela Narrative Game Jam 2027",
   "d": [
-   "class=\"jam_content user_formatted\"> BYOG is India's oldest, longest-running game jam, held every year since 2010. For this edition we're teaming up with AniMela, India's international festival of Animation, VFX, Gaming, Comics and XR, for a jam about narrative design and digital storytelling.\n Every"
+   "Game jam online sobre narrativa: cada time faz um jogo jogável no navegador e um curta de 60s a 5min no mesmo mundo. Top 10 é exibido no AniMela 2027 em Mumbai, com um membro presente. Sem prêmio em dinheiro. Início em 2027-01-08 e entregas até 2027-01-14. Só cidadãos indianos maiores de 13 anos.",
+   "Por que interessa: Game jam de narrativa e jogos digitais, com entrega de jogo e animação. Exige cidadania indiana, por isso não é possível participar do Brasil."
   ],
   "url": "https://itch.io/jam/byog",
   "cid": "Online",
@@ -40,16 +188,41 @@
   "premio": null,
   "salario": null,
   "tipos": [
-   "game jam"
+   "game jam",
+   "mostra ou feira"
   ],
-  "cron": [],
+  "cron": [
+   [
+    "Início da jam",
+    "2027-01-08",
+    null,
+    "o"
+   ],
+   [
+    "Encerramento das inscrições e envios",
+    "2027-01-14",
+    null,
+    "o"
+   ],
+   [
+    "Mostra e premiação no AniMela 2027",
+    "2027-02-26",
+    "2027-02-28",
+    "a"
+   ]
+  ],
   "cron_oficial": false,
   "publicado": null,
   "texto_aviso": "Fonte: itch.io, game jam organizada por https://yadu.itch.io.\nTítulo: BYOG × AniMela Narrative Game Jam 2027\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> BYOG is India's oldest, longest-running game jam, held every year since 2010. For this edition we're teaming up with AniMela, India's international festival of Animation, VFX, Gaming, Comics and XR, for a jam about narrative design and digital storytelling.\n Every team makes two things set in the same world: a playable game and a standalone animated short film. Game developers and animators build them side by side. The top 10 will be shown at AniMela 2027 in Mumbai, where a jury will play them and pick the winners.\n 🌏 When & Where\n The jam is fully online. Only the showcase at AniMela is in person.\n Jam starts: 8 January 2027, 6:00 PM IST\n Submissions close: 14 January 2027, 6:00 PM IST\n Showcase and awards: AniMela 2027 , 26–28 February 2027, Nehru Science Centre, Mumbai\n Click Join jam on this page to participate.\n GameDev India Discord | Jammer resources \n 🎭 Theme\n The theme will be revealed at the kickoff livestream when the jam starts.\n What to make: one world, two media\n Every team must submit both:\n A playable game , and\n A short film, 60 seconds to 5 minutes long, set in the same world as the game.\n The film must be a standalone piece. It is not an intro, a cutscene or a trailer for the game. Someone who has only seen the film should get a complete story, and so should someone who has only played the game. Together they should show the same IP from two angles: a different character, a different moment, a different side of the world.\n Any animation or filmmaking technique is welcome: 2D, 3D, stop-motion, motion comics, live action mixed with animation, and so on.\n 🧑‍🤝‍🧑 Teams\n Teams of 2 to 7 people. No solo entries. \n Because every entry needs both a game and a film, teams that combine game developers with animators or filmmakers will have the easiest time. List every team member and their discipline on your submission page and in the game’s credits.\n Only one team member needs an itch.io account to join and submit. Add the others as contributors through your game's admin settings. ( How to add contributors )\n You may be on more than one team and submit more than one entry.\n Finding a team: AniMela is bringing animators from its network, and GameDev India brings its game developers. Meet them at the Virtual Mixer (details will be updated soon) and keep looking in #byog on the GameDev India Discord , where you can post that you're looking for a team.\n 🏆 Prizes and recognition\n There is no cash prize in this edition. Here is what you're participating for:\n Top 10: a showcase at AniMela 2027 in Mumbai, in front of festival audiences, studios and press.\n Top 3: chosen on the ground by the on-site jury and announced on stage.\n People's Choice Award: voted by visitors to the showcase at AniMela, who play the top 10 games and vote for their favourite. Announced on stage with the top 3.\n Attending the showcase: the on-site jury judges the top 10 games at AniMela, so every top 10 team must have at least one member present in Mumbai, at the team's own cost.\n A team with no member present can't be chosen for the top 3. Please consider this before you enter. \n Top 10 members under 18 must be accompanied by a parent or guardian.\n 🧑‍⚖️ Jury\n To Be Announced Soon\n People's Choice (on site): visitors to the AniMela showcase vote for their favourite of the top 10. This is the only public vote, and it takes place at the festival, not on itch.io.\n Judging criteria\n To Be Announced Soon\n 📐 Rules\n Eligibility\n Indian citizens over the age of 13 years can participate in this jam.\n Participants under 13 need a parent or guardian to create the itch.io account and to make, upload and submit the entry.\n Submission requirements\n 🕹️ The game\n Upload your game to your own itch.io page first, then submit it to this jam.\n It must be playable in the browser using only a keyboard and/or mouse. \n Controller support is fine if keyboard or mouse also works. Builds for other platforms are welcome alongside a browser version.\n Any engine is allowed as long as it exports to itch.io. Unity, Godot and GameMaker are recommended.\n Zip files must be under 1 GB. For larger uploads, use Butler or the Blendo Itch Uploader .\n Online features are allowed. Externally hosted files must not change after submissions close, except to comply with itch.io rules.\n Include game credits and AI disclosure within the game.\n How to submit a game to the BYOG game jam on itch.io \n 🎬 The film\n 60 seconds to 5 minutes long, standalone, set in the same world as the game. \n Embed the short film as a (public or unlisted) YouTube video on your game page and give the link in the submission form as well.\n Credit all music, sound and footage you didn't make.\n On the submission form\n All the fields below are required. Fields marked private are not displayed publicly on your jam submission.\n Full legal name: Your full legal name (private).\n Email: Your email address (private).\n Phone number: Your contact number (private).\n Discord username: Your Discord username, so we can contact the top 10 (private).\n Is this your first time participating in BYOG? Select the applicable option (private).\n Are you a student? Select the applicable option (private).\n This game contains: List relevant content warnings, or state if there are none (public).\n Your team size: Enter the total number of team members (2–7) (private).\n Team makeup: List every team member and their discipline or role (private).\n Tools used: List the tools used to create the game and film (private).\n Link to your film: A public or unlisted YouTube video URL (private).\n Your AI use disclosure: State whether and where AI was used in the game, film, or itch.io page. If none was used, say so (public).\n Briefly describe your game's relevance to the theme. (private).\n Remember to also include the team credits and AI disclosure within th",
   "entrou": "2026-12-20T13:14",
   "atualizado": "2026-12-20T13:14",
   "upd": "Item novo no mural (coleta de 20/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "itch:micro-jam-073",
@@ -58,12 +231,13 @@
   "esfera": "",
   "t": "Micro Jam 073: Anomaly ($350+ Prizes)",
   "d": [
-   "class=\"jam_content user_formatted\"> 💡 WHAT IS MICRO JAM?\n Micro Jam is a bi-weekly Game Jam (game development competition) held on itch.io. Every Jam has a pre-set theme and a surprise prerequisite that is divulged once the Jam starts. The prerequisite can be voted on in the Micro Jam Discord server"
+   "Game jam online de 48h no itch.io com tema Anomaly e prêmios de US$ 350 (cerca de R$ 1.925 pelo câmbio de 5,50). IA generativa para arte e áudio é proibida. Data de inscrição não consta no texto.",
+   "Por que interessa: Game jam de desenvolvimento de jogos, diretamente ligada à área de jogos digitais."
   ],
   "url": "https://itch.io/jam/micro-jam-073",
   "cid": "Online",
   "km": null,
-  "premio": null,
+  "premio": 1925,
   "salario": null,
   "tipos": [
    "game jam"
@@ -75,7 +249,12 @@
   "entrou": "2026-12-20T13:14",
   "atualizado": "2026-12-20T13:14",
   "upd": "Item novo no mural (coleta de 20/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "itch:maratona-d20age",
@@ -84,7 +263,8 @@
   "esfera": "",
   "t": "1ª Maratona Criativa d20age RPG de Dédalos Sinistros!",
   "d": [
-   "class=\"jam_content user_formatted\"> \n 1ª Maratona Criativa d20age RPG de Dédalos Sinistros!\n Dédalos. Trata-se de uma localização subterrânea onde se passam aventuras. Pode ser uma masmorra, templo, catacumba ou qualquer conjuntura similar. É um ambiente hostil e complexo o suficiente para tornar a "
+   "Jam gratuita de mapas de dédalos (masmorras) para d20age RPG, com o tema A Selva Agárica. Participantes criam um dédalo em PDF de até 10 páginas A5. Premiação: livro base d20age RPG v2 e coletânea A1 a A7, além de convite do DM Quiral para módulo oficial. Prazo de inscrição não informado.",
+   "Por que interessa: Game jam de criação de conteúdo para RPG de mesa, relacionada a jogos e design de mapas, com premiação e convite para módulo oficial."
   ],
   "url": "https://itch.io/jam/maratona-d20age",
   "cid": "Online",
@@ -101,7 +281,12 @@
   "entrou": "2026-12-20T13:14",
   "atualizado": "2026-12-20T13:14",
   "upd": "Item novo no mural (coleta de 20/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "itch:wit-and-witticism-a-jane-austen-celebration",
@@ -110,12 +295,13 @@
   "esfera": "",
   "t": "Wit and Witticisms: A Jane Austen Celebration",
   "d": [
-   "class=\"jam_content user_formatted\"> \r\n Special Announcement\n16 December: Happy birthday, Jane Austen! It's time for a gift.\nThe creator of my favourite submission will receive a Steam gift card equivalent to 10 USD, as a humble thanks!\r\n You are cordially invited to join the event:\nLet Jane Austen a"
+   "Game jam de ficção interativa (visual novel, Twine) inspirada em Jane Austen e no período Regency. Prêmio de US$ 10 em Steam (cerca de R$ 55) para o projeto favorito. Não há prazo de inscrição no texto.",
+   "Por que interessa: Game jam de ficção interativa com prêmio, aberta a jogos e narrativas interativas feitos em Twine ou visual novel."
   ],
   "url": "https://itch.io/jam/wit-and-witticism-a-jane-austen-celebration",
   "cid": "Online",
   "km": null,
-  "premio": null,
+  "premio": 55,
   "salario": null,
   "tipos": [
    "game jam"
@@ -127,7 +313,12 @@
   "entrou": "2026-12-20T13:14",
   "atualizado": "2026-12-20T13:14",
   "upd": "Item novo no mural (coleta de 20/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "itch:eclipse-kettle-flame-jam",
@@ -136,64 +327,70 @@
   "esfera": "",
   "t": "Kettle Flame Games $250 Game Jam",
   "d": [
-   "class=\"jam_content user_formatted\"> This jam is going to be getting some major changes to make it far easier to understand and be able to join. Please come back after the holidays and we will have everything updated. Sorry for the confusion and lets have the best jam we can!\n Pull up a chair. Eclips"
+   "Game jam gratuita de 7 dias (20 a 27 de abril de 2027), com carta sorteada no meio do evento e premiação de US$ 125, 75 e 50 (R$ 687,50, R$ 412,50 e R$ 275 pela conversão). Exige cadastro no Discord. Inscrições abertas hoje? Texto avisa que o projeto será atualizado após as festas de fim de ano.",
+   "Por que interessa: Game jam de desenvolvimento de jogos, aberta a iniciantes e com participação individual ou em equipe, alinhada ao trabalho com jogos e software."
   ],
   "url": "https://itch.io/jam/eclipse-kettle-flame-jam",
   "cid": "Online",
   "km": null,
-  "premio": null,
+  "premio": 125,
   "salario": null,
   "tipos": [
    "game jam"
   ],
-  "cron": [],
+  "cron": [
+   [
+    "Início da game jam, com revelação do tema",
+    "2027-04-20",
+    null,
+    "a"
+   ],
+   [
+    "Sorteio da carta (Card Drop)",
+    "2027-04-23",
+    null,
+    "o"
+   ],
+   [
+    "Encerramento da game jam e envio dos jogos",
+    "2027-04-27",
+    null,
+    "o"
+   ],
+   [
+    "Divulgação dos vencedores em vídeo",
+    "2027-05-04",
+    null,
+    "a"
+   ]
+  ],
   "cron_oficial": false,
   "publicado": null,
   "texto_aviso": "Fonte: itch.io, game jam organizada por https://eclipsepublishing.itch.io.\nTítulo: Kettle Flame Games $250 Game Jam\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> This jam is going to be getting some major changes to make it far easier to understand and be able to join. Please come back after the holidays and we will have everything updated. Sorry for the confusion and lets have the best jam we can!\n Pull up a chair. Eclipse Publishing & Game Studios and Kettle Flame Games are hosting a game jam from April 20 to April 27, 2027 .\n You have 7 days to make a game around a theme we reveal when the jam starts. Three days in, at the Card Drop , we deal every team one random card that bends its rules, and you build it into your game. Any engine, any genre, solo or a team of any size. It's free to enter, and beginners are very welcome.\n Discord is required. Register your team on the Kettle Flame Discord : that's where your card is dealt and where Morgan answers every question. A team that isn't registered can't be judged. Your game is submitted here on itch.io.\n The Card Drop\n On Friday, April 23 at 5 PM UTC , the deck opens. Every registered team is dealt one random card in its private Discord thread. Each card is a rule that changes how a game plays. You don't get to pick: build your card into the game you've already started, then name it when you submit.\n One redraw. Don't like your card? Ask once in your team's thread and you're dealt a new one, but you have to keep that one.\n Won our last jam? You pick your card instead of drawing one.\n Joining late? Register on Discord any time before the deadline. If the Card Drop has passed, you're dealt a card straight away.\n It's scored. Card is one of the five scores, and the game that uses its card best wins the Best Card award.\n There are 25 cards, and they stay secret until the drop, so nobody can plan around them. Here's the one we can show you. Thick Skin: the player can't die. Find another way to lose.\n Where the cards come from\n The Card Drop comes from Sore Losers , Kettle Flame's first-person party shooter for 2 to 4 friends. In Sore Losers, whoever loses a round picks a card, and the cards pile up until the match is chaos: only the losers get stronger. Every jam winner gets a key when it launches.\n Wishlist Sore Losers on Steam \n Prizes\n 1st place: $125\n 2nd place: $75\n 3rd place: $50\n Best Card award: the game that uses its card best.\n Sore Loser award: the game that makes losing the most fun.\n Worst Bug of the Week: the best bug story posted in our Discord during the jam.\n The three awards come with a feature and a winner role on our Discord. Every winner gets a Sore Losers key at launch, a feature on both studios' channels, and a standing offer to pitch the full game to Eclipse Publishing & Game Studios. There are no strings: you keep everything you make.\n Judging\n There's no public vote, so a big following doesn't help. Our judging team plays every entry and scores it on five things, weighted equally: Theme , Feel , Originality , Execution and Card . Scope is not one of them: a tight five-minute game beats a broken thirty-minute one.\n Every entry gets written feedback from the judges, with at least four points on your game. The winners are revealed in a video on Tuesday, May 4 .\n If two games tie, the judges replay both and score them again. If they still tie, the prize money for those places is pooled and split evenly.\n The rules\n Discord is required. Register your team on the Kettle Flame Discord. Your card is dealt there, and a team that isn't registered can't be judged.\n Make a new game during the jam. Start after the theme drops. Engine templates, your own code libraries and tools are fine; old projects and reskins aren't.\n Use the theme and your card. \n Any engine, any genre, solo or a team of any size. Each person can be on only one entry.\n Make it playable on Windows, Mac, Linux or in a browser, with a working download or embed uploaded before the deadline. Browser builds get played first. If itch.io fails during your upload, tell us on Discord within 60 minutes of the deadline and we'll send you a late link.\n Follow the AI rule. See below.\n Credit what you didn't make. Use assets you made, bought or have the right to use, and credit every third-party asset on your page or in the game. Check font and music licences: they cause the most trouble.\n Content limits. Violence, horror and mature themes are fine with a content warning. Not allowed: sexual content involving or resembling minors, hate speech or harassment, content promoting self-harm, malware, stolen assets, fan games using someone else's characters, and cloned or plagiarised games. Explicit sexual content can't win prizes.\n Your game stays yours. You keep 100% ownership. Entering only lets us show your game's name, screenshots and footage when we cover the jam, always with credit to you. No publishing rights, no first refusal, no equity.\n Be decent. Be kind in comments and on Discord: one warning, then removal. Don't message judges about your entry during judging. The hosts have the final say on rules and disqualifications, and we'll always tell you why.\n The AI rule\n No AI-generated art, music, sound, voices or writing anywhere in your game, including inside someone else's asset pack.\n AI can help with code , but only if you say so when you submit and share your source with the judges so they can look through it.\n A game whose code is fully AI-written is disqualified, and so is undisclosed AI .\n What's fine: enemy AI, pathfinding and other game logic, spell check, and your engine's built-in tools.\n Every entrant ticks a box confirming there's no AI art, music, sound or writing. If something looks off, we may ask for project files or work-in-progress shots, or ask you to explain part of your code.\n FAQ\n Is it free? Yes. There's no entry fee and nothing to buy, and every entry that follows the rules can win.\n Do I have to use a card? Yes. Every team is deal",
   "entrou": "2026-12-20T13:14",
   "atualizado": "2026-12-20T13:14",
   "upd": "Item novo no mural (coleta de 20/12/2026).",
-  "exclusivo_residentes": false
- },
- {
-  "id": "itch:games-for-change-student-challenge-game-jam-2026-27",
-  "fonte": "itch.io",
-  "orgao": "gamesforchange.itch.io",
-  "esfera": "",
-  "t": "Games for Change Student Challenge Game Jam (January Edition)",
-  "d": [
-   "class=\"jam_content user_formatted\"> \n Sure, games are fun. \n But they can also explore big ideas, tell stories, let you step into someone else’s shoes and imagine a better world.\n This jam is your launchpad for the 2026–2027 Games for Change Student Challenge , a global game design competition where"
-  ],
-  "url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
-  "cid": "Online",
-  "km": null,
-  "premio": null,
-  "salario": null,
-  "tipos": [
-   "game jam"
-  ],
-  "cron": [],
-  "cron_oficial": false,
-  "publicado": null,
-  "texto_aviso": "Fonte: itch.io, game jam organizada por https://gamesforchange.itch.io.\nTítulo: Games for Change Student Challenge Game Jam (January Edition)\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> \n Sure, games are fun. \n But they can also explore big ideas, tell stories, let you step into someone else’s shoes and imagine a better world.\n This jam is your launchpad for the 2026–2027 Games for Change Student Challenge , a global game design competition where young people make games for impact: games that explore real-world issues and inspire people to think, feel or act differently. There's a $10,000 top prize and other rewards.\n How it works \n Step 1: Make your game here on itch.io during the jam.\n Step 2: Submit it to the G4C Student Challenge to compete for prizes. One game. Two chances to shine.\n 🤫 It's a secret... for now!\n The theme will be revealed at the top of this page when the jam starts. While you wait, find your teammates in the Student Challenge Discord and choose your game-making tool.\n This game jam is open to young people aged 13–25 , solo or in teams of up to 6.\n First jam? Perfect, beginners are welcome!\n Under 18? Ask a parent or guardian before you join and publish on itch.io. You’ll also need their consent to enter the Student Challenge.\n Under 13? You can’t join on itch.io, but you can still enter the Student Challenge directly through the Competition portal .\n Over 25? You can still participate in this Game Jam, but you won't be eligible to enter the Student Challenge competition.\n Need a team? Find teammates in the Student Challenge Discord .\n Your submission should:\n Be inspired by this jam's theme.\n Be made by you (solo or a team of up to 6, aged 13–25).\n Be your own original idea and design. Templates and tutorials are fine as a starting point.\n Be made during this jam.\n Use assets you made, bought or found free to reuse (and credit them). Don’t copy existing games, films, music or characters.\n Include an AI disclosure. AI can help, but the game design, story and gameplay must be yours.\n Be playable in a web browser via an itch.io URL.\n The G4C Student Challenge is an international game design competition where young people create games and artwork about social impact themes. Since 2015, it has helped 100,000+ young people in 92 countries build game design skills, share their ideas and make positive change.\n Your itch.io game is your ticket in. Don’t stop halfway!\n Register on the Competition portal to start your submission (have your itch.io link ready).\n Check the Competition handbook for requirements and judging criteria.\n This jam ends on January 17, but you can keep improving your game and submit it on the portal any time before March 29, 2027, 11:59 PM PT. \n Once you finalize your submission on the Student Challenge Competition portal, don’t update your game. Changes can break your link and may get you disqualified.\n Finalists will be revealed by the end of May 2027, and winners announced at the virtual awards ceremony in June 2027.\n Find teammates, share your progress, get feedback and stay up to date with Student Challenge news. It all happens in the Student Challenge Discord .\n At Games for Change, we believe games can make the world better, and that starts here. Be kind, be creative, and help make this jam a safe, welcoming space for everyone.\n Do I need to know how to code? No! Tools like Twine, Bitsy, Scratch and Construct need little or no coding. New to making games? Explore free guides and resources on G4C Learn .\n Can I make a game that isn’t web-based? Your game must be playable in a browser on itch.io. Most tools can export to the web, including Godot, Unity (WebGL), GameMaker, Construct, Twine, Bitsy and Scratch.\n Can I keep working on my game after the jam? Yes! Keep improving it and submit it on the Competition portal before March 29, 2027. Once you finalize your portal submission, don’t update your game.\n Do I have to enter the Student Challenge? No, but it’s the only way to compete for the prizes. It’s highly encouraged!\n Can I use assets or templates I didn’t make? Yes, if you made, bought or found them free to reuse (and credit them). Templates and tutorials are fine as a starting point, but the idea and design must be yours.\n Can I use AI? AI can help, but the game design, story and gameplay must be yours. You’ll need to include an AI disclosure.\n I don’t have a team. Can I still join? Absolutely! Join solo, or find teammates in the Discord .\n I’m older than 25. Can I still join the game jam? Yes! You can join this game jam, but you won’t be eligible to enter the Student Challenge competition.\n How does voting work? If you or your team submitted a game, play other jam games and give them 1 to 5 stars until January 24. Start with 5 random games, then rate any game you like. Remember to be kind!\n Do the votes affect my Student Challenge submission? No. Jam votes are just for fun and feedback. The Student Challenge has its own judges, and they score your game separately.\n Still have questions? Email us at studentchallenge@gamesforchange.org or ask for help in the Discord .\n Hosted by Games for Change , a global nonprofit that drives real-world impact through games and immersive media.",
-  "entrou": "2026-12-20T13:14",
-  "atualizado": "2026-12-20T13:14",
-  "upd": "Item novo no mural (coleta de 20/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "itch:fear-the-winter-",
   "fonte": "itch.io",
   "orgao": "fearbloodwolf.itch.io",
   "esfera": "",
-  "t": "Fear The Winter",
+  "t": "Game Jam Fear The Winter (itch.io)",
   "d": [
-   "class=\"jam_content user_formatted\"> Use any Engine you want for the game jam.\n Teams \n Depending on how many people play, we will divide teams up by artist, programmer and designer. Voting will be done by me and each team will vote for the others based on these criteria. \n Most fun\n Did you include "
+   "Game jam no itch.io com qualquer engine. Equipes formadas por artista, programador e designer. Critérios: diversão, pinguim no jogo, uso do tema e boneco de neve interativo. Prêmios: 1º US$75 (cerca de R$413), 2º US$50 e 3º US$25, em vales-presente e brindes.",
+   "Por que interessa: Game jam de jogos, na área de desenvolvimento de games."
   ],
   "url": "https://itch.io/jam/fear-the-winter-",
   "cid": "Online",
   "km": null,
-  "premio": null,
+  "premio": 413,
   "salario": null,
   "tipos": [
    "game jam"
@@ -205,7 +402,12 @@
   "entrou": "2026-12-20T13:14",
   "atualizado": "2026-12-20T13:14",
   "upd": "Item novo no mural (coleta de 20/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "dou:24747146",
