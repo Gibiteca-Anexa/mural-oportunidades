@@ -414,7 +414,7 @@ function card(it){
 <div class="acts">${[['inscrever','Quero me inscrever'],['inscrito','Já me inscrevi'],['descartado','Descartar']].map(([v,l])=>`<button class="ab ab-${v}" type="button" data-st="${v}" aria-pressed="${it.st===v}">${it.st===v?'✓ ':''}${l}</button>`).join('')}</div></article>`}
 const NOME={Dinheiro:'Valor',Lugar:'Local','Sua decisão':'Minha avaliação'};
 const FAM=[
- ['Status',it=>it.st||'novo',[['novo','Novo','#e8452c'],['inscrever','Inscrever','#f2c230'],['inscrito','Inscrito','#2f9a4f'],['descartado','Descartado','#9a9a9a']]],
+ ['Status',it=>isRec(it)?[it.st||'novo','recorrente']:it.st||'novo',[['novo','Novo','#e8452c'],['recorrente','Recorrente','#8e5bd6'],['inscrever','Inscrever','#f2c230'],['inscrito','Inscrito','#2f9a4f'],['descartado','Descartado','#9a9a9a']]],
  ['Dinheiro',it=>it.premio?'premio':it.salario?'salario':'sem',[['premio','prêmio (medalha)','#ff9a2e'],['salario','salário (cédula)','#5fae6e'],['sem','valor não informado','#ffffff']]],
  ['Tipo',it=>it.tipos,Object.keys(ICON).map(k=>[k,k,'#ffffff'])],
  ['Lugar',it=>it.cid,[...new Set(items.map(i=>i.cid))].map(k=>[k,k,'#0b7a3e'])],
@@ -430,12 +430,13 @@ const keep=()=>{try{localStorage.setItem('mural-off',JSON.stringify([...off]));l
 layEl=document.getElementById('lay'),famEl=document.getElementById('fams'),list=document.getElementById('list'),bang=document.getElementById('bang'),foot=document.getElementById('foot');
 const key=(f,v)=>f+'|'+v;
 const vals=(get,it)=>[].concat(get(it));
-const vis=it=>FAM.every(([f,get])=>{const v=vals(get,it);return !v.length||v.some(x=>!off.has(key(f,x)))});
+// roxos (recorrentes não descartados) obedecem só à bandeira Recorrente do filtro de Status, qualquer que seja a borda
+const vis=it=>FAM.every(([f,get])=>{if(f==='Status'&&isRec(it)&&it.st!=='descartado')return !off.has(key(f,'recorrente'));const v=vals(get,it);return !v.length||v.some(x=>!off.has(key(f,x)))});
 function setTag(it,f,v){
- if(f==='Status'){if(ST[v])it.st=v} // todo item tem bandeira: clicar escolhe, nunca tira
+ if(f==='Status'&&v!=='recorrente'){if(ST[v])it.st=v} // todo item tem bandeira: clicar escolhe, nunca tira
  else if(f==='Dinheiro'){const cur=it.premio||it.salario||it._v||1000;
   if(v==='premio'){it.premio=cur;it.salario=0}else if(v==='salario'){it.salario=cur;it.premio=0}else{it._v=cur;it.premio=0;it.salario=0}}
- else if(f==='Tipo'){it.tipos=it.tipos.includes(v)?it.tipos.filter(x=>x!==v):[...it.tipos,v];if(v==='recorrente'){recOv[it.id]=it.tipos.includes(v);try{localStorage.setItem('mural-rec',JSON.stringify(recOv))}catch(e){}}}
+ else if(f==='Tipo'||(f==='Status'&&v==='recorrente')){v=f==='Status'?'recorrente':v;it.tipos=it.tipos.includes(v)?it.tipos.filter(x=>x!==v):[...it.tipos,v];if(v==='recorrente'){recOv[it.id]=it.tipos.includes(v);try{localStorage.setItem('mural-rec',JSON.stringify(recOv))}catch(e){}}}
  else if(f==='Lugar'){it.cid=v;it.km=(items.find(i=>i.cid===v&&i!==it)||it).km}
  else if(f==='Sua decisão'){const n=v==='nenhum'?'':v;it.dec=it.dec===n?'':n}
  else if(f==='Fonte'){it.fonte=v}
@@ -453,7 +454,7 @@ function quest(H){return `<svg width="${Math.round(H*.55)}" height="${H}" viewBo
 function heart(W){return `<svg width="${W}" height="${W}" viewBox="0 0 24 24" role="img" aria-label="favorito"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.4h2c.7-1.1 2.1-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="#ff4f9a"/></svg>`}
 function miniFlag(st,it){if(isRec(it))return recFlag(st,34,26,{pole:3,path:'M5 3 H31 L25.5 10 L31 17 H5Z',sw:2},0);let bg=ST[st][1],d='';if(st==='novo'&&it){const r=novoFill(it,3,32);d=r[0];bg=r[1]}return `<svg width="34" height="26" viewBox="0 0 34 26" role="img" aria-label="${ST[st][0]}">${d}<rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H32 L26 10 L32 18 H3Z" fill="${bg}"/></svg>`}
 function ico(f,v,l,c){
- if(f==='Status'){if(v==='aberto')return dotFlag(34,26)+`<span class="ci">sem bandeira</span>`;const[t,bg,fg]=ST[v];return `<svg width="70" height="26" viewBox="0 0 70 26" aria-hidden="true"><rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H68 L60 11 L68 20 H3Z" fill="${bg}"/><text x="33" y="15" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="13" fill="${fg}">${t}</text></svg>`}
+ if(f==='Status'){if(v==='aberto')return dotFlag(34,26)+`<span class="ci">sem bandeira</span>`;if(v==='recorrente')return `<svg width="70" height="26" viewBox="0 0 70 26" aria-hidden="true"><rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H68 L60 11 L68 20 H3Z" fill="${RXO}"/><text x="33" y="15" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="13" fill="#fff">Recorrente</text></svg>`;const[t,bg,fg]=ST[v];return `<svg width="70" height="26" viewBox="0 0 70 26" aria-hidden="true"><rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H68 L60 11 L68 20 H3Z" fill="${bg}"/><text x="33" y="15" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="13" fill="${fg}">${t}</text></svg>`}
  if(f==='Dinheiro'){if(v==='premio')return `<svg width="22" height="26" viewBox="0 0 90 96" aria-hidden="true"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="#ff9a2e"/><circle cx="45" cy="40" r="22" fill="#fff9"/></svg><span class="ci">prêmio</span>`;
   if(v==='salario')return `<svg width="34" height="20" viewBox="0 0 104 56" aria-hidden="true"><rect x="2" y="6" width="100" height="44" rx="4" fill="#5fae6e"/><circle cx="20" cy="28" r="8" fill="none" stroke="#e8f5ea" stroke-width="3"/></svg><span class="ci">salário</span>`;return `<span class="ci">valor não informado</span>`}
  if(f==='Tipo')return tipo(v);
