@@ -461,7 +461,7 @@ const SEC=[['U','Atualizações',i=>!!i.upd],['FV','Favoritos',i=>i.dec==='fav']
 const home=i=>SEC.find(x=>x[2](i))[0]; // cada item aparece só na primeira seção que combina
 // posição congelada: enquanto um item está aberto, a lista não se reorganiza; reorganiza ao fechar ou ao abrir outro
 let frozen=null;
-function layoutNow(){const v=sorted(items.filter(vis));return SEC.map(([z,l])=>[z,l,(z==='U'?sorted(items.filter(i=>!i.res||vis(i))):v).filter(i=>home(i)===z).map(i=>i.id)])}
+function layoutNow(){const v=sorted(items.filter(vis));return SEC.map(([z,l])=>[z,l,v.filter(i=>home(i)===z).map(i=>i.id)])}
 const root=document.documentElement;
 let openAnim=false,popAnim=false,refocus=null,undo=null,toastT;
 const full=document.getElementById('full');
