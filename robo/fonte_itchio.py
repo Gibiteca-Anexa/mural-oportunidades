@@ -12,6 +12,7 @@ from comum import pegar_html, sem_acento, texto_limpo
 NOME = "itch.io"
 LISTAS = ["https://itch.io/jams/upcoming", "https://itch.io/jams/in-progress"]
 MAX_PAGINAS = 6        # 50 jams por página
+LIMITE_SEG = 10 * 60   # tempo máximo abrindo jams por rodada
 MAX_ABERTAS = 30       # jams novas abertas por rodada (o resto fica para amanhã); o itch.io limita o ritmo
 # perfis no itch.io de quem organiza jams que interessam (ex.: "https://fulano.itch.io"). Edite à vontade.
 ORGANIZADORES = ["https://socketlab.itch.io"]  # André Young (confirmado por ele em 18/12/2026)
@@ -43,18 +44,21 @@ def coletar(conhecidos):
                 break
             time.sleep(1)
     org = [o.rstrip("/") for o in ORGANIZADORES]
+    inicio, falhas = time.time(), 0  # o itch.io às vezes bloqueia (429) por horas: desiste cedo e deixa o resto para amanhã
     # jams dos organizadores da lista vêm primeiro, para não ficarem fora do limite de MAX_ABERTAS
     for caminho, titulo, host in sorted(vistas.values(), key=lambda j: j[2] not in org):
         ident = "itch:" + caminho.split("/jam/")[-1]
         if ident in conhecidos:
             continue
-        if len(novas) >= MAX_ABERTAS:
+        if len(novas) >= MAX_ABERTAS or falhas >= 3 or time.time() - inicio > LIMITE_SEG:
             break
         time.sleep(6)  # ritmo baixo: o itch.io responde 429 quando o robô vai rápido
         try:
             h = pegar_html("https://itch.io" + caminho, NOME, tentativas=2)
         except RuntimeError:
+            falhas += 1
             continue
+        falhas = 0
         ini = h.find('class="jam_content')
         texto = texto_limpo(h[ini:ini + 30000]) if ini > 0 else ""
         datas = re.findall(r'class="date_format" title="(\d{4}-\d{2}-\d{2})', h)

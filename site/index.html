@@ -311,6 +311,9 @@ const ORD=['novo','inscrever','inscrito','','descartado'];
 // prêmios do calendário (recorrentes): roxo com borda neon da cor do status; lilás quando descartado
 const RXO='#8e5bd6',LILAS='#cdb8f0',NEON={novo:'#ff2b4a',inscrever:'#ffe81a',inscrito:'#39ff14'};
 const rx=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+// edição de uma série: #5, №2, 4º Prêmio, IV Prêmio, 5ª edição, Edition 3, Micro Jam 073, ano no título, semanal/mensal/anual (não 1ª edição nem nº 19/2026)
+const ED=[/(#|№)\s?0*([2-9]|\d{2,})\b/,/\b0*([2-9]|\d{2,})\s?[ºª°]?\s?(edicao|edition|ciclo)\b/,/\b(edicao|edition)\s?0*([2-9]|\d{2,})\b/,/\b0*([2-9]|\d{2,})\s?[ºª°]\s?(premio|concurso|festival|mostra|maratona|jam|hackathon|encontro|semana|salao|bienal|edital|chamada)/,/\b(ii|iii|iv|v|vi|vii|viii|ix|x|xi|xii|xiii|xiv|xv|xx)\s+(premio|concurso|festival|mostra|encontro|semana|salao|bienal|maratona|jam|hackathon)\b/,/\b(jam|hackathon|hacks)\s+0*([2-9]|\d{2,})\b/,/(^|[^/\d])20\d\d(?![/\d])/,/\b(semanal|mensal|anual|weekly|monthly|annual)\b/];
+const ehEdicao=t=>{const x=(t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();return ED.some(re=>re.test(x))};
 const recDe=(r,recor)=>recor.find(c=>(c.link&&r.url===c.link)||[c.nome,...(c.busca||[])].some(n=>rx(n)&&(' '+rx(r.t)+' ').includes(' '+rx(n)+' ')));
 const ICON={concurso:'<path d="M4 15 L20 5 L36 15Z" fill="#1f3d33"/><rect x="7" y="17" width="4" height="13" fill="#1f3d33"/><rect x="15" y="17" width="4" height="13" fill="#1f3d33"/><rect x="23" y="17" width="4" height="13" fill="#1f3d33"/><rect x="31" y="17" width="4" height="13" fill="#1f3d33"/><rect x="4" y="31" width="32" height="4" fill="#1f3d33"/>',hackathon:'<circle cx="20" cy="23" r="14" fill="#1f3d33"/><rect x="16" y="3" width="8" height="5" fill="#1f3d33"/><path d="M20 23 V14" stroke="#fff" stroke-width="3"/>',
 'game jam':'<rect x="4" y="12" width="32" height="18" rx="9" fill="#1f3d33"/><path d="M11 18v6M8 21h6" stroke="#fff" stroke-width="2.5"/><circle cx="27" cy="19" r="2" fill="#fff"/><circle cx="31" cy="23" r="2" fill="#fff"/>',
@@ -334,7 +337,7 @@ for(const r of recor){if(!r.mes||reais.has(r))continue;for(const y of [today.get
   url:r.link,cid:'Online',km:null,tipos:[r.tipo,'recorrente'].filter(t=>t&&ICON[t]!==undefined),cron:[['abertura prevista',iso,null,'a'],['inscrições (janela estimada)',iso,new Date(ab.getTime()+45*864e5).toISOString().slice(0,10),'as']],publicado:iso})}}
 const items=raw.map(r=>{const cron=(r.cron||[]).map(([n,a,b,g])=>[n,ISO(a)||ISO(b),ISO(b),g||'o']).filter(c=>c[1]);
  const semPrazo=!cron.length;if(semPrazo)cron.push(['publicação',ISO(r.publicado)||today,null,'a']);
- return {semPrazo,id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,rec:r.fonte==='Calendário'||!!recDe(r,recor),prev:r.fonte==='Calendário',resLocal:r.local_residencia||''}});
+ return {semPrazo,id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,auto:r.fonte==='Calendário'||!!recDe(r,recor)||ehEdicao(r.t),prev:r.fonte==='Calendário',resLocal:r.local_residencia||''}});
 {const el=document.getElementById('ano');if(el&&recor.length){const sem=recor.filter(r=>!r.mes);
  el.innerHTML='<h3>Calendário do ano: quando cada prêmio costuma abrir</h3>'+MES.map((m,i)=>`<div class="${i===today.getMonth()?'agora':''}"><b>${m}</b>${recor.filter(r=>r.mes===i+1).map(r=>`<a href="${r.link}" target="_blank" rel="noopener" title="${(r.janela||'').replace(/"/g,'')}">${r.nome}</a>`).join('')}</div>`).join('')+(sem.length?`<p class="dim" style="grid-column:1/-1;margin:4px 0 0">Mês a confirmar: ${sem.map(r=>r.nome).join(', ')}.</p>`:'')}}
 if(coleta.coleta){const fo=coleta.fontes||['PNCP'];document.getElementById('coltxt').textContent=`Atualizado em ${coleta.coleta.slice(8,10)}/${coleta.coleta.slice(5,7)}, às ${coleta.coleta.slice(11,16)} · ${fo.length} ${fo.length===1?'fonte':'fontes'}`;
@@ -344,8 +347,11 @@ const F=['res','mot','st','premio','salario','_v','tipos','cid','km','dec','font
 let visto={};try{visto=JSON.parse(localStorage.getItem('mural-visto')||'{}')}catch(e){}
 const MANUAL='Notificação marcada por você.';
 for(const it of items){const v=visto[it.id];if(v==='manual')it.upd=MANUAL;else if(v&&v===it.atualizado)it.upd=''} // o "!" volta quando o robô registra novidade
-let saved={},saved2={};try{saved=JSON.parse(localStorage.getItem('mural-itens-r')||'{}');saved2=JSON.parse(localStorage.getItem('mural-itens2-r')||'{}')}catch(e){}
-for(const it of items){if(saved[it.id]!==undefined)it.st=saved[it.id];if(saved2[it.id])Object.assign(it,saved2[it.id]);if(!ST[it.st])it.st='novo'} // o antigo status "recorrente" vira Novo (a cor roxa agora vem de ser um prêmio do calendário)
+let saved={},saved2={},recOv={};try{recOv=JSON.parse(localStorage.getItem('mural-rec')||'{}')}catch(e){}
+const isRec=it=>!!it&&it.tipos.includes('recorrente');
+try{saved=JSON.parse(localStorage.getItem('mural-itens-r')||'{}');saved2=JSON.parse(localStorage.getItem('mural-itens2-r')||'{}')}catch(e){}
+for(const it of items){if(saved[it.id]!==undefined)it.st=saved[it.id];if(saved2[it.id])Object.assign(it,saved2[it.id]);if(!ST[it.st])it.st='novo';
+ const ov=recOv[it.id],quer=ov!==undefined?ov:(it.auto||it.tipos.includes('recorrente'));it.tipos=it.tipos.filter(t=>t!=='recorrente');if(quer)it.tipos.push('recorrente')} // o antigo status "recorrente" vira Novo (a cor roxa agora vem de ser um prêmio do calendário)
 const save=()=>{try{for(const i of items){if(!i.upd)visto[i.id]=i.atualizado;else if(i.upd===MANUAL)visto[i.id]='manual';else delete visto[i.id]}localStorage.setItem('mural-visto',JSON.stringify(visto));localStorage.setItem('mural-itens-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,i.st]))));localStorage.setItem('mural-itens2-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,Object.fromEntries(F.map(k=>[k,i[k]]))]))))}catch(e){}};
 const days=(a,b)=>Math.round((b-a)/864e5);
 const f=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
@@ -362,7 +368,7 @@ function neon(st,id){const c=NEON[st];return c?[`<defs><filter id="${id}" x="-20
 function recFlag(st,w,h,d,lab){const[df,c]=neon(st,'ng'+(++gid)),bg=st==='descartado'?LILAS:RXO,fg=st==='descartado'?'#3d2a5c':'#fff';
  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Recorrente: ${ST[st][0]}">${df}<rect width="${d.pole}" height="${h}" fill="#8a6a43"/><path d="${d.path}" fill="${bg}"${c?` stroke="${c}" stroke-width="${d.sw}" stroke-linejoin="round" filter="url(#ng${gid})"`:''}/>${lab?`<text x="${d.tx}" y="${d.ty}" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="${d.fs}" fill="${fg}">${ST[st][0]}</text>`:''}</svg>`}
 function flag(st,it,rec){if(!st)return dotFlag(120,73);const[l,bg,fg]=ST[st];const w=120; // mesmo tamanho para todos os status
- if(rec||(it&&it.rec))return recFlag(st,w,48,{pole:4,path:`M6 5 H${w-4} L${w-15} 18 L${w-4} 31 H6 Z`,sw:3,tx:(w-10)/2+2,ty:24,fs:18},1);
+ if(rec||isRec(it))return recFlag(st,w,48,{pole:4,path:`M6 5 H${w-4} L${w-15} 18 L${w-4} 31 H6 Z`,sw:3,tx:(w-10)/2+2,ty:24,fs:18},1);
  return `<svg width="${w}" height="48" viewBox="0 0 ${w} 48" role="img" aria-label="Status: ${l}"><rect width="4" height="48" fill="#8a6a43"/>${st==='novo'?(()=>{const[d,u,f]=novoFill(it,4,w-2);return d+`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${u}"><title>Inscrições: ${Math.round(f*100)}% do prazo restante</title></path>`})():`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${bg}"/>`}<text x="${(w-10)/2+2}" y="24" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="18" fill="${fg}">${l}</text></svg>`}
 // cor da medalha pelo valor (as cores de antes)
 function mc(v){return v>=10000?'#ff5a1f':v>=5000?'#ff9a2e':'#e2b33c'}
@@ -429,7 +435,7 @@ function setTag(it,f,v){
  if(f==='Status'){if(ST[v])it.st=v} // todo item tem bandeira: clicar escolhe, nunca tira
  else if(f==='Dinheiro'){const cur=it.premio||it.salario||it._v||1000;
   if(v==='premio'){it.premio=cur;it.salario=0}else if(v==='salario'){it.salario=cur;it.premio=0}else{it._v=cur;it.premio=0;it.salario=0}}
- else if(f==='Tipo'){it.tipos=it.tipos.includes(v)?it.tipos.filter(x=>x!==v):[...it.tipos,v]}
+ else if(f==='Tipo'){it.tipos=it.tipos.includes(v)?it.tipos.filter(x=>x!==v):[...it.tipos,v];if(v==='recorrente'){recOv[it.id]=it.tipos.includes(v);try{localStorage.setItem('mural-rec',JSON.stringify(recOv))}catch(e){}}}
  else if(f==='Lugar'){it.cid=v;it.km=(items.find(i=>i.cid===v&&i!==it)||it).km}
  else if(f==='Sua decisão'){const n=v==='nenhum'?'':v;it.dec=it.dec===n?'':n}
  else if(f==='Fonte'){it.fonte=v}
@@ -445,7 +451,7 @@ function row(it){const nx=next(it),st=it.st?ST[it.st]:['aberto','#eee','#1d1d1b'
 function enc(it){if(it.semPrazo)return false;const c=it.cron.find(x=>x[2])||it.cron[0];return (c[2]||c[1])<today} // prazo de inscrição passou
 function quest(H){return `<svg width="${Math.round(H*.55)}" height="${H}" viewBox="0 0 22 40" role="img" aria-label="atualização"><path d="M4 3 H18 L15 26 H7Z" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="11" cy="33.5" r="4.5" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5"/></svg>`}
 function heart(W){return `<svg width="${W}" height="${W}" viewBox="0 0 24 24" role="img" aria-label="favorito"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.4h2c.7-1.1 2.1-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="#ff4f9a"/></svg>`}
-function miniFlag(st,it){if(it&&it.rec)return recFlag(st,34,26,{pole:3,path:'M5 3 H31 L25.5 10 L31 17 H5Z',sw:2},0);let bg=ST[st][1],d='';if(st==='novo'&&it){const r=novoFill(it,3,32);d=r[0];bg=r[1]}return `<svg width="34" height="26" viewBox="0 0 34 26" role="img" aria-label="${ST[st][0]}">${d}<rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H32 L26 10 L32 18 H3Z" fill="${bg}"/></svg>`}
+function miniFlag(st,it){if(isRec(it))return recFlag(st,34,26,{pole:3,path:'M5 3 H31 L25.5 10 L31 17 H5Z',sw:2},0);let bg=ST[st][1],d='';if(st==='novo'&&it){const r=novoFill(it,3,32);d=r[0];bg=r[1]}return `<svg width="34" height="26" viewBox="0 0 34 26" role="img" aria-label="${ST[st][0]}">${d}<rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H32 L26 10 L32 18 H3Z" fill="${bg}"/></svg>`}
 function ico(f,v,l,c){
  if(f==='Status'){if(v==='aberto')return dotFlag(34,26)+`<span class="ci">sem bandeira</span>`;const[t,bg,fg]=ST[v];return `<svg width="70" height="26" viewBox="0 0 70 26" aria-hidden="true"><rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H68 L60 11 L68 20 H3Z" fill="${bg}"/><text x="33" y="15" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="13" fill="${fg}">${t}</text></svg>`}
  if(f==='Dinheiro'){if(v==='premio')return `<svg width="22" height="26" viewBox="0 0 90 96" aria-hidden="true"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="#ff9a2e"/><circle cx="45" cy="40" r="22" fill="#fff9"/></svg><span class="ci">prêmio</span>`;
@@ -560,7 +566,7 @@ list.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('butto
 // legenda: desenhada pelas mesmas funções da lista, para nunca ficar desatualizada
 const LEGST={novo:'Chegou e você ainda não decidiu. A parte vermelha encolhe e fica cinza conforme o prazo de inscrição passa.',inscrever:'Você quer participar e ainda não se inscreveu.',inscrito:'Você já se inscreveu.',descartado:'Não serve para você. Vai para o fim da lista.'};
 function legenda(){const L=(a,b)=>`<li><span class="lgi">${a}</span><span>${b}</span></li>`;
- document.getElementById('legbody').innerHTML=`<h3>Bandeiras (status)</h3><ul class="lgl">${Object.keys(ST).map(k=>L(flag(k,null),LEGST[k])).join('')}</ul><h3>Prêmios que abrem todo ano (calendário)</h3><ul class="lgl">${L(flag('novo',null,1),'Recorrente que você ainda não decidiu (borda vermelha). Vale para o cartão previsto e para o edital real quando ele sai.')}${L(flag('inscrever',null,1),'Recorrente que você quer fazer (borda amarela).')}${L(flag('inscrito',null,1),'Recorrente em que você já se inscreveu (borda verde).')}${L(flag('descartado',null,1),'Recorrente descartado: fica lilás até sair o próximo edital.')}</ul>
+ document.getElementById('legbody').innerHTML=`<h3>Bandeiras (status)</h3><ul class="lgl">${Object.keys(ST).map(k=>L(flag(k,null),LEGST[k])).join('')}</ul><h3>Prêmios que abrem todo ano (calendário)</h3><ul class="lgl">${L(flag('novo',null,1),'Recorrente que você ainda não decidiu (borda vermelha). Vale para o cartão previsto e para o edital real quando ele sai.')}${L(flag('inscrever',null,1),'Recorrente que você quer fazer (borda amarela).')}${L(flag('inscrito',null,1),'Recorrente em que você já se inscreveu (borda verde).')}${L(flag('descartado',null,1),'Recorrente descartado: fica lilás até sair o próximo edital.')}</ul><p class="dim">O mural marca sozinho como recorrente o que está no calendário e o que tem número de edição ou ano no nome (ex.: 4º Prêmio, Jam #5, Jam 2027). Para marcar ou desmarcar um item, abra-o e use a tag "recorrente" em Tipo.</p>
  <h3>Sinais</h3><ul class="lgl">${L(quest(30),'Novidade: item novo no mural, retificação ou documento novo. Some quando você abre e fecha o item.')}${L(money({premio:3000}),'Prêmio. Amarelo até R$ 5 mil, laranja até R$ 10 mil e laranja forte acima disso.')}${L(money({salario:5200}),'Salário ou bolsa mensal.')}${L(sign({cid:'Goiânia-GO',km:210}),'Cidade e distância em linha reta a partir de Rio Verde.')}${L(heart(28),'Favorito.')}${L('<span class="stamp mini">Sem chance</span>','Você acha que não tem chance.')}${L('<span class="rsd">exige morar em outra cidade</span>','O edital pede residência em outro município. Fica escondido por padrão.')}</ul>
  <h3>Tipos</h3><ul class="lgl">${Object.keys(ICON).filter(k=>ICON[k]&&k!=='recorrente').map(k=>L(tipo(k),{hackathon:'Maratona de programação, em geral de 24 a 48 horas.','game jam':'Criar um jogo num prazo curto, com tema dado.',fomento:'Bolsa, edital ou prêmio que financia um projeto.','contratação':'Compra ou contratação pública (PNCP).','mostra ou feira':'Evento para mostrar ou publicar trabalhos.'}[k]||'')).join('')}${L(tipo('SENAI'),'Oportunidade para fazer com os estudantes do SENAI.')}</ul>`}
 const dl=document.getElementById('dlg-leg'),dd2=document.getElementById('dlg-dados');
@@ -573,7 +579,7 @@ const bskin=document.getElementById('bskin');
 const skin=()=>{const p=root.dataset.skin==='padrao';bskin.innerHTML='Tema<span class="hm">: '+(p?'padrão':'escola')+'</span>';bskin.setAttribute('aria-label','Tema atual: '+(p?'padrão':'escola')+'. Clique para trocar.')};skin();
 bskin.addEventListener('click',()=>{if(root.dataset.skin==='padrao')delete root.dataset.skin;else root.dataset.skin='padrao';try{localStorage.setItem('mural-tema',root.dataset.skin||'escola')}catch(e){}skin()});
 // meus dados: cópia de segurança por copiar e colar (o navegador do Claude bloqueia downloads)
-const KEYS=['mural-itens-r','mural-itens2-r','mural-off','mural-lay','mural-visto','mural-res-ini','mural-tema'];
+const KEYS=['mural-itens-r','mural-itens2-r','mural-off','mural-lay','mural-visto','mural-res-ini','mural-tema','mural-rec'];
 document.getElementById('bcopy').addEventListener('click',()=>{let d={};try{for(const k of KEYS){const v=localStorage.getItem(k);if(v!==null)d[k]=v}}catch(e){}
  const txt=JSON.stringify({mural:1,data:new Date().toLocaleDateString('pt-BR'),d}),m=document.getElementById('copymsg'),ta=document.getElementById('restxt');
  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>{m.textContent='Copiado. Cole num lugar seguro (e-mail, nota).'},()=>{ta.value=txt;ta.select();m.textContent='Não deu para copiar sozinho: o texto está na caixa abaixo, selecionado.'})});
@@ -583,7 +589,7 @@ render();
 
 (()=>{const b=document.getElementById('resetall');let t;b.addEventListener('click',()=>{
  if(!b.classList.contains('warn')){b.classList.add('warn');b.textContent='Clique de novo para apagar tudo';t=setTimeout(()=>{b.classList.remove('warn');b.textContent='Apagar minhas marcações'},4000);return}
- clearTimeout(t);try{['mural-itens-r','mural-itens2-r','mural-off','mural-lay','mural-visto','mural-res-ini'].forEach(k=>localStorage.removeItem(k))}catch(e){}
+ clearTimeout(t);try{['mural-itens-r','mural-itens2-r','mural-off','mural-lay','mural-visto','mural-res-ini','mural-rec'].forEach(k=>localStorage.removeItem(k))}catch(e){}
  location.reload()})})();
 </script>
 </body>
