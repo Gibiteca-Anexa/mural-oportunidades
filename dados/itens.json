@@ -1,5 +1,145 @@
 [
  {
+  "id": "itch:twists-and-revelations",
+  "fonte": "itch.io",
+  "orgao": "qkingsoftware.itch.io",
+  "esfera": "",
+  "t": "Twists and Revelations! Game jam online com prêmios de até US$ 135 por pacote",
+  "d": [
+   "Game jam online de 10 dias, de 05/02 a 15/02/2027, com tema no início e uma reviravolta no dia 5. Prêmios em packs de som e assets (€49 e US$135 cada, cerca de R$742) e chaves. Equipes de até 4 pessoas. Uso de IA é proibido.",
+   "Por que interessa: Game jam de criação de jogos digitais, alinhada ao trabalho de desenvolvimento de jogos."
+  ],
+  "url": "https://itch.io/jam/twists-and-revelations",
+  "cid": "Online",
+  "km": null,
+  "premio": 742,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "Início da jam e lançamento do tema principal",
+    "2027-02-05",
+    "2027-02-05",
+    "o"
+   ],
+   [
+    "Revelação da reviravolta (Dia 5)",
+    "2027-02-10",
+    "2027-02-10",
+    "a"
+   ],
+   [
+    "Prazo final de envio dos jogos",
+    "2027-02-15",
+    "2027-02-15",
+    "o"
+   ]
+  ],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://qkingsoftware.itch.io.\nTítulo: [4K+ in prizes!] Twists and Revelations!\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> Sponsored by: \n Welcome to Twists and Revelations!\n Build a game over 10 days in this online game jam. Hosted by QKing , Anomalocaris , AnC , and Susradist , this event gives you enough time to make something fun and actually polished. But there is a catch, surviving the first theme is only half the challenge!\n Who are we? \nThis might be our first time running a jam together, but we're all active game devs. We set this up to be the kind of event we'd actually want to enter ourselves with a decent timeframe, fair rules, and meaningful feedback.\n We are sponsored by Ember Assets and WeLoveIndies currently, together they have created an enormous prize pool!\n How judging works: \nThe main Top 3 winners are voted on by the community, so everyone participating gets a voice! On top of that, we have an additional Judges Pick for another Top 3. We know how much effort goes into these games, so we didn't just grab random people for our panel. We handpicked our judges based on what they are actually good at. Your art will be judged by an artist, your mechanics by a programmer, and your audio by a sound designer, so every part of your game gets a fair look from someone who knows the craft.\n General Info & Timeline\n This jam lasts for 10 full days so you can build without rushing.\n Start Date: February 5, 2027 at 18:00 (The main theme drops and you can start making your game).\n The Revelation (Day 5): February 10, 2027 (A second twist is announced to change your game mechanics).\n Deadline: February 15, 2027 at 18:00 (Submissions close).\n We highly recommend you joining our DIscord Server for more info and for the theme and twist.\n Rules\n To keep things fair and fun for everyone, please follow these rules:\n No AI: You cannot use any AI tools to generate code, art, text, music, or voices. If you use AI, your game will be disqualified.\n Content: No extreme violence, NSFW content, or inappropriate material. Keep it safe for everyone.\n Fair Play: No vote manipulation or unfair promotion.\n Theme Required: Your game must include the official theme and the Day 5 twist.\n Quality: Spam submissions or multiple low-effort entries will result in disqualification.\n Team Size: You can work alone or in teams of up to 4 members.\n Assets: Engine templates and free asset packs are allowed if you credit them. Core code and design must be made during the jam.\n Themes & The Day 5 Twist\n This jam features a two-phase design challenge:\n Phase 1 (Days 1–4): Build your game around the main theme announced on Day 1.\n Phase 2 (Days 5–10): The Revelation. On Day 5, a second twist drops. You must adapt your game to include this new change. If you fail to do this, your game is out!\n Prizes\n Prizes will be awarded to our top winners chosen by the community!\n We also have an additional judges pick where our experts will judge all games to get their top 3. We have experts on each criteria, and their opinion on their own criteria counts twice as much!\n Thanks due our sponsors all winners will be provided with prizes. An account with them may be required to claim the prize. It is required to join the Discord server or leave your email in the submission form to redeem your prizes since we need to contact you to give them out.\n Judges Pick\n Place \r\n Reward \r\n 1st Place \r\n Up to 4 sound packs of your choice (€49 value each)\nUp to 4 EmberAssets all Packs ( $ 135 value each)\n2 Pixel to 3D Batch Builder keys ( $ 12 value each)\nCustom hand-drawn certificate for your game by Susradist \r\n 2nd Place \r\n Up to 4 sound packs of your choice (€49 value each)\nUp to 4 EmberAssets all Packs ( $ 135 value each)\n2 Pixel to 3D Batch Builder keys ( $ 12 value each)\nCustom hand-drawn certificate for your game by Susradist\n 3rd Place \r\n Up to 4 sound packs of your choice (€49 value each)\nUp to 4 EmberAssets all Packs ( $ 135 value each)\n2 Pixel to 3D Batch Builder keys ( $ 12 value each)\nCustom hand-drawn certificate for your game by Susradist\n Community Favorite\n Place \r\n Reward \r\n 1st Place \r\n Up to 4 sound packs of your choice (€49 value each)\nUp to 4 EmberAssets all Packs ( $ 135 value each)\n2 Pixel to 3D Batch Builder keys ( $ 12 value each)\nCustom hand-drawn certificate for your game by Susradist\n 2nd Place \r\n Up to 4 sound packs of your choice (€49 value each)\nUp to 4 EmberAssets all Packs ( $ 135 value each)\n2 Pixel to 3D Batch Builder keys ( $ 12 value each)\nCustom hand-drawn certificate for your game by Susradist\n 3rd Place \r\n Up to 4 sound packs of your choice (€49 value each)\nUp to 4 EmberAssets all Packs ( $ 135 value each)\n2 Pixel to 3D Batch Builder keys ( $ 12 value each)\nCustom hand-drawn certificate for your game by Susradist\n 4th Place \r\n 2 Pixel to 3D Batch Builder key ( $ 12 value each) \r\n 5th Place \r\n 2 Pixel to 3D Batch Builder key ( $ 12 value each) \r\n E.g. Up to 4 members means that all team members will receive a key, if you have 3 members you only receive 3. \n Want to sponsor this jam? We are looking for sponsors to help build our prize pool. Contact us at qkingsoftware@gmail.com to get involved.\n The Judges\n Each of our 5 judges specializes in one of the core ranking criteria to evaluate your submissions.\n Judge 1 (TBA)\n Gameplay Judge \r\n Evaluating core mechanics, game feel, responsive controls, and overall mechanical depth.\n Susradist\n Twist and theme usage Judge \r\n Looking at how creatively you interpret the Day 1 theme and how seamlessly you pivot when the Day 5 Revelation drops.\n Judge 3 (TBA)\n Art & Visuals Judge \r\n Focusing on visual direction, custom sprites/models, UI clarity, and atmospheric polish.\n Anomalocaris\n Audio & Sound Judge \r\n Listening for memorable music compositions, punchy sound effects, and how audio builds the mood.\n Judge 5 (TBA)\n Completeness & Stability Judge \r\n Judging if your game is complete and stable.\n Community and Sup",
+  "entrou": "2026-12-22T06:41",
+  "atualizado": "2026-12-22T06:41",
+  "upd": "Item novo no mural (coleta de 22/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:darkspace-game-jam-2027",
+  "fonte": "itch.io",
+  "orgao": "mr-dragonbane.itch.io",
+  "esfera": "",
+  "t": "DarkSpace Game Jam 2027",
+  "d": [
+   "Game jam de RPG DarkSpace e Shadowdark com tema Galactic Frontier. Entrega em PDF de até 500 palavras, grátis ou PWYW no itch.io, sem IA na escrita nem na arte. 1º lugar: US$100 em vales (≈R$550) mais livro de regras e inclusão no DarkSpace Frontiers.",
+   "Por que interessa: Game jam de RPG e jogos de mesa digitais com regras e ferramentas de criação, alinhada ao desenvolvimento de jogos."
+  ],
+  "url": "https://itch.io/jam/darkspace-game-jam-2027",
+  "cid": "Online",
+  "km": null,
+  "premio": 550,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "Início da jam",
+    "2027-01-02",
+    null,
+    "o"
+   ],
+   [
+    "Entrega dos envios",
+    null,
+    "2027-01-23",
+    "a"
+   ],
+   [
+    "Votação popular",
+    "2027-01-24",
+    "2027-01-30",
+    "a"
+   ],
+   [
+    "Julgamento final",
+    "2027-01-31",
+    null,
+    "o"
+   ]
+  ],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mr-dragonbane.itch.io.\nTítulo: DarkSpace Game Jam 2027\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> DarkSpace Game Jam\n January is \" DarkSpace Month\", and 2027 is the Year of the Frontier . We’ll be celebrating our 2nd Anniversary in different ways, but to kick things off, we are hosting another DarkSpace Jam! This year’s theme is the Galactic Frontier ! We want to see what you think of when you think about strange new worlds, outer rims, and life out on the edge of the black.\n This could be planets, aliens, NPCs, tech, ships, strange anomalies, expedition encounters. The limit is 500 words and your imagination!\n Event Details \n Start Date: January 2nd\n Submission Deadline: January 23rd \n Voting Period: January 24th - January 30th\n Final Judging: January 31st\n Participants will have the full duration of the jam to create and polish their submissions.\n Submission Guidelines \n Limit one entry per person/team \n Format: Submissions must be in PDF format and be 500 Words or less (not including supporting text like introductions or licensing) . \n System: Submissions must be compatible with DarkSpace RPG and Shadowdark RPG.\n License: Submissions must follow the guidelines provided in the Shadowdark Creator's Kit and the DarkSpace Creator's Kit . \n Content: Submissions must be Free to Download or PWYW (Pay What You Want) on itch.io.\n AI-written content will be disqualified.\n No AI-generated artwork is allowed.\n All writing must be original.\n Inspiration: Include a short paragraph in your introduction or errata explaining how the jam's theme inspired your piece and how you included elements that reflect it in your work.\n Accepted Submission Types \n You can submit anything playable or usable within the DarkSpace universe, including:\n A planet lost in the frontier\n A new stock ship or vehicle\n A strange and new anomaly\n A ship system, feature, enhancement, or upgrade\n A Denizen (NPC, Monster, Android, etc)\n An Enhanced Item or Upgrade (the \"magic items\" of DarkSpace)\n Or an interesting expedition encounters\n Voting \n Voting will begin on January 24th and will determine the finalists that will go on to be judged by our panel.\n Judging Criteria \n Submissions will be evaluated across three key dimensions:\n Inspiration: How creatively your submission reflects your assigned prompts.\n Usability: How easily it can be played or incorporated into a campaign.\n Vibe Check: Does it feel like DarkSpace? (gritty, mysterious, found-family, corporate dystopia, or cosmic awe).\n Judging Panel \n The top 3 finalists will be evaluated by a panel including:\n Than Gibson – Chief Publisher of DMing the World Press - Co-creator of DarkSpace \n Derek White – The Geek Preacher & Co-creator of DarkSpace \n Jonathon \"Mr. Dragonbane\" Myhre – Founder & Co-Owner of Midgar Press \n Prizes \n The winners will receive:\n Grand Prize: A Limited Edition, Glow-in-the-Dark Deluxe DarkSpace Rulebook + $50 Amazon Gift Code + $50 DarkSpace Shop Gift Code + Inclusion in DarkSpace Frontiers - our next big expansion.\n Second Place: A Limited Edition, Glow-in-the-Dark Deluxe DarkSpace Rulebook + $50 DarkSpace Shop Gift Code + Inclusion in DarkSpace Frontiers\n Third Place: A Limited Edition, Glow-in-the-Dark Deluxe DarkSpace Rulebook +$25 DarkSpace Shop Gift Code + Inclusion in DarkSpace Frontiers\n \"Fortune favors the fearless, but legends endure in print.\" \n Follow the DarkSpace Transmission \n Stay tuned to DMing the World for DarkSpace updates, creator resources, and the latest transmissions from the frontier.\nJoin our community of spacers, storytellers, and designers as we expand the galaxy together.\n Follow & Connect: \n Official Site: DMing The World Press \n Facebook: DMing the World Page \n Facebook: DarkSpace RPG Page \n Facebook: DarkSpace RPG Group \n Instagram: DarkSpaceRPG \n YouTube: DMing the World \n DriveThruRPG: DMing the World Press \n Newsletter: Sign up at DMingTheWorld.com/Newsletter \n “Keep your comms open. You never know what signals echo out from the void.”",
+  "entrou": "2026-12-22T06:41",
+  "atualizado": "2026-12-22T06:41",
+  "upd": "Item novo no mural (coleta de 22/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:earth-day-game-jam-2027",
+  "fonte": "itch.io",
+  "orgao": "jam-for-the-planet.itch.io",
+  "esfera": "",
+  "t": "Earth Day Game Jam 2027 (prêmio de US$ 200)",
+  "d": [
+   "Game jam ambiental com tema a ser votado pela comunidade. Prêmio de 1º lugar de US$ 200 (cerca de R$ 1.100). Aceita participantes de qualquer nível. Sem data de inscrição escrita no texto.",
+   "Por que interessa: Game jam de jogos com tema ambiental, aberta a desenvolvedores de jogos, com prêmio em dinheiro."
+  ],
+  "url": "https://itch.io/jam/earth-day-game-jam-2027",
+  "cid": "Online",
+  "km": null,
+  "premio": 1100,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [],
+  "cron_oficial": false,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://jam-for-the-planet.itch.io.\nTítulo: Earth Day Game Jam 2027 ($200 grand prize)!\nEnvio dos jogos: []\nTexto: class=\"jam_content user_formatted\"> \n Hi! We're so glad you're interested in joining the official Earth Day Jam 2027! Whether you're an experienced game developer, an artist, a musician, or someone making their very first game, you're welcome here. Jam for the Planet is built around bringing creative people together to tackle environmental challenges through games, all while learning, collaborating, and having fun. \n This time around, we will be planting 1 tree / game submitted! \n Before the jam begins, our community will have the opportunity to help decide its official theme! Everyone is encouraged to participate, whether or not they plan to submit a game. Theme voting will remain open for a limited period, after which the theme receiving the most votes will be selected as the official theme of the jam. The winning theme will be announced at the start of the event, giving all participants the opportunity to develop an original game inspired by the community's choice. \n Use this form to vote: N/A\n Theme Aligned Charity that this jam is supporting: TBD\n Once the official theme is revealed, participants may begin developing their games. The theme is intended to encourage creativity and interpretation, so participants are welcome to approach it in whatever way they find most interesting. We look forward to seeing what everyone creates!\n Once the jam ends, all eligible submissions will move directly into our official judging period, where they will be evaluated by a dedicated panel of judges with experience in game development, design, and academia.\n For this iteration of the jam, we are excited to welcome a distinguished judging panel that includes professional game designers from ChillyRoom and a professor from Stanford University , among other experienced individuals. To preserve the independence and impartiality of the judging process, the identities of our judges will remain anonymous.\n Every eligible submission will be reviewed and scored according to our evaluation criteria . Judges will assess each game across several categories, including creativity, technical execution, gameplay, and interpretation of the jam's theme. In addition to assigning scores, judges will provide written feedback to help participants better understand their games' strengths and areas for improvement. The judging period will last approximately one week, after which the five award winners will be announced. Following the conclusion of judging, completed evaluation rubrics will be returned to participating teams, giving developers valuable feedback on their work regardless of whether they receive an award.\n There will be no community voting period. \n This jam has a total prize pool of 250 USD, from a mix of sources including sponsorships, company partners, and board members. The breakdown is as follows: \n 1st Place\n $200\n 2nd Place\n $40\n 3rd Place\n $40\n Most Creative Game\n $10\n Best Environmental Message\n $10\n Tot\n $300\n We have generally been able to pay competitors on their own basis (I.e. if a winner requests pay-pal, we can pay them via that service), but this is subject to change if a method is deemed to be untrustworthy or has associated risk (at our discretion). However, in that unlikely event, we will do our best to find an alternative method that works for both parties. \n To contribute to the overall prize pool for this jam, please use this form and we'll reach out to you. Note that you have full leeway to decide how this additional money is broken down across the above table. \n Want to know more about Jam for the Planet and our mission? Visit our website to learn about who we are, and the impact of our game jams. Some information on the website is pending to change. \n Have questions or want to meet the team? Join our discord where you can connect with organizers, chat with fellow developers, and stay updated on all things related to the jam! This is the best place to get your information and ask questions, as our response time is generally faster. \n Half of every dollar raised through sponsorships is donated directly to a nonprofit aligned with the jam's theme, supporting real-world environmental initiatives, whether it's reforestation, ocean cleanup, wildlife conservation, or another important cause. The rest of the money is then distributed amongst the various systems that allow JFTP to continue running! T o donate, please contact us at either jamfortheplanet@gmail.com, call/text our business number (202-914-6474), or message an admin on our discord server.",
+  "entrou": "2026-12-22T06:41",
+  "atualizado": "2026-12-22T06:41",
+  "upd": "Item novo no mural (coleta de 22/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:crowjam-2-new-year",
   "fonte": "itch.io",
   "orgao": "ghxstate.itch.io",
@@ -2265,11 +2405,11 @@
    ]
   ],
   "publicado": "2026-09-21",
-  "pncp_atualizado": "2026-11-27T20:48:15",
+  "pncp_atualizado": "2026-12-21T16:48:32",
   "texto_aviso": "Órgão: MUNICIPIO DE MARINGA (Maringá-PR).\nObjeto: Concurso público para implantação do Museu da Cidade\nInformações complementares: ",
   "entrou": "2026-12-15T17:52",
-  "atualizado": "2026-12-15T17:52",
-  "upd": "Item novo no mural (coleta de 15/12/2026).",
+  "atualizado": "2026-12-22T06:41",
+  "upd": "O PNCP registra uma atualização em 21/12/2026 (o que mudou ainda não foi lido).",
   "interessa": false,
   "ia": "claude-haiku-5-5",
   "valor_e_total": true,
