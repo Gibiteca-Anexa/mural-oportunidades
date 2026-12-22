@@ -22,11 +22,6 @@ jobs:
           mkdir -p _site/dados
           cp site/* _site/
           cp dados/itens.json dados/coleta.json dados/recorrentes.json _site/dados/
-      - name: Montar a versão de teste em /nova/
-        continue-on-error: true  # um erro no teste não impede a publicação do mural atual
-        run: |
-          git clone -q --depth 1 -b claude/project-thread-gpshvr "https://github.com/${{ github.repository }}" /tmp/nova
-          python3 /tmp/nova/robo/montar_teste.py dados _site/nova
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

@@ -12,7 +12,7 @@ Mural diário de editais, prêmios e eventos para desenvolvimento de jogos e sof
 
 ## Versões e backup
 
-- **v1** é o mural como estava em 22/12/2026, no commit `1a46537`. Ele fica na `main`, que é a única publicada.
-- A **nova versão** (melhorias de UX/UI) é feita no branch `claude/project-thread-gpshvr` e só vai ao ar quando entrar na `main`.
+- **v2** (melhorias de UX/UI) está na `main` desde 22/12/2026 (PR 15).
+- **v1** é o mural como estava antes, no commit `1a46537`.
 - Para voltar o site à v1 sem perder as coletas do robô, restaure só a pasta `site/`: `git checkout 1a46537 -- site/`, depois commit e push na `main`.
 - As marcações (bandeiras, tags, coração) não ficam no Git, e sim no navegador. O backup delas é o botão "Meus dados" do mural.

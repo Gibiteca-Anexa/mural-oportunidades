@@ -285,7 +285,6 @@ html.ifull,html.ifull body{overflow:hidden}
 .avisof{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:14px;color:var(--chalk)}.avisof:not(:empty){margin-bottom:12px}
 .lk2{min-height:36px;padding:4px 12px;font:600 14px Inter,system-ui,sans-serif;color:var(--chalk);background:none;border:1.5px solid currentColor;border-radius:999px;cursor:pointer}
 .vz{font-size:16px;margin:8px 0 20px}
-.selo[hidden]{display:none}a.selo{color:#1d1d1b;background:#ffe066;border-color:#ffe066;opacity:1;text-decoration:none}
 .rw{position:relative}
 .upb{position:absolute;left:0;top:0;bottom:0;width:38px;display:grid;place-items:center;padding:0 0 0 4px;background:none;border:0;cursor:pointer}
 .row .dy small{font-weight:500}
@@ -311,14 +310,10 @@ html.ifull,html.ifull body{overflow:hidden}
 </head>
 <body>
 <script>
-// versão de teste (/nova/): começa com uma cópia das marcações do mural atual e grava separado, para um erro no teste não estragar as da versão publicada
-const NOVA=location.pathname.includes('/nova/'),PRE=NOVA?'nova:':'';
-const LS={getItem:k=>localStorage.getItem(PRE+k),setItem:(k,v)=>localStorage.setItem(PRE+k,v),removeItem:k=>localStorage.removeItem(PRE+k)};
-if(NOVA)try{if(!LS.getItem('copiado')){for(const k of Object.keys(localStorage))if(k.startsWith('mural-'))LS.setItem(k,localStorage.getItem(k));LS.setItem('copiado','1')}}catch(e){}
-try{if(LS.getItem("mural-tema")==="padrao")document.documentElement.dataset.skin="padrao"}catch(e){}</script>
+try{if(localStorage.getItem("mural-tema")==="padrao")document.documentElement.dataset.skin="padrao"}catch(e){}</script>
 <div class="app" id="app">
   <header class="top">
-    <div class="tline"><h1 class="ttl">Mural de Oportunidades <span class="selo">Gibiteca Anexa</span><a id="teste" class="selo" href="../" hidden>versão de teste · ver a atual</a></h1>
+    <div class="tline"><h1 class="ttl">Mural de Oportunidades <span class="selo">Gibiteca Anexa</span></h1>
     <nav class="tools" aria-label="Ferramentas"><button id="blg" class="tb" type="button" aria-haspopup="dialog">Legenda</button><a class="tb" href="#ano">Calendário</a><button id="bskin" class="tb" type="button">Tema: escola</button><button id="bdados" class="tb" type="button" aria-haspopup="dialog">Meus dados</button></nav></div>
     <div id="errb" class="errb" role="status" hidden></div>
     <details class="hint"><summary id="coltxt">Carregando a coleta do robô…</summary><p id="coldet"></p></details>
@@ -396,15 +391,15 @@ if(coleta.coleta){const fo=coleta.fontes||['PNCP'];document.getElementById('colt
  document.getElementById('coldet').textContent=`Fontes: ${fo.join(', ')}. O robô coleta todo dia às 6h. Distâncias em linha reta a partir de Rio Verde. Suas marcações ficam só neste navegador (veja "Meus dados").`}
 if(coleta.erro){const eb=document.getElementById('errb');eb.innerHTML='<b>Aviso da coleta:</b>';eb.append(' '+coleta.erro);eb.hidden=false}
 const F=['res','mot','st','premio','salario','_v','tipos','cid','km','dec','fonte'];
-let visto={};try{visto=JSON.parse(LS.getItem('mural-visto')||'{}')}catch(e){}
+let visto={};try{visto=JSON.parse(localStorage.getItem('mural-visto')||'{}')}catch(e){}
 const MANUAL='Notificação marcada por você.';
 for(const it of items){const v=visto[it.id];if(v==='manual')it.upd=MANUAL;else if(v&&v===it.atualizado)it.upd=''} // o "!" volta quando o robô registra novidade
-let saved={},saved2={},recOv={};try{recOv=JSON.parse(LS.getItem('mural-rec')||'{}')}catch(e){}
+let saved={},saved2={},recOv={};try{recOv=JSON.parse(localStorage.getItem('mural-rec')||'{}')}catch(e){}
 const isRec=it=>!!it&&it.tipos.includes('recorrente');
-try{saved=JSON.parse(LS.getItem('mural-itens-r')||'{}');saved2=JSON.parse(LS.getItem('mural-itens2-r')||'{}')}catch(e){}
+try{saved=JSON.parse(localStorage.getItem('mural-itens-r')||'{}');saved2=JSON.parse(localStorage.getItem('mural-itens2-r')||'{}')}catch(e){}
 for(const it of items){if(saved[it.id]!==undefined)it.st=saved[it.id];if(saved2[it.id])Object.assign(it,saved2[it.id]);if(!ST[it.st])it.st='novo';
  const ov=recOv[it.id],quer=ov!==undefined?ov:(it.auto||it.tipos.includes('recorrente'));it.tipos=it.tipos.filter(t=>t!=='recorrente');if(quer)it.tipos.push('recorrente')} // o antigo status "recorrente" vira Novo (a cor roxa agora vem de ser um prêmio do calendário)
-const save=()=>{try{for(const i of items){if(!i.upd)visto[i.id]=i.atualizado;else if(i.upd===MANUAL)visto[i.id]='manual';else delete visto[i.id]}LS.setItem('mural-visto',JSON.stringify(visto));LS.setItem('mural-itens-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,i.st]))));LS.setItem('mural-itens2-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,Object.fromEntries(F.map(k=>[k,i[k]]))]))))}catch(e){}};
+const save=()=>{try{for(const i of items){if(!i.upd)visto[i.id]=i.atualizado;else if(i.upd===MANUAL)visto[i.id]='manual';else delete visto[i.id]}localStorage.setItem('mural-visto',JSON.stringify(visto));localStorage.setItem('mural-itens-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,i.st]))));localStorage.setItem('mural-itens2-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,Object.fromEntries(F.map(k=>[k,i[k]]))]))))}catch(e){}};
 const days=(a,b)=>Math.round((b-a)/864e5);
 const f=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
 // o que acontece a seguir com o item: abre, fecha, encerrado ou sem prazo conhecido
@@ -479,11 +474,11 @@ const FAM=[
  ['Residência',it=>it.res?['res']:[],[['res','exige morar em outra cidade','#ffffff']]],
  ['Fonte',it=>it.fonte,[...new Set(items.map(i=>i.fonte))].map(k=>[k,k,'#ffffff'])]];
 let off=new Set(),sel=null,busca='',ord='prazo',fechadas=new Set(['Lugar','Fonte']);const abertos=new Set();
-try{ord=LS.getItem('mural-ord')||'prazo';const x=LS.getItem('mural-fam');if(x)fechadas=new Set(JSON.parse(x))}catch(e){}if(!['prazo','valor','km'].includes(ord))ord='prazo';
-try{off=new Set(JSON.parse(LS.getItem('mural-off')||'[]'))}catch(e){}
+try{ord=localStorage.getItem('mural-ord')||'prazo';const x=localStorage.getItem('mural-fam');if(x)fechadas=new Set(JSON.parse(x))}catch(e){}if(!['prazo','valor','km'].includes(ord))ord='prazo';
+try{off=new Set(JSON.parse(localStorage.getItem('mural-off')||'[]'))}catch(e){}
 // "exclusivo para residentes" começa desligado nos filtros (só na primeira visita; depois vale a escolha dele)
-try{if(!LS.getItem('mural-res-ini')){off.add('Residência|res');LS.setItem('mural-res-ini','1');LS.setItem('mural-off',JSON.stringify([...off]))}}catch(e){off.add('Residência|res')}
-const keep=()=>{try{LS.setItem('mural-off',JSON.stringify([...off]))}catch(e){}};
+try{if(!localStorage.getItem('mural-res-ini')){off.add('Residência|res');localStorage.setItem('mural-res-ini','1');localStorage.setItem('mural-off',JSON.stringify([...off]))}}catch(e){off.add('Residência|res')}
+const keep=()=>{try{localStorage.setItem('mural-off',JSON.stringify([...off]))}catch(e){}};
 const famEl=document.getElementById('fams'),list=document.getElementById('list'),bang=document.getElementById('bang'),foot=document.getElementById('foot');
 const key=(f,v)=>f+'|'+v;
 const vals=(get,it)=>[].concat(get(it));
@@ -495,7 +490,7 @@ function setTag(it,f,v){
  if(f==='Status'&&v!=='recorrente'){if(ST[v])it.st=v} // todo item tem bandeira: clicar escolhe, nunca tira
  else if(f==='Dinheiro'){const cur=it.premio||it.salario||it._v||1000;
   if(v==='premio'){it.premio=cur;it.salario=0}else if(v==='salario'){it.salario=cur;it.premio=0}else{it._v=cur;it.premio=0;it.salario=0}}
- else if(f==='Tipo'||(f==='Status'&&v==='recorrente')){v=f==='Status'?'recorrente':v;it.tipos=it.tipos.includes(v)?it.tipos.filter(x=>x!==v):[...it.tipos,v];if(v==='recorrente'){recOv[it.id]=it.tipos.includes(v);try{LS.setItem('mural-rec',JSON.stringify(recOv))}catch(e){}}}
+ else if(f==='Tipo'||(f==='Status'&&v==='recorrente')){v=f==='Status'?'recorrente':v;it.tipos=it.tipos.includes(v)?it.tipos.filter(x=>x!==v):[...it.tipos,v];if(v==='recorrente'){recOv[it.id]=it.tipos.includes(v);try{localStorage.setItem('mural-rec',JSON.stringify(recOv))}catch(e){}}}
  else if(f==='Lugar'){it.cid=v;it.km=(items.find(i=>i.cid===v&&i!==it)||it).km}
  else if(f==='Sua decisão'){const n=v==='nenhum'?'':v;it.dec=it.dec===n?'':n}
  else if(f==='Fonte'){it.fonte=v}
@@ -588,7 +583,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&root.classList.cont
 famEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.fclose){sheet(false);return}
  if(b.dataset.close){const p=items.find(i=>i.id===sel);if(p&&p.upd){p.upd='';save()}sel=null;frozen=null;render();return}
- if(b.dataset.fam){const f=b.dataset.fam;fechadas.has(f)?fechadas.delete(f):fechadas.add(f);try{LS.setItem('mural-fam',JSON.stringify([...fechadas]))}catch(e){}render();famEl.querySelector(`[data-fam="${f}"]`).focus({preventScroll:true});return}
+ if(b.dataset.fam){const f=b.dataset.fam;fechadas.has(f)?fechadas.delete(f):fechadas.add(f);try{localStorage.setItem('mural-fam',JSON.stringify([...fechadas]))}catch(e){}render();famEl.querySelector(`[data-fam="${f}"]`).focus({preventScroll:true});return}
  if(b.dataset.so){const f=b.dataset.so,v=b.dataset.v,tags=FAM.find(x=>x[0]===f)[2],todos=soEste(f,v,tags);for(const[t]of tags)todos||t===v?off.delete(key(f,t)):off.add(key(f,t));keep();render();famEl.querySelector(`[data-so="${f}"][data-v="${CSS.escape(v)}"]`).focus({preventScroll:true});return}
  if(b.dataset.all){off.clear();if(b.dataset.all==='off')for(const[f,,tags]of FAM)for(const[v]of tags)off.add(key(f,v));keep();render();return}
  const f=b.dataset.f,v=b.dataset.v,ed=items.find(i=>i.id===sel);
@@ -605,7 +600,7 @@ document.getElementById('aviso').addEventListener('click',e=>{if(e.target.closes
 const qEl=document.getElementById('q'),ordEl=document.getElementById('ord');ordEl.value=ord;
 qEl.addEventListener('input',()=>{busca=rx(qEl.value);if(sel)fecha();render()});
 qEl.addEventListener('keydown',e=>{if(e.key==='Escape'&&qEl.value){e.stopPropagation();e.preventDefault();qEl.value='';busca='';render()}});
-ordEl.addEventListener('change',()=>{ord=ordEl.value;try{LS.setItem('mural-ord',ord)}catch(e){}if(sel)fecha();render()});
+ordEl.addEventListener('change',()=>{ord=ordEl.value;try{localStorage.setItem('mural-ord',ord)}catch(e){}if(sel)fecha();render()});
 function act(e){
  {const t=e.target.closest('[data-row],[data-st],[data-av],[data-z]');if(t){const a=['data-row','data-st','data-av','data-z'].find(x=>t.hasAttribute(x));const box=t.closest('.item');refocus=(box&&a!=='data-row'?`.item[data-id="${CSS.escape(box.dataset.id)}"] `:'')+`[${a}="${CSS.escape(t.getAttribute(a))}"]`}}
  const ma=e.target.closest('[data-mais]');if(ma){const k=ma.dataset.mais;if(ma.getAttribute('aria-expanded')==='true'){abertos.delete(k);if(sel&&ma.nextElementSibling?.querySelector('[aria-current=true]'))fecha()}else abertos.add(k);refocus=`[data-mais="${CSS.escape(k)}"]`;render();return}
@@ -657,24 +652,23 @@ const dl=document.getElementById('dlg-leg'),dd2=document.getElementById('dlg-dad
 for(const d of [dl,dd2])d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x]'))d.close()});
 document.getElementById('blg').addEventListener('click',()=>{legenda();dl.showModal()});
 document.getElementById('bdados').addEventListener('click',()=>dd2.showModal());
-try{if(!LS.getItem('mural-leg-vista')){LS.setItem('mural-leg-vista','1');legenda();dl.showModal()}}catch(e){}
+try{if(!localStorage.getItem('mural-leg-vista')){localStorage.setItem('mural-leg-vista','1');legenda();dl.showModal()}}catch(e){}
 // tema: escola (quadro de giz) ou padrão (limpo); nada muda de lugar, só a pele
 const bskin=document.getElementById('bskin');
 const skin=()=>{const p=root.dataset.skin==='padrao';bskin.innerHTML='Tema<span class="hm">: '+(p?'padrão':'escola')+'</span>';bskin.setAttribute('aria-label','Tema atual: '+(p?'padrão':'escola')+'. Clique para trocar.')};skin();
-bskin.addEventListener('click',()=>{if(root.dataset.skin==='padrao')delete root.dataset.skin;else root.dataset.skin='padrao';try{LS.setItem('mural-tema',root.dataset.skin||'escola')}catch(e){}skin()});
+bskin.addEventListener('click',()=>{if(root.dataset.skin==='padrao')delete root.dataset.skin;else root.dataset.skin='padrao';try{localStorage.setItem('mural-tema',root.dataset.skin||'escola')}catch(e){}skin()});
 // meus dados: cópia de segurança por copiar e colar (o navegador do Claude bloqueia downloads)
 const KEYS=['mural-itens-r','mural-itens2-r','mural-off','mural-visto','mural-res-ini','mural-tema','mural-rec','mural-ord','mural-fam'];
-document.getElementById('bcopy').addEventListener('click',()=>{let d={};try{for(const k of KEYS){const v=LS.getItem(k);if(v!==null)d[k]=v}}catch(e){}
+document.getElementById('bcopy').addEventListener('click',()=>{let d={};try{for(const k of KEYS){const v=localStorage.getItem(k);if(v!==null)d[k]=v}}catch(e){}
  const txt=JSON.stringify({mural:1,data:new Date().toLocaleDateString('pt-BR'),d}),m=document.getElementById('copymsg'),ta=document.getElementById('restxt');
  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>{m.textContent='Copiado. Cole num lugar seguro (e-mail, nota).'},()=>{ta.value=txt;ta.select();m.textContent='Não deu para copiar sozinho: o texto está na caixa abaixo, selecionado.'})});
-document.getElementById('brest').addEventListener('click',()=>{const m=document.getElementById('restmsg');try{const o=JSON.parse(document.getElementById('restxt').value);if(!o||o.mural!==1||!o.d)throw 0;for(const k of KEYS)LS.removeItem(k);for(const[k,v]of Object.entries(o.d))if(KEYS.includes(k))LS.setItem(k,v);location.reload()}catch(e){m.textContent='Esse texto não é uma cópia de segurança do mural.'}});
-if(NOVA){document.getElementById('teste').hidden=false;document.title='Teste: '+document.title}
+document.getElementById('brest').addEventListener('click',()=>{const m=document.getElementById('restmsg');try{const o=JSON.parse(document.getElementById('restxt').value);if(!o||o.mural!==1||!o.d)throw 0;for(const k of KEYS)localStorage.removeItem(k);for(const[k,v]of Object.entries(o.d))if(KEYS.includes(k))localStorage.setItem(k,v);location.reload()}catch(e){m.textContent='Esse texto não é uma cópia de segurança do mural.'}});
 render();
 })();
 
 (()=>{const b=document.getElementById('resetall');let t;b.addEventListener('click',()=>{
  if(!b.classList.contains('warn')){b.classList.add('warn');b.textContent='Clique de novo para apagar tudo';t=setTimeout(()=>{b.classList.remove('warn');b.textContent='Apagar minhas marcações'},4000);return}
- clearTimeout(t);try{['mural-itens-r','mural-itens2-r','mural-off','mural-visto','mural-res-ini','mural-rec','mural-ord','mural-fam'].forEach(k=>LS.removeItem(k))}catch(e){}
+ clearTimeout(t);try{['mural-itens-r','mural-itens2-r','mural-off','mural-visto','mural-res-ini','mural-rec','mural-ord','mural-fam'].forEach(k=>localStorage.removeItem(k))}catch(e){}
  location.reload()})})();
 </script>
 </body>
