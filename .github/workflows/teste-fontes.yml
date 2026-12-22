@@ -22,6 +22,15 @@ jobs:
             r=$(curl -4 -s -o /tmp/p -w "%{http_code} %{time_total}s" -L --max-time 90 -A "Mozilla/5.0 (mural-oportunidades)" "$u" || echo "falhou(curl $?)")
             echo "$r $(wc -c < /tmp/p) bytes  $u"
           done
+      - uses: actions/checkout@v4
+      - name: itch.io - datas das jams que estão no mural (imprime, não grava)
+        run: |
+          cd robo && python3 -u -c "
+          import json, fonte_itchio as f
+          d = [i for i in json.load(open('../dados/itens.json')) if i['fonte'] == f.NOME]
+          f.completar_datas(d)
+          print('DATAS', json.dumps({i['id']: i['cron'][0][1:3] for i in d if i['cron_oficial']}))
+          print(len(d), 'jams,', sum(1 for i in d if i['cron_oficial']), 'com data')"
       - name: goias.gov.br - de onde vem o 403
         run: |
           U="https://goias.gov.br/fapeg/feed/"

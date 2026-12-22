@@ -7,6 +7,7 @@ Cada jam nova é aberta uma vez. Entra no mural se:
 As outras ficam só registradas em fora-do-filtro (sem o texto) para não serem abertas de novo.
 """
 import re, time
+from datetime import datetime, timedelta
 from comum import pegar_html, sem_acento, texto_limpo
 
 NOME = "itch.io"
@@ -31,6 +32,31 @@ def ler_lista(h):
         if a:
             saida.append((a[1], texto_limpo(a[2]), host[1].rstrip("/") if host else ""))
     return saida
+
+
+def datas_da_jam(h):
+    """(início, fim) do envio dos jogos, no horário de Brasília. A página traz as datas em UTC, no código do contador."""
+    def pega(campo):
+        m = re.search(rf'"{campo}":"(\d{{4}}-\d{{2}}-\d{{2}} \d{{2}}:\d{{2}}):\d{{2}}"', h)
+        return (datetime.strptime(m[1], "%Y-%m-%d %H:%M") - timedelta(hours=3)).strftime("%Y-%m-%d") if m else None
+    return pega("start_date"), pega("end_date")
+
+
+def completar_datas(itens, limite_seg=5 * 60):
+    """Jams que já estão no mural sem a data oficial (a leitura antiga não achava): abre a página e preenche."""
+    ini, falhas = time.time(), 0
+    for it in itens:
+        if it.get("fonte") != NOME or it.get("cron_oficial") or falhas >= 3 or time.time() - ini > limite_seg:
+            continue
+        try:
+            a, b = datas_da_jam(pegar_html(it["url"], NOME, tentativas=2))
+        except RuntimeError:
+            falhas += 1
+            continue
+        falhas = 0
+        if b:
+            it["cron"], it["cron_oficial"] = [["envio dos jogos", a, b, "o"]], True
+        time.sleep(6)  # ritmo baixo, como na coleta
 
 
 def coletar(conhecidos):
@@ -61,7 +87,7 @@ def coletar(conhecidos):
         falhas = 0
         ini = h.find('class="jam_content')
         texto = texto_limpo(h[ini:ini + 30000]) if ini > 0 else ""
-        datas = re.findall(r'class="date_format" title="(\d{4}-\d{2}-\d{2})', h)
+        abre, fecha = datas_da_jam(h)
         st = sem_acento(titulo + " " + texto)
         motivo = ("organizador da lista" if host in org else "prêmio" if PREMIO.search(st)
                   else "em português" if len(PORTUGUES.findall(st)) >= 3 else None)
@@ -69,10 +95,10 @@ def coletar(conhecidos):
         it = {"id": ident, "fonte": NOME, "orgao": host.replace("https://", ""), "esfera": "", "t": titulo[:140],
               "d": [texto[:300]], "url": url, "cid": "Online", "km": None,
               "premio": None, "salario": None, "tipos": ["game jam"],
-              "cron": [["envio dos jogos", datas[0], datas[1] if len(datas) > 1 else None, "o"]] if datas else [],
-              "cron_oficial": bool(datas), "publicado": None,
+              "cron": [["envio dos jogos", abre, fecha, "o"]] if fecha else [],
+              "cron_oficial": bool(fecha), "publicado": None,
               "texto_aviso": f"Fonte: itch.io, game jam organizada por {host}.\nTítulo: {titulo}\n"
-                             f"Envio dos jogos: {datas[:2]}\nTexto: {texto}"[:6000]}
+                             f"Envio dos jogos: {abre} a {fecha}\nTexto: {texto}"[:6000]}
         if not motivo:
             it = {"id": ident, "t": titulo, "cid": "Online", "url": url,
                   "so_registrar": "itch.io: sem prêmio, sem organizador da lista e não está em português"}
