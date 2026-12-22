@@ -22,6 +22,13 @@ jobs:
             r=$(curl -4 -s -o /tmp/p -w "%{http_code} %{time_total}s" -L --max-time 90 -A "Mozilla/5.0 (mural-oportunidades)" "$u" || echo "falhou(curl $?)")
             echo "$r $(wc -c < /tmp/p) bytes  $u"
           done
+      - name: itch.io - como a página da jam mostra as datas
+        run: |
+          for j in kamas-jam crowjam-2-new-year micro-jam-073; do
+            curl -4 -sL --max-time 60 -A "Mozilla/5.0 (mural-oportunidades)" "https://itch.io/jam/$j" -o /tmp/j -w "== $j %{http_code}\n"
+            grep -oE '.{0,120}(date_format|start_date|end_date|date_data).{0,160}' /tmp/j | head -12
+            sleep 8
+          done
       - name: goias.gov.br - de onde vem o 403
         run: |
           U="https://goias.gov.br/fapeg/feed/"
