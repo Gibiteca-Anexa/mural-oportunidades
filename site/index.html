@@ -277,20 +277,55 @@ html.ifull,html.ifull body{overflow:hidden}
  .tools{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:4px;overflow:visible}.tb{padding:4px 9px;font-size:13px;justify-content:center}
  .errb{font-size:13px}.tb{white-space:nowrap}.hm{display:none}}
 .row{scroll-margin-top:12px}
+/* ===== versão 2 (22/12): busca, ordem, "só", edições agrupadas, grupos que recolhem e decisões fixas no celular ===== */
+.tbar{display:flex;gap:10px 14px;align-items:center;margin-bottom:12px}
+.tbar input,.tbar select{font:15px Inter,system-ui,sans-serif;min-height:44px;color:#1d1d1b;background:#fff;border:1.5px solid #bdbdb5;border-radius:8px;padding:6px 12px}
+.tbar input{flex:1}.tbar input::placeholder{color:#666}
+.ordl{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:14px;color:var(--dim)}
+.avisof{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font-size:14px;color:var(--chalk)}.avisof:not(:empty){margin-bottom:12px}
+.lk2{min-height:36px;padding:4px 12px;font:600 14px Inter,system-ui,sans-serif;color:var(--chalk);background:none;border:1.5px solid currentColor;border-radius:999px;cursor:pointer}
+.vz{font-size:16px;margin:8px 0 20px}
+.selo[hidden]{display:none}a.selo{color:#1d1d1b;background:#ffe066;border-color:#ffe066;opacity:1;text-decoration:none}
+.rw{position:relative}
+.upb{position:absolute;left:0;top:0;bottom:0;width:38px;display:grid;place-items:center;padding:0 0 0 4px;background:none;border:0;cursor:pointer}
+.row .dy small{font-weight:500}
+.mais{display:flex;gap:10px;align-items:center;min-height:32px;margin:-6px 0 0 40px;padding:2px 10px;font:600 13px Inter,system-ui,sans-serif;color:var(--chalk);background:none;border:0;border-left:2px solid var(--dim);cursor:pointer;text-align:left}
+.mais{white-space:nowrap}.mais span{min-width:0;font-weight:400;color:var(--dim);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mais:hover{text-decoration:underline}
+.irm{display:grid;gap:8px;padding-left:14px;margin-left:40px;border-left:2px solid var(--dim)}
+.side .fam h3{margin:0}.fh{display:flex;align-items:baseline;gap:8px;width:100%;min-height:36px;padding:4px 0;font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left}
+.fh::before{content:'';flex:none;align-self:center;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)}.fh[aria-expanded=true]::before{transform:translateY(-2px) rotate(45deg)}.fh{align-items:center}
+.fh small{margin-left:auto;font:500 12px Inter,system-ui,sans-serif;text-align:right}
+.cw{display:inline-flex}.cw .chip{border-radius:8px 0 0 8px}
+.so{min-width:32px;padding:0 7px;font:600 12px Inter,system-ui,sans-serif;color:var(--chalk);background:#ffffff1a;border:0;border-radius:0 8px 8px 0;cursor:pointer}.so:hover{background:#ffffff33}.so[aria-pressed=true]{background:#ffe066;color:#1d1d1b}
+.tbar :focus-visible,.mais:focus-visible,.fh:focus-visible,.so:focus-visible,.upb:focus-visible,.lk2:focus-visible,.src a:focus-visible{outline:3px solid #ffe066;outline-offset:2px}
+.mode{padding-right:52px}.rst[hidden]{display:none}
+.src a{padding:10px 16px;font-size:14px;color:#fff;background:#1f3d33;border-radius:8px;text-decoration:none}.src a:hover{text-decoration:underline}
+.dd .ddm{font-size:15px}
+[data-skin=padrao] .so{background:#e5e7eb;border:1px solid #d1d5db;border-left:0}[data-skin=padrao] .so[aria-pressed=true]{background:#1d1d1b;color:#fff}
+@container (max-width:640px){.tbar{gap:8px}.ordl{font-size:0;gap:0}.tbar select{font-size:14px;padding:6px 8px}.mais,.irm{margin-left:14px}.irm{padding-left:8px}.row .dy small{display:inline;margin-right:4px}}
+@media(max-width:1000px){.so{min-width:44px;font-size:14px}.fh{min-height:44px}.mais{min-height:44px}}
+.itemfull .acts{position:sticky;bottom:0;z-index:20;margin:4px -10px -10px;padding:10px 10px calc(10px + env(safe-area-inset-bottom,0px));background:#fff;box-shadow:0 -4px 12px #0003;flex-wrap:nowrap;gap:6px}
+.itemfull{padding-bottom:0}.toast{width:max-content}.toast button{flex:none}
+.itemfull .ab{flex:1;padding:4px 6px;font-size:14px;line-height:1.2}
 </style>
 </head>
 <body>
-<script>try{if(localStorage.getItem("mural-tema")==="padrao")document.documentElement.dataset.skin="padrao"}catch(e){}</script>
+<script>
+// versão de teste (/nova/): começa com uma cópia das marcações do mural atual e grava separado, para um erro no teste não estragar as da versão publicada
+const NOVA=location.pathname.includes('/nova/'),PRE=NOVA?'nova:':'';
+const LS={getItem:k=>localStorage.getItem(PRE+k),setItem:(k,v)=>localStorage.setItem(PRE+k,v),removeItem:k=>localStorage.removeItem(PRE+k)};
+if(NOVA)try{if(!LS.getItem('copiado')){for(const k of Object.keys(localStorage))if(k.startsWith('mural-'))LS.setItem(k,localStorage.getItem(k));LS.setItem('copiado','1')}}catch(e){}
+try{if(LS.getItem("mural-tema")==="padrao")document.documentElement.dataset.skin="padrao"}catch(e){}</script>
 <div class="app" id="app">
   <header class="top">
-    <div class="tline"><h1 class="ttl">Mural de Oportunidades <span class="selo">Gibiteca Anexa</span></h1>
+    <div class="tline"><h1 class="ttl">Mural de Oportunidades <span class="selo">Gibiteca Anexa</span><a id="teste" class="selo" href="../" hidden>versão de teste · ver a atual</a></h1>
     <nav class="tools" aria-label="Ferramentas"><button id="blg" class="tb" type="button" aria-haspopup="dialog">Legenda</button><a class="tb" href="#ano">Calendário</a><button id="bskin" class="tb" type="button">Tema: escola</button><button id="bdados" class="tb" type="button" aria-haspopup="dialog">Meus dados</button></nav></div>
     <div id="errb" class="errb" role="status" hidden></div>
     <details class="hint"><summary id="coltxt">Carregando a coleta do robô…</summary><p id="coldet"></p></details>
   </header>
-  <span id="lay" hidden></span><span id="bang" hidden></span>
+  <span id="bang" hidden></span>
   <aside class="side" id="fams" aria-label="Tags por família"></aside>
-  <main class="main"><div id="list"></div><section class="ano" id="ano" aria-label="Calendário do ano"></section><p class="dim foot" id="foot"></p></main>
+  <main class="main"><div class="tbar" role="search"><input id="q" type="search" placeholder="Buscar por nome, tema, fonte ou cidade" aria-label="Buscar no mural" autocomplete="off"><label class="ordl">Ordenar por <select id="ord"><option value="prazo">prazo</option><option value="valor">valor</option><option value="km">distância</option></select></label></div><div id="aviso" class="avisof" role="status"></div><div id="list"></div><section class="ano" id="ano" aria-label="Calendário do ano"></section><p class="dim foot" id="foot"></p></main>
 </div>
 <button id="fbtn" class="fbtn" type="button" aria-controls="fams" aria-expanded="false" hidden>Filtros</button>
 <div id="fback" class="fback"></div>
@@ -324,6 +359,23 @@ SENAI:'',
 recorrente:'<rect x="5" y="8" width="30" height="27" rx="3" fill="#1f3d33"/><path d="M5 15h30M13 4v8M27 4v8" stroke="#fff" stroke-width="2.5"/><path d="M13 25l5 4 8-9" stroke="#fff" stroke-width="2.5" fill="none"/>'};
 const today=new Date();today.setHours(0,0,0,0);
 const ISO=s=>{if(!s)return null;const[y,m,d]=s.slice(0,10).split('-').map(Number);return new Date(y,m-1,d)};
+// prazo único do item: ini = quando abre, fim = último dia para se inscrever ou enviar (null = o edital não informa).
+// Lista, cartão, bandeira e seção Encerrados usam só isto. As outras etapas (votação, resultado, mostra) ficam no cronograma.
+const P_ACAO=/inscri|envio|entrega|submiss|submet|proposta|candidat/,P_EVENTO=/\b(jam|hackathon|construcao|criacao|desenvolvimento|programa|maratona)\b/;
+const P_ABRE=/\b(abertura|abre|abrem|inicio|comeco|liberacao)\b/,P_FECHA=/\b(encerra\w*|fechamento|fim|final|termino|prazo|ultimo|ate)\b/;
+function prazoDe(cron){
+ const etapas=cron.map(([n,a,b])=>({n:rx(n),a,b})).filter(e=>!/\b(pagamento|resultado|resultados|vencedores)\b/.test(e.n)||P_ACAO.test(e.n)&&P_FECHA.test(e.n));
+ const ler=re=>{let ini=null,fim=null;for(const {n,a,b} of etapas){if(!re.test(n))continue;
+   let i=null,f=null;
+   if(P_FECHA.test(n)&&!(b&&b>a&&!/^(fim|encerr|fech)/.test(n)))f=b||a;       // "encerramento das inscrições": a data é o fim
+   else if(P_ABRE.test(n))i=a;                                                // "início da jam": a data é o começo
+   else if(b){f=b;if(a<b)i=a}                                                 // "inscrições de X a Y"
+   else i=a;                                                                  // só uma data, sem dizer que é o fim
+   if(i&&(!ini||i<ini))ini=i;if(f&&(!fim||f>fim))fim=f}
+  return{ini,fim}};
+ const p=ler(P_ACAO),e=ler(P_EVENTO);
+ const fim=p.fim||e.fim,ini=p.ini||e.ini;
+ return{ini:ini&&(!fim||ini<=fim)?ini:null,fim}}
 let raw=[],coleta={},recor=[];
 try{raw=await (await fetch('dados/itens.json',{cache:'no-store'})).json();coleta=await (await fetch('dados/coleta.json',{cache:'no-store'})).json()}catch(e){document.getElementById('list').innerHTML='<p class="dim">Não consegui carregar os dados do robô.</p>';return}
 try{recor=(await (await fetch('dados/recorrentes.json',{cache:'no-store'})).json()).itens||[]}catch(e){}
@@ -336,30 +388,35 @@ for(const r of recor){if(!r.mes||reais.has(r))continue;for(const y of [today.get
  raw.push({id:`rec:${r.nome}:${y}`,fonte:'Calendário',t:`${r.nome} (previsto)`,d:[r.sobre,`Abertura prevista: ${r.dia?r.dia+'/':''}${MES[r.mes-1]}/${y}. ${r.janela||''} Quando o edital real sair, ele aparece como item próprio.`],
   url:r.link,cid:'Online',km:null,tipos:[r.tipo,'recorrente'].filter(t=>t&&ICON[t]!==undefined),cron:[['abertura prevista',iso,null,'a'],['inscrições (janela estimada)',iso,new Date(ab.getTime()+45*864e5).toISOString().slice(0,10),'as']],publicado:iso})}}
 const items=raw.map(r=>{const cron=(r.cron||[]).map(([n,a,b,g])=>[n,ISO(a)||ISO(b),ISO(b),g||'o']).filter(c=>c[1]);
- const semPrazo=!cron.length;if(semPrazo)cron.push(['publicação',ISO(r.publicado)||today,null,'a']);
- return {semPrazo,id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,auto:r.fonte==='Calendário'||!!recDe(r,recor)||ehEdicao(r.t),prev:r.fonte==='Calendário',resLocal:r.local_residencia||''}});
+ const pz=prazoDe(cron);if(!cron.length&&r.publicado)cron.push(['publicação',ISO(r.publicado),null,'a']);
+ return {pz,org:r.orgao||'',pub:r.publicado||'',id:r.id,st:'novo',fonte:r.fonte,premio:r.premio||0,salario:r.salario||0,tipos:r.tipos||[],cid:r.cid,km:r.km??null,dec:'',url:r.url,t:r.t,d:r.d||[],cron,upd:r.upd||'',atualizado:r.atualizado||'',res:!!r.exclusivo_residentes,auto:r.fonte==='Calendário'||!!recDe(r,recor)||ehEdicao(r.t),prev:r.fonte==='Calendário',resLocal:r.local_residencia||''}});
 {const el=document.getElementById('ano');if(el&&recor.length){const sem=recor.filter(r=>!r.mes);
  el.innerHTML='<h3>Calendário do ano: quando cada prêmio costuma abrir</h3>'+MES.map((m,i)=>`<div class="${i===today.getMonth()?'agora':''}"><b>${m}</b>${recor.filter(r=>r.mes===i+1).map(r=>`<a href="${r.link}" target="_blank" rel="noopener" title="${(r.janela||'').replace(/"/g,'')}">${r.nome}</a>`).join('')}</div>`).join('')+(sem.length?`<p class="dim" style="grid-column:1/-1;margin:4px 0 0">Mês a confirmar: ${sem.map(r=>r.nome).join(', ')}.</p>`:'')}}
 if(coleta.coleta){const fo=coleta.fontes||['PNCP'];document.getElementById('coltxt').textContent=`Atualizado em ${coleta.coleta.slice(8,10)}/${coleta.coleta.slice(5,7)}, às ${coleta.coleta.slice(11,16)} · ${fo.length} ${fo.length===1?'fonte':'fontes'}`;
  document.getElementById('coldet').textContent=`Fontes: ${fo.join(', ')}. O robô coleta todo dia às 6h. Distâncias em linha reta a partir de Rio Verde. Suas marcações ficam só neste navegador (veja "Meus dados").`}
 if(coleta.erro){const eb=document.getElementById('errb');eb.innerHTML='<b>Aviso da coleta:</b>';eb.append(' '+coleta.erro);eb.hidden=false}
 const F=['res','mot','st','premio','salario','_v','tipos','cid','km','dec','fonte'];
-let visto={};try{visto=JSON.parse(localStorage.getItem('mural-visto')||'{}')}catch(e){}
+let visto={};try{visto=JSON.parse(LS.getItem('mural-visto')||'{}')}catch(e){}
 const MANUAL='Notificação marcada por você.';
 for(const it of items){const v=visto[it.id];if(v==='manual')it.upd=MANUAL;else if(v&&v===it.atualizado)it.upd=''} // o "!" volta quando o robô registra novidade
-let saved={},saved2={},recOv={};try{recOv=JSON.parse(localStorage.getItem('mural-rec')||'{}')}catch(e){}
+let saved={},saved2={},recOv={};try{recOv=JSON.parse(LS.getItem('mural-rec')||'{}')}catch(e){}
 const isRec=it=>!!it&&it.tipos.includes('recorrente');
-try{saved=JSON.parse(localStorage.getItem('mural-itens-r')||'{}');saved2=JSON.parse(localStorage.getItem('mural-itens2-r')||'{}')}catch(e){}
+try{saved=JSON.parse(LS.getItem('mural-itens-r')||'{}');saved2=JSON.parse(LS.getItem('mural-itens2-r')||'{}')}catch(e){}
 for(const it of items){if(saved[it.id]!==undefined)it.st=saved[it.id];if(saved2[it.id])Object.assign(it,saved2[it.id]);if(!ST[it.st])it.st='novo';
  const ov=recOv[it.id],quer=ov!==undefined?ov:(it.auto||it.tipos.includes('recorrente'));it.tipos=it.tipos.filter(t=>t!=='recorrente');if(quer)it.tipos.push('recorrente')} // o antigo status "recorrente" vira Novo (a cor roxa agora vem de ser um prêmio do calendário)
-const save=()=>{try{for(const i of items){if(!i.upd)visto[i.id]=i.atualizado;else if(i.upd===MANUAL)visto[i.id]='manual';else delete visto[i.id]}localStorage.setItem('mural-visto',JSON.stringify(visto));localStorage.setItem('mural-itens-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,i.st]))));localStorage.setItem('mural-itens2-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,Object.fromEntries(F.map(k=>[k,i[k]]))]))))}catch(e){}};
+const save=()=>{try{for(const i of items){if(!i.upd)visto[i.id]=i.atualizado;else if(i.upd===MANUAL)visto[i.id]='manual';else delete visto[i.id]}LS.setItem('mural-visto',JSON.stringify(visto));LS.setItem('mural-itens-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,i.st]))));LS.setItem('mural-itens2-r',JSON.stringify(Object.fromEntries(items.map(i=>[i.id,Object.fromEntries(F.map(k=>[k,i[k]]))]))))}catch(e){}};
 const days=(a,b)=>Math.round((b-a)/864e5);
 const f=d=>String(d.getDate()).padStart(2,'0')+'/'+String(d.getMonth()+1).padStart(2,'0');
-function next(it){ // etapa atual ou próxima
-  const on=it.cron.find(([n,a,b])=>b&&a<=today&&b>=today); // período em andamento tem prioridade
-  const c=on||it.cron.find(([n,a,b])=>(b||a)>=today);if(!c)return null;const[n,a,b,g]=c;return{n,a,b,g,dd:days(today,b||a)}}
+// o que acontece a seguir com o item: abre, fecha, encerrado ou sem prazo conhecido
+function quando(it){const{ini,fim}=it.pz;
+ if(fim&&fim<today)return{k:'enc',dd:-days(fim,today)};
+ if(ini&&ini>today)return{k:'abre',dd:days(today,ini)};
+ if(fim)return{k:'fecha',dd:days(today,fim)};
+ return{k:'sem',dd:null}}
+const enc=it=>quando(it).k==='enc';
+const emDias=n=>n===0?'hoje':n===1?'amanhã':n+' dias';
 // bandeira vermelha: a parte vermelha encolhe (e a cinza cresce) conforme o período de inscrição passa
-function newFrac(it){const c=it&&it.cron.find(x=>x[2]);if(!c)return 1;const tot=c[2]-c[1];if(tot<=0)return today<=c[2]?1:0;return Math.max(0,Math.min(1,(c[2]-today)/tot))}
+function newFrac(it){const{ini,fim}=it?it.pz:{};if(!fim)return 1;if(fim<today)return 0;if(!ini||ini>=today)return 1;return Math.min(1,(days(today,fim)+1)/(days(ini,fim)+1))}
 let gid=0;
 function novoFill(it,x0,x1){const f=newFrac(it),id='nf'+(++gid),cut=(f*100).toFixed(1)+'%';
  return [`<defs><linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="${x0}" y1="0" x2="${x1}" y2="0"><stop offset="0" stop-color="#e8452c"/><stop offset="${cut}" stop-color="#e8452c"/><stop offset="${cut}" stop-color="#9a9a9a"/><stop offset="1" stop-color="#9a9a9a"/></linearGradient></defs>`,`url(#${id})`,f]}
@@ -372,7 +429,7 @@ function flag(st,it,rec){if(!st)return dotFlag(120,73);const[l,bg,fg]=ST[st];con
  return `<svg width="${w}" height="48" viewBox="0 0 ${w} 48" role="img" aria-label="Status: ${l}"><rect width="4" height="48" fill="#8a6a43"/>${st==='novo'?(()=>{const[d,u,f]=novoFill(it,4,w-2);return d+`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${u}"><title>Inscrições: ${Math.round(f*100)}% do prazo restante</title></path>`})():`<path d="M4 4 H${w-2} L${w-14} 18 L${w-2} 32 H4 Z" fill="${bg}"/>`}<text x="${(w-10)/2+2}" y="24" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="18" fill="${fg}">${l}</text></svg>`}
 // cor da medalha pelo valor (as cores de antes)
 function mc(v){return v>=10000?'#ff5a1f':v>=5000?'#ff9a2e':'#e2b33c'}
-function brl(v,rs){if(v<1000)return 'R$ '+v.toLocaleString('pt-BR');const m=v/1000,k=(m<10&&m%1?m.toLocaleString('pt-BR',{maximumFractionDigits:1}):Math.round(m))+' mil';return rs?'R$ '+k:k}
+function brl(v,rs){if(v<1000)return 'R$ '+v.toLocaleString('pt-BR');if(v>=1e6){const k=(v/1e6).toLocaleString('pt-BR',{maximumFractionDigits:1})+' mi';return rs?'R$ '+k:k}const m=v/1000,k=(m<10&&m%1?m.toLocaleString('pt-BR',{maximumFractionDigits:1}):Math.round(m))+' mil';return rs?'R$ '+k:k}
 function lugar(c){return c==='Nacional'?'Todo o Brasil':c}
 const hx=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 function money(it){
@@ -381,7 +438,7 @@ function money(it){
  if(it.salario){const k='R$ '+it.salario.toLocaleString('pt-BR');
   return `<svg width="104" height="56" viewBox="0 0 104 56" role="img" aria-label="Salário de ${k}"><rect x="2" y="6" width="100" height="44" rx="4" fill="#5fae6e"/><rect x="7" y="11" width="90" height="34" rx="2" fill="none" stroke="#e8f5ea" stroke-width="1.5"/><circle cx="20" cy="28" r="7" fill="none" stroke="#e8f5ea" stroke-width="1.5"/><text x="60" y="33" text-anchor="middle" font-family="Patrick Hand, cursive" font-size="17" fill="#fff">${k}</text></svg>`}
  return ''}
-function sign(it){return `<svg width="140" height="50" viewBox="0 0 140 50" role="img" aria-label="${it.cid}${it.km==null?'':', '+it.km+' km'}"><rect x="1" y="1" width="138" height="48" rx="6" fill="#0b7a3e"/><rect x="4" y="4" width="132" height="42" rx="4" fill="none" stroke="#fff" stroke-width="1.5"/><text x="70" y="22" text-anchor="middle" font-family="Inter" font-weight="600" font-size="${lugar(it.cid).length>17?11:lugar(it.cid).length>14?12.5:14}" fill="#fff">${lugar(it.cid)}</text><text x="70" y="39" text-anchor="middle" font-family="Inter" font-size="12" fill="#fff">${it.km==null?'':it.km.toLocaleString('pt-BR')+' km'}</text></svg>`}
+function sign(it){return `<svg width="140" height="50" viewBox="0 0 140 50" role="img" aria-label="${it.cid}${it.km==null?'':', '+it.km+' km'}"><rect x="1" y="1" width="138" height="48" rx="6" fill="#0b7a3e"/><rect x="4" y="4" width="132" height="42" rx="4" fill="none" stroke="#fff" stroke-width="1.5"/><text x="70" y="${it.km==null?30:22}" text-anchor="middle" font-family="Inter" font-weight="600" font-size="${lugar(it.cid).length>17?11:lugar(it.cid).length>14?12.5:14}" fill="#fff">${lugar(it.cid)}</text><text x="70" y="39" text-anchor="middle" font-family="Inter" font-size="12" fill="#fff">${it.km==null?'':it.km.toLocaleString('pt-BR')+' km'}</text></svg>`}
 function tipo(t){return t==='SENAI'?'<span class="tp" style="border-color:#e30613;color:#e30613;font:700 15px Inter;padding:4px 10px">SENAI</span>':`<span class="tp"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true">${ICON[t]}</svg>${t}</span>`}
 // menu de uma zona do item aberto: mostra as tags da família da zona; clicar adiciona, troca ou remove
 let pick=null;
@@ -394,19 +451,19 @@ function pop(it,f){if(!pick||pick.id!==it.id||pick.f!==f)return '';const F=FAM.f
  const hint=f==='Tipo'?'pode marcar vários':f==='Sua decisão'?'clique de novo para tirar':'escolha uma';
  return `<div class="pop${up}${popAnim?' anim':''}" role="dialog" aria-label="${f}"><div class="ph"><b>${NOME[f]||f}</b><span>${hint}</span><button class="px" data-pclose="1" aria-label="fechar">×</button></div><div class="pc">${F[2].map(([v,l,c])=>`<button class="chip" aria-pressed="${cur.includes(v)}" data-pf="${f}" data-pv="${v}">${ico(f,v,l,c)}</button>`).join('')}</div>${nt}${mt}${val}${lg}</div>`}
 function card(it){
- const nx=next(it);
- const dd=nx?`<span class="dd"><b>${nx.dd===0?'hoje':nx.dd+(nx.dd===1?' dia':' dias')}</b>${nx.dd===0?(nx.b?'último dia d'+nx.g+' ':'')+nx.n:(nx.b?'para o fim d'+nx.g+' ':'para '+nx.g+' ')+nx.n}</span>`:'<span class="dd"><b>encerrado</b></span>';
+ const w=quando(it),pv=it.prev?' (previsão)':'';
+ const dd=w.k==='enc'?'<span class="dd"><b>encerrado</b></span>':w.k==='sem'?'<span class="dd"><b class="ddm">prazo não informado</b>confira no edital</span>':`<span class="dd"><b>${emDias(w.dd)}</b>${w.k==='abre'?(w.dd<2?'abre':'para abrir'):w.dd===0?'último dia':w.dd===1?'fecha':'para fechar'}${pv}</span>`;
  const cron=it.cron.map(([n,a,b])=>{const on=a<=today&&(b||a)>=today;return `<li class="${on?'hoje':''}"><span>${n}${on?' <em>hoje</em>':''}</span><i>${b?f(a)+' a '+f(b):f(a)}</i></li>`}).join('');
- const pc=it.cron.find(x=>x[2]);let pz='';
- if(pc){const tot=Math.max(1,days(pc[1],pc[2])),rest=days(today,pc[2]),ab=days(today,pc[1]);
-  pz=ab>0?`<div class="pz"><small>Inscrições abrem em ${ab} ${ab===1?'dia':'dias'}</small></div>`:rest<0?`<div class="pz"><small>Inscrições encerradas</small></div>`:`<div class="pz" title="parte escura = tempo que ainda resta"><span class="pzb"><i style="width:${Math.round(Math.min(1,(rest+1)/(tot+1))*100)}%"></i></span><small>Inscrições: faltam ${rest} de ${tot} dias</small></div>`}
+ let pz='';
+ if(w.k==='fecha'&&it.pz.ini){const tot=days(it.pz.ini,it.pz.fim);
+  pz=`<div class="pz" title="parte escura = tempo que ainda resta"><span class="pzb"><i style="width:${Math.round(newFrac(it)*100)}%"></i></span><small>${w.dd===0?'último dia':w.dd===1?`falta 1 de ${tot} dias`:`faltam ${w.dd} de ${tot} dias`}</small></div>`}
  const dec=it.dec==='fav'?heart(40):it.dec==='sem'?'<span class="stamp">Sem chance</span>':`<svg class="nolike" width="40" height="40" viewBox="0 0 24 24" role="img" aria-label="sem marca (clique para favoritar)"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.4h2c.7-1.1 2.1-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="none" stroke="#1d1d1b" stroke-width="1.2" stroke-dasharray="2 1.6"/></svg>`;
  return `<article class="item${it.st==='descartado'?' off':''}" data-id="${it.id}">
 <div class="b1 c" data-z="Fonte" tabindex="0" role="button" aria-label="Fonte: mudar"><span class="logo">${it.fonte}</span>${pop(it,"Fonte")}</div>
 <div class="b2 c" data-z="Status" tabindex="0" role="button" aria-label="Status: mudar">${flag(it.st,it)}${pop(it,"Status")}${it.upd?`<span class="qb" data-q="${it.id}" title="clique para marcar como visto">${quest(40)}</span>`:''}</div>
 <div class="b3 c" data-z="Dinheiro" tabindex="0" role="button" aria-label="Valor: mudar">${money(it)||'<span class="vazio">valor não informado</span>'}${pop(it,"Dinheiro")}</div>
 <div class="a4 r"><b tabindex="0" data-open="1">${it.t}</b></div>
-<div class="a5 r">${it.upd?`<p class="updl">${quest(18)} <b>Atualização:</b> ${it.upd}</p>`:''}${it.res?`<p><span class="rsd">exige morar em outra cidade</span> ${it.resLocal?'Exige morar ou atuar em: '+it.resLocal+'.':''}</p>`:''}${it.d.map(p=>`<p>${p}</p>`).join('')}${it.url?`<p class="src"><a href="${it.url}" target="_blank" rel="noopener">Abrir o edital original</a></p>`:''}</div>
+<div class="a5 r">${it.upd?`<p class="updl">${quest(18)} <b>Atualização:</b> ${it.upd}</p>`:''}${it.res?`<p><span class="rsd">exige morar em outra cidade</span> ${it.resLocal?'Exige morar ou atuar em: '+it.resLocal+'.':''}</p>`:''}${it.d.map(p=>`<p>${p}</p>`).join('')}${it.url?`<p class="src"><a href="${it.url}" target="_blank" rel="noopener">Abrir o edital original <span aria-hidden="true">↗</span></a></p>`:''}</div>
 <div class="a6">${dd}${pz}<ul>${cron}</ul></div>
 <div class="b7 c" data-z="Tipo" tabindex="0" role="button" aria-label="Tipo: mudar"><span class="tps">${it.tipos.map(tipo).join('')||'<span class="vazio">sem tipo</span>'}</span>${pop(it,"Tipo")}</div>
 <div class="b8 c" data-z="Lugar" tabindex="0" role="button" aria-label="Local: mudar">${sign(it)}${pop(it,"Lugar")}</div>
@@ -421,35 +478,48 @@ const FAM=[
  ['Sua decisão',it=>it.dec||'nenhum',[['fav','favorito','#c9a8f0'],['sem','sem chance','#c9b3b3'],['nenhum','sem marca','#ffffff']]],
  ['Residência',it=>it.res?['res']:[],[['res','exige morar em outra cidade','#ffffff']]],
  ['Fonte',it=>it.fonte,[...new Set(items.map(i=>i.fonte))].map(k=>[k,k,'#ffffff'])]];
-const LAY=[['lista','Lista'],['grade','Grade'],['quadro','Quadro por status'],['prazo','Por prazo'],['compacto','Compacto']];
-let off=new Set(),lay='compacto',sel=null;
-try{off=new Set(JSON.parse(localStorage.getItem('mural-off')||'[]'));lay='compacto'}catch(e){}
+let off=new Set(),sel=null,busca='',ord='prazo',fechadas=new Set(['Lugar','Fonte']);const abertos=new Set();
+try{ord=LS.getItem('mural-ord')||'prazo';const x=LS.getItem('mural-fam');if(x)fechadas=new Set(JSON.parse(x))}catch(e){}if(!['prazo','valor','km'].includes(ord))ord='prazo';
+try{off=new Set(JSON.parse(LS.getItem('mural-off')||'[]'))}catch(e){}
 // "exclusivo para residentes" começa desligado nos filtros (só na primeira visita; depois vale a escolha dele)
-try{if(!localStorage.getItem('mural-res-ini')){off.add('Residência|res');localStorage.setItem('mural-res-ini','1');localStorage.setItem('mural-off',JSON.stringify([...off]))}}catch(e){off.add('Residência|res')}
-const keep=()=>{try{localStorage.setItem('mural-off',JSON.stringify([...off]));localStorage.setItem('mural-lay',lay)}catch(e){}};
-layEl=document.getElementById('lay'),famEl=document.getElementById('fams'),list=document.getElementById('list'),bang=document.getElementById('bang'),foot=document.getElementById('foot');
+try{if(!LS.getItem('mural-res-ini')){off.add('Residência|res');LS.setItem('mural-res-ini','1');LS.setItem('mural-off',JSON.stringify([...off]))}}catch(e){off.add('Residência|res')}
+const keep=()=>{try{LS.setItem('mural-off',JSON.stringify([...off]))}catch(e){}};
+const famEl=document.getElementById('fams'),list=document.getElementById('list'),bang=document.getElementById('bang'),foot=document.getElementById('foot');
 const key=(f,v)=>f+'|'+v;
 const vals=(get,it)=>[].concat(get(it));
 // roxos (recorrentes não descartados) obedecem só à bandeira Recorrente do filtro de Status, qualquer que seja a borda
-const vis=it=>FAM.every(([f,get])=>{if(f==='Status'&&isRec(it)&&it.st!=='descartado')return !off.has(key(f,'recorrente'));const v=vals(get,it);return !v.length||v.some(x=>!off.has(key(f,x)))});
+const vis=it=>FAM.every(([f,get])=>{if(f==='Status'&&isRec(it)&&it.st!=='descartado')return !off.has(key(f,'recorrente'));const v=vals(get,it);return v.length?v.some(x=>!off.has(key(f,x))):!soUma(f)});
+// com uma só tag ligada no grupo (botão "só"), itens sem nenhuma tag dele também somem
+const soUma=f=>{const t=FAM.find(x=>x[0]===f)[2];return t.length>1&&t.filter(([v])=>!off.has(key(f,v))).length===1};
 function setTag(it,f,v){
  if(f==='Status'&&v!=='recorrente'){if(ST[v])it.st=v} // todo item tem bandeira: clicar escolhe, nunca tira
  else if(f==='Dinheiro'){const cur=it.premio||it.salario||it._v||1000;
   if(v==='premio'){it.premio=cur;it.salario=0}else if(v==='salario'){it.salario=cur;it.premio=0}else{it._v=cur;it.premio=0;it.salario=0}}
- else if(f==='Tipo'||(f==='Status'&&v==='recorrente')){v=f==='Status'?'recorrente':v;it.tipos=it.tipos.includes(v)?it.tipos.filter(x=>x!==v):[...it.tipos,v];if(v==='recorrente'){recOv[it.id]=it.tipos.includes(v);try{localStorage.setItem('mural-rec',JSON.stringify(recOv))}catch(e){}}}
+ else if(f==='Tipo'||(f==='Status'&&v==='recorrente')){v=f==='Status'?'recorrente':v;it.tipos=it.tipos.includes(v)?it.tipos.filter(x=>x!==v):[...it.tipos,v];if(v==='recorrente'){recOv[it.id]=it.tipos.includes(v);try{LS.setItem('mural-rec',JSON.stringify(recOv))}catch(e){}}}
  else if(f==='Lugar'){it.cid=v;it.km=(items.find(i=>i.cid===v&&i!==it)||it).km}
  else if(f==='Sua decisão'){const n=v==='nenhum'?'':v;it.dec=it.dec===n?'':n}
  else if(f==='Fonte'){it.fonte=v}
  else if(f==='Residência'){it.res=!it.res}
  else if(f==='Atualização'){it.upd=it.upd?'':MANUAL}
  save()}
-const sorted=v=>v.slice().sort((a,b)=>(enc(a)-enc(b))||ORD.indexOf(a.st)-ORD.indexOf(b.st)||((next(a)?.dd??999)-(next(b)?.dd??999)));
-const slots=v=>v.map(it=>`<div class="slot">${card(it)}</div>`).join('');
-function row(it){const nx=next(it),st=it.st?ST[it.st]:['aberto','#eee','#1d1d1b'];
+const val=it=>it.premio||it.salario||0;
+// sem prazo conhecido vai para o fim da própria seção
+const porPrazo=(a,b)=>(quando(a).dd??1e6)-(quando(b).dd??1e6);
+const ORDS={prazo:(a,b)=>ORD.indexOf(a.st)-ORD.indexOf(b.st)||porPrazo(a,b),valor:(a,b)=>val(b)-val(a)||porPrazo(a,b),km:(a,b)=>(a.km??1e6)-(b.km??1e6)||porPrazo(a,b)};
+const sorted=v=>v.slice().sort((a,b)=>(enc(a)-enc(b))||(enc(a)&&ord==='prazo'?b.pz.fim-a.pz.fim:0)||ORDS[ord](a,b));
+// busca: todas as palavras digitadas, sem acento, em qualquer parte do item
+const achado=it=>{if(!busca)return true;const t=' '+rx([it.t,it.d.join(' '),it.fonte,lugar(it.cid),it.cid,it.tipos.join(' ')].join(' '));return busca.split(' ').every(p=>t.includes(p))};
+// edições da mesma jam (mesmo organizador e mesmo nome sem número, mês ou ano) e vagas do mesmo concurso no DOU viram uma linha só
+function serie(it){
+ if(it.fonte==='DOU')return `dou|${it.cid}|${it.pub}`;
+ if(!it.org||!ehEdicao(it.t))return it.id;
+ const base=rx(it.t.split(/[:(—–]/)[0]).replace(/\b(20\d\d|\d+|n|edicao|edition|january|february|march|april|may|june|july|august|september|october|november|december)\b/g,' ').replace(/\s+/g,' ').trim();
+ return base.length<4?it.id:`${it.fonte}|${it.org}|${base}`}
+function agrupa(v){const g=new Map();for(const i of v){const k=[busca?i.id:serie(i),i.st,i.dec].join('|');g.has(k)?g.get(k).push(i.id):g.set(k,[i.id])}return[...g.values()]}
+function row(it){const w=quando(it);
  const mn=it.premio?`<svg width="16" height="20" viewBox="0 0 90 96" aria-hidden="true"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="${mc(it.premio)}"/><circle cx="45" cy="40" r="20" fill="#fff9"/></svg>${brl(it.premio,1)}`:it.salario?`<svg width="24" height="14" viewBox="0 0 104 56" aria-hidden="true"><rect x="2" y="6" width="100" height="44" rx="4" fill="#5fae6e"/><circle cx="20" cy="28" r="9" fill="none" stroke="#e8f5ea" stroke-width="4"/></svg>R$ ${it.salario.toLocaleString('pt-BR')}`:'';
  const tps=it.tipos.map(t=>t==='SENAI'?'<span class="sn" title="SENAI">SENAI</span>':`<svg width="20" height="20" viewBox="0 0 40 40" role="img" aria-label="${t}"><title>${t}</title>${ICON[t]}</svg>`).join('');
- return `<button class="row${it.st==='descartado'?' off':''}" data-row="${it.id}" aria-current="${sel===it.id}"><span class="up"${it.upd?` data-q="${it.id}" title="clique para marcar como visto"`:''}>${it.upd?quest(22):''}</span><span class="fl">${it.st?miniFlag(it.st,it):dotFlag(34,26)}</span><span class="lg"><span class="logo">${it.fonte}</span></span><b>${it.t}${it.res?' <span class="rsd mini">exige morar em outra cidade</span>':''}</b><span class="meta"><span class="tt">${tps}</span><span class="dc">${it.dec==='fav'?heart(22):it.dec==='sem'?'<span class="stamp mini">Sem chance</span>':''}</span><span class="mn">${mn}</span><span class="pl">${lugar(it.cid)}${it.km==null?'':' · '+it.km.toLocaleString('pt-BR')+' km'}</span></span><span class="dy">${it.semPrazo?'<small>prazo não informado</small>':enc(it)&&it.st!=='inscrito'?'encerrado':nx?(nx.dd===0?'hoje':nx.dd+(nx.dd===1?' dia':' dias')):'encerrado'}</span></button>`+(sel===it.id&&!narrow()?`<div class="rowopen slot${openAnim?' anim':''}">${card(it)}</div>`:'')}
-function enc(it){if(it.semPrazo)return false;const c=it.cron.find(x=>x[2])||it.cron[0];return (c[2]||c[1])<today} // prazo de inscrição passou
+ return `<div class="rw"><button class="row${it.st==='descartado'?' off':''}" data-row="${it.id}" aria-current="${sel===it.id}"><span class="up"></span><span class="fl">${it.st?miniFlag(it.st,it):dotFlag(34,26)}</span><span class="lg"><span class="logo">${it.fonte}</span></span><b>${it.t}${it.res?' <span class="rsd mini">exige morar em outra cidade</span>':''}</b><span class="meta"><span class="tt">${tps}</span><span class="dc">${it.dec==='fav'?heart(22):it.dec==='sem'?'<span class="stamp mini">Sem chance</span>':''}</span><span class="mn">${mn}</span><span class="pl">${lugar(it.cid)}${it.km==null?'':' · '+it.km.toLocaleString('pt-BR')+' km'}</span></span><span class="dy">${w.k==='sem'?'<small>prazo não informado</small>':w.k==='enc'?'encerrado':`<small>${w.k==='abre'?'abre':'fecha'}${w.dd>1?' em':''}</small>${emDias(w.dd)}`}</span></button>${it.upd?`<button class="upb" type="button" data-q="${it.id}" title="marcar como visto" aria-label="Novidade: marcar como visto">${quest(22)}</button>`:''}</div>`+(sel===it.id&&!narrow()?`<div class="rowopen slot${openAnim?' anim':''}">${card(it)}</div>`:'')}
 function quest(H){return `<svg width="${Math.round(H*.55)}" height="${H}" viewBox="0 0 22 40" role="img" aria-label="atualização"><path d="M4 3 H18 L15 26 H7Z" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="11" cy="33.5" r="4.5" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5"/></svg>`}
 function heart(W){return `<svg width="${W}" height="${W}" viewBox="0 0 24 24" role="img" aria-label="favorito"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.4h2c.7-1.1 2.1-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="#ff4f9a"/></svg>`}
 function miniFlag(st,it){if(isRec(it))return recFlag(st,34,26,{pole:3,path:'M5 3 H31 L25.5 10 L31 17 H5Z',sw:2},0);let bg=ST[st][1],d='';if(st==='novo'&&it){const r=novoFill(it,3,32);d=r[0];bg=r[1]}return `<svg width="34" height="26" viewBox="0 0 34 26" role="img" aria-label="${ST[st][0]}">${d}<rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H32 L26 10 L32 18 H3Z" fill="${bg}"/></svg>`}
@@ -468,7 +538,7 @@ const SEC=[['U','Atualizações',i=>!!i.upd],['FV','Favoritos',i=>i.dec==='fav']
 const home=i=>SEC.find(x=>x[2](i))[0]; // cada item aparece só na primeira seção que combina
 // posição congelada: enquanto um item está aberto, a lista não se reorganiza; reorganiza ao fechar ou ao abrir outro
 let frozen=null;
-function layoutNow(){const v=sorted(items.filter(vis));return SEC.map(([z,l])=>[z,l,v.filter(i=>home(i)===z).map(i=>i.id)])}
+function layoutNow(){const v=sorted(items.filter(i=>vis(i)&&achado(i)));return SEC.map(([z,l])=>[z,l,agrupa(v.filter(i=>home(i)===z))])}
 const root=document.documentElement;
 let openAnim=false,popAnim=false,refocus=null,undo=null,toastT;
 const full=document.getElementById('full');
@@ -479,22 +549,25 @@ function snap(it){undo={id:it.id,d:JSON.stringify(Object.fromEntries([...F,'st',
 function toast(msg){const t=document.getElementById('toast');document.getElementById('toastmsg').textContent=msg;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{t.hidden=true;undo=null},6000)}
 document.getElementById('toastundo').addEventListener('click',()=>{if(undo){const it=items.find(i=>i.id===undo.id);if(it){Object.assign(it,JSON.parse(undo.d));save();render()}}undo=null;document.getElementById('toast').hidden=true});
 const stName=it=>ST[it.st]?ST[it.st][0]:'Novo';
+const soEste=(f,v,tags)=>tags.every(([t])=>off.has(key(f,t))===(t!==v));
+// resumo ao lado do nome do grupo: no filtro, quantos estão desligados; no item aberto e com o grupo fechado, o que ele tem
+function fam1(f,get,tags,ed){if(ed)return fechadas.has(f)?hx(vals(get,ed).map(v=>(tags.find(t=>t[0]===v)||[])[1]).filter(Boolean).map(l=>f==='Lugar'?lugar(l):l).join(', ')):'';const n=tags.filter(([v])=>off.has(key(f,v))).length;return n?`${n} ${n===1?'desligado':'desligados'}`:fechadas.has(f)?`${tags.length} opções`:''}
 function render(){
- layEl.innerHTML=LAY.map(([k,l])=>`<button aria-pressed="${lay===k}" data-l="${k}">${l}</button>`).join('');
  const ed=items.find(i=>i.id===sel);
  famEl.classList.toggle('editing',!!ed);
- fbtn.textContent=ed?'Tags do item':'Filtros';
- famEl.innerHTML=(`<div class="fhead"><button class="reset fclose" type="button" data-fclose="1">Fechar</button></div><div class="mode${ed?' ed':''}"><b>${ed?'Tags deste item':'Filtros'}</b><span>${ed?'<i>'+hx(ed.t)+'</i>Tag acesa = o item tem a tag. Clique para pôr ou tirar.':'Clique numa tag para esconder ou mostrar os itens com ela. Abra um item para editar as tags dele.'}</span>${ed?'<button class="reset back2" type="button" data-close="1">← Voltar aos filtros</button>':''}<button${ed?' hidden':''} class="rst${off.size?' dim2':''}" data-all="${off.size?'on':'off'}" title="${off.size?'ativar todas as tags':'desativar todas as tags'}" aria-label="${off.size?'ativar todas as tags':'desativar todas as tags'}" aria-pressed="${!off.size}"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M21 13a8 8 0 1 1-2.4-5.7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M14.5 3.5 L21.5 4 L20.5 11Z" fill="currentColor"/></svg></button></div>`)+
- FAM.map(([f,get,tags])=>`<div class="fam"><h3>${NOME[f]||f}</h3>${tags.map(([v,l,c])=>{const on=ed?vals(get,ed).includes(v):!off.has(key(f,v));const n=items.filter(i=>vals(get,i).includes(v)).length;return `<button class="chip" aria-pressed="${on}" data-f="${f}" data-v="${v}">${ico(f,v,l,c)}${ed?'':' ('+n+')'}</button>`}).join('')}</div>`).join('');
- const v=sorted(items.filter(vis));
- const empty='<p class="dim">Nenhum item com essas tags ativas.</p>';
- let h='';
- if(lay==='lista'||lay==='grade')h=`<div class="list ${lay==='grade'?'grade':''}" style="margin-top:44px">${slots(v)||empty}</div>`;
- else if(lay==='quadro')h=`<div class="kan">${['novo','inscrever','inscrito','','descartado'].map(st=>{const c=v.filter(i=>i.st===st);return `<div class="col"><h3><span>${st?ST[st][0]:'sem status'}</span><span>${c.length}</span></h3><div class="list">${slots(c)}</div></div>`}).join('')}</div>`;
- else if(lay==='prazo'){const g=[['Até 7 dias',x=>x!==null&&x<=7],['De 8 a 30 dias',x=>x!==null&&x>7&&x<=30],['Mais de 30 dias',x=>x!==null&&x>30],['Encerrados',x=>x===null]];
-  h=g.map(([l,t])=>{const c=v.filter(i=>t(next(i)?.dd??null));return c.length?`<div class="grp"><h3><span>${l}</span><span>${c.length}</span></h3><div class="list">${slots(c)}</div></div>`:''}).join('')||empty;h='<div style="margin-top:20px">'+h+'</div>'}
- else{const L=(sel&&frozen)?frozen:layoutNow();
-  h=L.map(([z,l,ids])=>{const c=ids.map(id=>items.find(i=>i.id===id));if(!c.length&&(z==='U'||z==='FV'))return '';const esc=z==='R'?items.filter(i=>i.res&&!vis(i)&&!['inscrito','descartado'].includes(i.st)&&!enc(i)).length:0;if(z==='R'&&!c.length&&!esc)return '';if(z==='R'&&!c.length)return `<section class="sec"><h3><span>${l}</span><span>${esc}</span></h3><p class="dim">${esc} ${esc===1?'item escondido':'itens escondidos'}: o edital exige morar ou atuar em outra cidade. Ligue o filtro "exige morar em outra cidade" para ver.</p></section>`;return `<section class="sec"><h3><span>${l}</span><span>${c.length}</span></h3><div class="rows">${c.map(row).join('')||'<p class="dim">Nada aqui.</p>'}</div></section>`}).join('')}
+ fbtn.textContent=ed?'Tags do item':'Filtros'+(off.size?` (${off.size})`:'');fbtn.setAttribute('aria-label',ed?'Tags do item':'Filtros'+(off.size?`, ${off.size} ${off.size===1?'desligado':'desligados'}`:''));
+ famEl.innerHTML=(`<div class="fhead"><button class="reset fclose" type="button" data-fclose="1">Fechar</button></div><div class="mode${ed?' ed':''}"><b>${ed?'Tags deste item':'Filtros'}</b><span>${ed?'<i>'+hx(ed.t)+'</i>Tag acesa = o item tem a tag. Clique para pôr ou tirar.':'Clique numa tag para esconder ou mostrar os itens com ela, ou em "só" para ver apenas eles. Abra um item para editar as tags dele.'}</span>${ed?'<button class="reset back2" type="button" data-close="1">← Voltar aos filtros</button>':''}<button${ed?' hidden':''} class="rst${off.size?' dim2':''}" data-all="${off.size?'on':'off'}" title="${off.size?'ativar todas as tags':'desativar todas as tags'}" aria-label="${off.size?'ativar todas as tags':'desativar todas as tags'}" aria-pressed="${!off.size}"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M21 13a8 8 0 1 1-2.4-5.7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M14.5 3.5 L21.5 4 L20.5 11Z" fill="currentColor"/></svg></button></div>`)+
+ FAM.map(([f,get,tags])=>`<div class="fam"><h3><button class="fh" type="button" data-fam="${f}" aria-expanded="${!fechadas.has(f)}"><span>${NOME[f]||f}</span><small>${fam1(f,get,tags,ed)}</small></button></h3>${fechadas.has(f)?'':tags.map(([v,l,c])=>{const on=ed?vals(get,ed).includes(v):!off.has(key(f,v));const n=items.filter(i=>vals(get,i).includes(v)).length;const b=`<button class="chip" aria-pressed="${on}" data-f="${f}" data-v="${v}">${ico(f,v,l,c)}${ed?'':' ('+n+')'}</button>`;return ed||tags.length<2?b:`<span class="cw">${b}<button class="so" type="button" data-so="${f}" data-v="${v}" aria-pressed="${soEste(f,v,tags)}" aria-label="mostrar só ${l}" title="${soEste(f,v,tags)?'mostrar todos de novo':'mostrar só este'}">só</button></span>`}).join('')}</div>`).join('');
+ const L=(sel&&frozen)?frozen:layoutNow();
+ const total=L.reduce((n,x)=>n+x[2].flat().length,0);
+ // busca: avisa quando os filtros escondem itens que combinam com o texto
+ const fora=busca?items.filter(i=>achado(i)&&!vis(i)).length:0;
+ document.getElementById('aviso').innerHTML=(busca?`<span>${total===1?'1 item encontrado':total+' itens encontrados'}${fora?`, mais ${fora} ${fora===1?'escondido':'escondidos'} pelos filtros`:''}.</span>${fora?'<button class="lk2" type="button" data-limpa="f">Ligar todos os filtros</button>':''}`:'');
+ const grupo=(ids)=>{const c=ids.map(id=>items.find(i=>i.id===id)),k=ids[ids.length-1],ab=abertos.has(k)||ids.slice(1).includes(sel);if(c.length<2)return row(c[0]);
+  const nome=c[0].fonte==='DOU'?['vaga parecida','vagas parecidas']:['edição','edições'],n=c.length-1;
+  return row(c[0])+`<button class="mais" type="button" data-mais="${hx(k)}" aria-expanded="${ab}">${ab?'Recolher':`+${n} ${nome[n>1?1:0]}`}<span>${ab?'':hx(c.slice(1).map(i=>i.t).join(' · '))}</span></button>`+(ab?`<div class="irm">${c.slice(1).map(row).join('')}</div>`:'')};
+ let h=L.map(([z,l,gs])=>{const n=gs.flat().length;if(!n&&(busca||z==='U'||z==='FV'))return '';const esc=z==='R'?items.filter(i=>i.res&&!vis(i)&&!['inscrito','descartado'].includes(i.st)&&!enc(i)).length:0;if(z==='R'&&!n&&!esc)return '';if(z==='R'&&!n)return `<section class="sec"><h3><span>${l}</span><span>${esc}</span></h3><p class="dim">${esc} ${esc===1?'item escondido':'itens escondidos'}: o edital exige morar ou atuar em outra cidade. Ligue o filtro "exige morar em outra cidade" para ver.</p></section>`;return `<section class="sec"><h3><span>${l}</span><span>${n}</span></h3><div class="rows">${gs.map(grupo).join('')||'<p class="dim">Nada aqui.</p>'}</div></section>`}).join('');
+ if(!total)h=`<p class="dim vz">${busca?'Nada encontrado com esse texto.':'Os filtros escondem todos os itens.'} ${off.size&&!busca?'<button class="lk2" type="button" data-limpa="f">Ligar todos os filtros</button>':''}</p>`+(busca?'':h);
  list.innerHTML=h;
  const it0=items.find(i=>i.id===sel),fs=!!(it0&&narrow());
  full.hidden=!fs;root.classList.toggle('ifull',fs);
@@ -502,10 +575,9 @@ function render(){
  openAnim=false;popAnim=false;
  if(refocus){const el=document.querySelector(refocus);if(el)el.focus({preventScroll:true});refocus=null}
  
- const n=items.filter(i=>i.st==='novo'&&!(i.prev&&i.cron[0][1]>today)).length;bang.textContent='! '+n;bang.style.display=n?'':'none';
+ const n=items.filter(i=>i.st==='novo'&&!(i.prev&&i.pz.ini>today)).length;bang.textContent='! '+n;bang.style.display=n?'':'none';
  foot.textContent='Dúvida sobre um símbolo? Abra a Legenda, no topo da página.';
 }
-layEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b){lay=b.dataset.l;keep();render()}});
 // gaveta de filtros (celular e tablet): abre pelo botão fixo; fecha no "Fechar", no fundo escuro ou com Esc
 const fbtn=document.getElementById('fbtn'),fback=document.getElementById('fback');
 function sheet(on){root.classList.toggle('fopen',on);fbtn.setAttribute('aria-expanded',on);if(on){const c=famEl.querySelector('[data-fclose]');c&&c.focus()}else fbtn.focus()}
@@ -516,6 +588,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&root.classList.cont
 famEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
  if(b.dataset.fclose){sheet(false);return}
  if(b.dataset.close){const p=items.find(i=>i.id===sel);if(p&&p.upd){p.upd='';save()}sel=null;frozen=null;render();return}
+ if(b.dataset.fam){const f=b.dataset.fam;fechadas.has(f)?fechadas.delete(f):fechadas.add(f);try{LS.setItem('mural-fam',JSON.stringify([...fechadas]))}catch(e){}render();famEl.querySelector(`[data-fam="${f}"]`).focus({preventScroll:true});return}
+ if(b.dataset.so){const f=b.dataset.so,v=b.dataset.v,tags=FAM.find(x=>x[0]===f)[2],todos=soEste(f,v,tags);for(const[t]of tags)todos||t===v?off.delete(key(f,t)):off.add(key(f,t));keep();render();famEl.querySelector(`[data-so="${f}"][data-v="${CSS.escape(v)}"]`).focus({preventScroll:true});return}
  if(b.dataset.all){off.clear();if(b.dataset.all==='off')for(const[f,,tags]of FAM)for(const[v]of tags)off.add(key(f,v));keep();render();return}
  const f=b.dataset.f,v=b.dataset.v,ed=items.find(i=>i.id===sel);
  if(ed)setTag(ed,f,v);else{const k=key(f,v);
@@ -525,8 +599,17 @@ famEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)retu
    for(const[g,get,tags]of FAM){if(g===f||!tags.every(([t])=>off.has(key(g,t))))continue;for(const i of alvo)for(const t of vals(get,i))off.delete(key(g,t))}
   }else off.add(k);keep()}
  render()});
+function fecha(){const p=items.find(i=>i.id===sel);if(p&&p.upd){p.upd='';save()}sel=null;frozen=null;pick=null}
+function limpaF(){off.clear();keep();render()}
+document.getElementById('aviso').addEventListener('click',e=>{if(e.target.closest('[data-limpa]'))limpaF()});
+const qEl=document.getElementById('q'),ordEl=document.getElementById('ord');ordEl.value=ord;
+qEl.addEventListener('input',()=>{busca=rx(qEl.value);if(sel)fecha();render()});
+qEl.addEventListener('keydown',e=>{if(e.key==='Escape'&&qEl.value){e.stopPropagation();e.preventDefault();qEl.value='';busca='';render()}});
+ordEl.addEventListener('change',()=>{ord=ordEl.value;try{LS.setItem('mural-ord',ord)}catch(e){}if(sel)fecha();render()});
 function act(e){
  {const t=e.target.closest('[data-row],[data-st],[data-av],[data-z]');if(t){const a=['data-row','data-st','data-av','data-z'].find(x=>t.hasAttribute(x));const box=t.closest('.item');refocus=(box&&a!=='data-row'?`.item[data-id="${CSS.escape(box.dataset.id)}"] `:'')+`[${a}="${CSS.escape(t.getAttribute(a))}"]`}}
+ const ma=e.target.closest('[data-mais]');if(ma){const k=ma.dataset.mais;if(ma.getAttribute('aria-expanded')==='true'){abertos.delete(k);if(sel&&ma.nextElementSibling?.querySelector('[aria-current=true]'))fecha()}else abertos.add(k);refocus=`[data-mais="${CSS.escape(k)}"]`;render();return}
+ if(e.target.closest('[data-limpa]')){limpaF();return}
  const sb=e.target.closest('[data-st]');if(sb){const it=items.find(i=>i.id===sb.closest('.item').dataset.id);const v=sb.dataset.st;snap(it);it.st=it.st===v?'novo':v;save();pick=null;render();toast(`Status: ${stName(it)}.`);return}
  const av=e.target.closest('[data-av]');if(av){const it=items.find(i=>i.id===av.closest('.item').dataset.id);const v=av.dataset.av;snap(it);it.dec=it.dec===v?'':v;save();pick=null;render();toast(it.dec==='fav'?'Marcado como favorito.':it.dec==='sem'?'Marcado como sem chance.':'Avaliação retirada.');return}
  if(e.target.closest('[data-money],[data-cid],[data-km],[data-mot]'))return;
@@ -549,7 +632,7 @@ function act(e){
   render();
   // ao trocar de item, o cartão de cima fecha e a linha "sobe": rola até a linha aberta se ela saiu da tela ou o cartão não cabe
   requestAnimationFrame(()=>{if(full.innerHTML)return;const row=[...list.querySelectorAll('button.row')].find(b=>b.dataset.row===id);if(!row)return;
-   const b=row.getBoundingClientRect(),op=row.nextElementSibling,ob=op&&op.getBoundingClientRect();
+   const b=row.getBoundingClientRect(),op=row.parentElement.nextElementSibling,ob=op&&op.getBoundingClientRect();
    if(b.top<0||(ob?ob.bottom:b.bottom)>innerHeight)row.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})});
   return}
  const art=e.target.closest('.item');if(!art)return;const it=items.find(i=>i.id===art.dataset.id);
@@ -565,7 +648,7 @@ document.addEventListener('keydown',e=>{if(e.key!=='Escape'||document.querySelec
  else if(sel){const p=items.find(i=>i.id===sel);if(p&&p.upd){p.upd='';save()}refocus=`[data-row="${CSS.escape(sel)}"]`;sel=null;frozen=null;render()}});
 list.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.target.closest('button'))act(e)});
 // legenda: desenhada pelas mesmas funções da lista, para nunca ficar desatualizada
-const LEGST={novo:'Chegou e você ainda não decidiu. A parte vermelha encolhe e fica cinza conforme o prazo de inscrição passa.',inscrever:'Você quer participar e ainda não se inscreveu.',inscrito:'Você já se inscreveu.',descartado:'Não serve para você. Vai para o fim da lista.'};
+const LEGST={novo:'Chegou e você ainda não decidiu. A parte vermelha encolhe e fica cinza conforme o prazo passa.',inscrever:'Você quer participar e ainda não se inscreveu.',inscrito:'Você já se inscreveu.',descartado:'Não serve para você. Vai para o fim da lista.'};
 function legenda(){const L=(a,b)=>`<li><span class="lgi">${a}</span><span>${b}</span></li>`;
  document.getElementById('legbody').innerHTML=`<h3>Bandeiras (status)</h3><ul class="lgl">${Object.keys(ST).map(k=>L(flag(k,null),LEGST[k])).join('')}</ul><h3>Prêmios que abrem todo ano (calendário)</h3><ul class="lgl">${L(flag('novo',null,1),'Recorrente que você ainda não decidiu (borda vermelha). Vale para o cartão previsto e para o edital real quando ele sai.')}${L(flag('inscrever',null,1),'Recorrente que você quer fazer (borda amarela).')}${L(flag('inscrito',null,1),'Recorrente em que você já se inscreveu (borda verde).')}${L(flag('descartado',null,1),'Recorrente descartado: fica lilás até sair o próximo edital.')}</ul><p class="dim">O mural marca sozinho como recorrente o que está no calendário e o que tem número de edição ou ano no nome (ex.: 4º Prêmio, Jam #5, Jam 2027). Para marcar ou desmarcar um item, abra-o e use a tag "recorrente" em Tipo.</p>
  <h3>Sinais</h3><ul class="lgl">${L(quest(30),'Novidade: item novo no mural, retificação ou documento novo. Some quando você abre e fecha o item.')}${L(money({premio:3000}),'Prêmio. Amarelo até R$ 5 mil, laranja até R$ 10 mil e laranja forte acima disso.')}${L(money({salario:5200}),'Salário ou bolsa mensal.')}${L(sign({cid:'Goiânia-GO',km:210}),'Cidade e distância em linha reta a partir de Rio Verde.')}${L(heart(28),'Favorito.')}${L('<span class="stamp mini">Sem chance</span>','Você acha que não tem chance.')}${L('<span class="rsd">exige morar em outra cidade</span>','O edital pede residência em outro município. Fica escondido por padrão.')}</ul>
@@ -574,23 +657,24 @@ const dl=document.getElementById('dlg-leg'),dd2=document.getElementById('dlg-dad
 for(const d of [dl,dd2])d.addEventListener('click',e=>{if(e.target===d||e.target.closest('[data-x]'))d.close()});
 document.getElementById('blg').addEventListener('click',()=>{legenda();dl.showModal()});
 document.getElementById('bdados').addEventListener('click',()=>dd2.showModal());
-try{if(!localStorage.getItem('mural-leg-vista')){localStorage.setItem('mural-leg-vista','1');legenda();dl.showModal()}}catch(e){}
+try{if(!LS.getItem('mural-leg-vista')){LS.setItem('mural-leg-vista','1');legenda();dl.showModal()}}catch(e){}
 // tema: escola (quadro de giz) ou padrão (limpo); nada muda de lugar, só a pele
 const bskin=document.getElementById('bskin');
 const skin=()=>{const p=root.dataset.skin==='padrao';bskin.innerHTML='Tema<span class="hm">: '+(p?'padrão':'escola')+'</span>';bskin.setAttribute('aria-label','Tema atual: '+(p?'padrão':'escola')+'. Clique para trocar.')};skin();
-bskin.addEventListener('click',()=>{if(root.dataset.skin==='padrao')delete root.dataset.skin;else root.dataset.skin='padrao';try{localStorage.setItem('mural-tema',root.dataset.skin||'escola')}catch(e){}skin()});
+bskin.addEventListener('click',()=>{if(root.dataset.skin==='padrao')delete root.dataset.skin;else root.dataset.skin='padrao';try{LS.setItem('mural-tema',root.dataset.skin||'escola')}catch(e){}skin()});
 // meus dados: cópia de segurança por copiar e colar (o navegador do Claude bloqueia downloads)
-const KEYS=['mural-itens-r','mural-itens2-r','mural-off','mural-lay','mural-visto','mural-res-ini','mural-tema','mural-rec'];
-document.getElementById('bcopy').addEventListener('click',()=>{let d={};try{for(const k of KEYS){const v=localStorage.getItem(k);if(v!==null)d[k]=v}}catch(e){}
+const KEYS=['mural-itens-r','mural-itens2-r','mural-off','mural-visto','mural-res-ini','mural-tema','mural-rec','mural-ord','mural-fam'];
+document.getElementById('bcopy').addEventListener('click',()=>{let d={};try{for(const k of KEYS){const v=LS.getItem(k);if(v!==null)d[k]=v}}catch(e){}
  const txt=JSON.stringify({mural:1,data:new Date().toLocaleDateString('pt-BR'),d}),m=document.getElementById('copymsg'),ta=document.getElementById('restxt');
  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>{m.textContent='Copiado. Cole num lugar seguro (e-mail, nota).'},()=>{ta.value=txt;ta.select();m.textContent='Não deu para copiar sozinho: o texto está na caixa abaixo, selecionado.'})});
-document.getElementById('brest').addEventListener('click',()=>{const m=document.getElementById('restmsg');try{const o=JSON.parse(document.getElementById('restxt').value);if(!o||o.mural!==1||!o.d)throw 0;for(const k of KEYS)localStorage.removeItem(k);for(const[k,v]of Object.entries(o.d))if(KEYS.includes(k))localStorage.setItem(k,v);location.reload()}catch(e){m.textContent='Esse texto não é uma cópia de segurança do mural.'}});
+document.getElementById('brest').addEventListener('click',()=>{const m=document.getElementById('restmsg');try{const o=JSON.parse(document.getElementById('restxt').value);if(!o||o.mural!==1||!o.d)throw 0;for(const k of KEYS)LS.removeItem(k);for(const[k,v]of Object.entries(o.d))if(KEYS.includes(k))LS.setItem(k,v);location.reload()}catch(e){m.textContent='Esse texto não é uma cópia de segurança do mural.'}});
+if(NOVA){document.getElementById('teste').hidden=false;document.title='Teste: '+document.title}
 render();
 })();
 
 (()=>{const b=document.getElementById('resetall');let t;b.addEventListener('click',()=>{
  if(!b.classList.contains('warn')){b.classList.add('warn');b.textContent='Clique de novo para apagar tudo';t=setTimeout(()=>{b.classList.remove('warn');b.textContent='Apagar minhas marcações'},4000);return}
- clearTimeout(t);try{['mural-itens-r','mural-itens2-r','mural-off','mural-lay','mural-visto','mural-res-ini','mural-rec'].forEach(k=>localStorage.removeItem(k))}catch(e){}
+ clearTimeout(t);try{['mural-itens-r','mural-itens2-r','mural-off','mural-visto','mural-res-ini','mural-rec','mural-ord','mural-fam'].forEach(k=>LS.removeItem(k))}catch(e){}
  location.reload()})})();
 </script>
 </body>

@@ -249,6 +249,7 @@ def main():
         it = antigos.pop(k)
         fora[k] = {"t": it["t"], "cid": it["cid"], "url": it["url"], "palavra": "IA: não é oportunidade com inscrição", "em": agora, "item": it}
         filtrados += 1
+    fonte_itchio.completar_datas(antigos.values())  # jams guardadas sem a data oficial de envio
     for i in antigos.values():
         completar_valor(i)
         marcar_residencia(i)
