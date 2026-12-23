@@ -1,5 +1,259 @@
 [
  {
+  "id": "minc:assuntos/noticias/escult-abre-inscricoes-para-curso-de-portugues-voltado-a-produtores-culturais-estrangeiros",
+  "fonte": "MinC",
+  "orgao": "Ministério da Cultura",
+  "esfera": "federal",
+  "t": "Escult abre inscrições para curso de português para produtores culturais estrangeiros",
+  "d": [
+   "Curso gratuito de português a distância, com 160 horas, do MinC com a Unipampa, para profissionais estrangeiros que vivem ou pretendem atuar no mercado cultural brasileiro. Inscrições até 8 de março de 2027.",
+   "Por que interessa: Curso de educação a distância, embora seja de língua portuguesa e voltado ao setor cultural, sem ligação direta com jogos ou tecnologia."
+  ],
+  "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/escult-abre-inscricoes-para-curso-de-portugues-voltado-a-produtores-culturais-estrangeiros",
+  "cid": "Nacional",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [],
+  "cron": [
+   [
+    "Inscrições",
+    null,
+    "2027-03-08",
+    "as"
+   ]
+  ],
+  "publicado": "2026-12-22",
+  "texto_aviso": "Fonte: Ministério da Cultura (notícia publicada em 2026-12-22).\nTítulo: Escult abre inscrições para curso de português voltado a produtores culturais estrangeiros\nResumo: Formação gratuita, realizada pelo MinC em parceria com a Unipampa, é oferecida na modalidade a distância e tem carga horária de 160 horas\nTexto: id=\"content-core\">\n Estão abertas as inscrições para o curso Português como Língua Adicional para Produtores Culturais, nova formação da Escola Solano Trindade de Cultura e Economia Criativa (Escult), iniciativa do Ministério da Cultura (MinC), em parceria com a Universidade Federal do Pampa (Unipampa).\n Gratuito e oferecido na modalidade de educação a distância (EaD), o curso tem carga horária de 160 horas e é destinado a profissionais estrangeiros que vivem no Brasil ou que pretendem atuar no mercado cultural brasileiro. A proposta é ampliar o domínio da língua portuguesa, contribuindo para a comunicação no cotidiano e para o desenvolvimento de atividades profissionais no setor cultural.\n A formação aborda o português brasileiro a partir de situações reais da vida e do trabalho na cultura. Ao longo das aulas, os participantes aprendem a se apresentar, resolver questões cotidianas relacionadas a transporte, saúde e compras, dialogar com artistas e instituições, além de reconhecer diferentes sotaques e expressões regionais.\n O conteúdo também contempla conhecimentos específicos do campo cultural, como patrimônio, diversidade cultural, políticas públicas, mecanismos de fomento e financiamento. Os estudantes terão contato, ainda, com orientações para interpretar editais, elaborar relatórios e produzir pareceres, competências importantes para a atuação profissional no setor.\n Com percurso que vai do nível básico ao intermediário consolidado, a formação combina atividades autoinstrucionais, que podem ser realizadas no ritmo de cada estudante, com encontros ao vivo para acolhimento, orientação e esclarecimento de dúvidas.\n A coordenação acadêmica é da Unipampa. O conteúdo foi elaborado pelas professoras Aden Rodrigues Pereira e Clara Zeni Camargo Dornelles, reunindo pesquisa acadêmica e experiência no ensino de línguas às políticas públicas de formação e qualificação profissional do Ministério da Cultura.\n A iniciativa integra as ações da Escult voltadas à ampliação do acesso à formação e à qualificação no campo da cultura, considerando a diversidade de públicos e as demandas dos profissionais que atuam no setor.\n Serviço \nCurso: Português como Língua Adicional para Produtores Culturais\nModalidade: Educação a distância (EaD)\nCarga horária: 160 horas\nInscrições: até 8 de março de 2027\nOnde se inscrever: https://escult.cultura.gov.br/ \n Categoria \n Cultura, Artes, História e Esportes \n Tags: SEC BRASIL CRIATIVO FORMACAO ESCULT \n <div",
+  "entrou": "2026-12-23T06:42",
+  "atualizado": "2026-12-23T06:42",
+  "upd": "Item novo no mural (coleta de 23/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:kbgamesassets-holiday-wasteland-jam",
+  "fonte": "itch.io",
+  "orgao": "kb-gamesassets.itch.io",
+  "esfera": "",
+  "t": "KBGames/Assets Holiday Wasteland jam",
+  "d": [
+   "Game jam de jogos pós-apocalípticos (sobrevivência, ação, estratégia ou RPG) com envio de 28/12/2026 a 04/01/2027. Prêmios são ferramentas de desenvolvimento Godot 4, sem dinheiro. Votação da comunidade.",
+   "Por que interessa: Game jam de jogos digitais em Godot e outras engines, alinhada ao desenvolvimento de jogos."
+  ],
+  "url": "https://itch.io/jam/kbgamesassets-holiday-wasteland-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-28",
+    "2027-01-04",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://kb-gamesassets.itch.io.\nTítulo: KBGames/Assets Holiday Wasteland jam\nEnvio dos jogos: 2026-12-28 a 2027-01-04\nTexto: class=\"jam_content user_formatted\"> Welcome to the KBGames Holiday Wasteland Jam!\n Build a post-apocalyptic survival, action, strategy, or RPG game over the holiday week! Any game engine is welcome (Godot, Unity, GameMaker, etc.), and solo devs or teams are free to join.\n Follow KBGames on itch.io & subscribe on YouTube for jam updates, free asset drops, and a winner showcase video!\n Free Starter Asset Packs (Optional)\n Jump straight into building with my free Post-Apocalyptic 2D Isometric packs:\n • Post-Apocalyptic 2D Survivors & Zombies (Free)\n • Post-Apocalyptic 2D Warehouse Props (Free)\n • Post-Apocalyptic 2D Mega-Tileset Pack (Free)\n • Bonus: Post-Apocalyptic 2D Wasteland Props (36 Sprites) — 70% off ($0.59) through Jan 1!\n (You are also completely free to use any other art, 3D models, or audio you have the legal rights to use.)\n Prizes (Top 3 Ranked Games)\n Winners are decided automatically by community voting and featured in a KBGames YouTube showcase video, plus receive free full-access keys to my Godot 4 Developer Tools:\n • 1st Place: QuickPlacer (Advanced 3D Asset & Physics Brush for Godot 4) + QuickJuice + HSM Core\n • 2nd Place: QuickJuice (Instant Game Feel Framework for Godot 4) + HSM Core\n • 3rd Place: HSM Core (Hierarchical State Machine for Godot 4)\n Rules\n • Theme: Post-Apocalyptic / Wasteland Survival\n • Engines: Any game engine is allowed (2D or 3D)\n • Teams: Solo or teams up to 4 people\n • Assets: Pre-made assets, fonts, and audio are allowed as long as you have the rights to use them\n • Content: Keep it safe for work—no NSFW, hate speech, or stolen projects",
+  "entrou": "2026-12-23T06:42",
+  "atualizado": "2026-12-23T06:42",
+  "upd": "Item novo no mural (coleta de 23/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:promptjamv1",
+  "fonte": "itch.io",
+  "orgao": "yazorius.itch.io",
+  "esfera": "",
+  "t": "PromptJam v1.00 - game jam só com jogos gerados por IA",
+  "d": [
+   "Game jam em que os jogos devem ser criados exclusivamente por IA a partir de um único prompt, enviado como arquivo de texto. Jogo em um HTML único (<200 KB), com menu, autosave, opções e 11 idiomas. Envio de 2027-01-01 a 2027-01-31. Tema revelado em dezembro. Sem prêmio em dinheiro informado.",
+   "Por que interessa: Game jam sobre jogos digitais gerados por IA, relacionada a desenvolvimento de jogos e engenharia de prompts."
+  ],
+  "url": "https://itch.io/jam/promptjamv1",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-01",
+    "2027-01-31",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://yazorius.itch.io.\nTítulo: PromptJam v1.00\nEnvio dos jogos: 2027-01-01 a 2027-01-31\nTexto: class=\"jam_content user_formatted\"> ENGLISH\n Written in French, with versions also available in English, German, Spanish, Italian, Ukrainian, Norwegian, Hindi, Chinese, Korean, and Japanese. Scroll down to find the language that suits you best. Translations are AI-generated.\n ---------------------------\n AI has come to play a massive role in the creative process—from visual assets, concepts, sound, and music, to the code that brings it all together. In one way or another, human roles are being entirely replaced by text-based prompts designed to be interpreted by an AI. Taking this a step further, we are now seeing projects in game jams that are generated in their entirety from a single prompt. While some jams permit the use of AI, this level of total AI-driven generation creates a conflict with developers who build their projects by hand—whether or not they use AI as an assistive tool. These AI-generated games—which are often closer to prototypes than finished products—rely on a different set of capabilities than other entries in a game jam. That is why I am proposing a game jam dedicated specifically to them: the \"PromptJam.\"\n In this jam, only projects created exclusively via AI are permitted. Participants must include the single prompt used to generate their project as a text file on their game page. There is no opportunity to go back and refine the project through successive layers of human intervention; the prompt must be a single, unified input (though you may ask the AI to synthesize multiple previous steps into one final prompt). This prompt will be submitted to OpenAI to verify its validity. Participants are encouraged to explore each other’s techniques to improve their own prompt-writing skills. Games must be submitted as a single HTML file (<200ko), with no external assets; everything—from shapes and colors to animations, translations, sound, music, and even AI-generated voiceovers (if the prompt engineer chooses to include them)—must be calculated in real time.\n Each user may submit only one project. Choose carefully, selecting the project that best demonstrates your prompt engineering skills. Every entry must include support for the following languages: English, French, German, Spanish, Italian, Ukrainian, Norwegian, Hindi, Chinese, Korean, and Japanese (take advantage of the fact that AI can handle translations automatically). Each game must feature a main menu, an auto-save system, and an options menu—including language selection, volume controls, and any other features the prompt engineer decides to implement.\n Games will be evaluated based on several criteria:\n - Prompt quality (the most important factor)\n - Adherence to the theme\n - Quality, coherence, and engagement of the resulting game\n - Visual quality and originality\n - Audio quality and originality\n - Quality of the game’s presentation page (text—in any language—images, color scheme, etc.)\n The jury will consist solely of me. My administrative decisions, critiques, comments, and scores are final. Participants have one month to generate and upload their games. The testing and voting phase will span two months (as I am the sole judge and the number of participants is unknown, the end date for voting may be adjusted accordingly).\n THEME /Diversifiers :\nThe theme and \"diversifiers\" (optional constraints/modifiers) will be revealed at the end of December.\n -------------------------------------------------------------------------------------------------------------------------------------------\n FRANÇAIS\n Rédigé en français ; des versions sont également disponibles en anglais, allemand, espagnol, italien, ukrainien, norvégien, hindi, chinois, coréen et japonais. Faites défiler la page pour trouver la langue qui vous convient le mieux. Les traductions sont générées par une intelligence artificielle.\n ---------------------------\n L'intelligence artificielle joue désormais un rôle majeur dans le processus de création, qu'il s'agisse d'éléments visuels, de concepts, de sons, de musique ou du code qui permet d'assembler le tout. Dans certains cas, des rôles traditionnellement tenus par des humains sont entièrement remplacés par des instructions textuelles (« prompts ») conçues pour être interprétées par une IA. Poussant cette logique plus loin, on voit apparaître, lors de « game jams », des projets générés intégralement à partir d'une seule instruction. Si certaines de ces compétitions autorisent l'usage de l'IA, une génération entièrement automatisée crée un décalage avec les développeurs qui conçoivent leurs projets manuellement — qu'ils utilisent ou non l'IA comme simple outil d'assistance. Ces jeux générés par IA — souvent plus proches de prototypes que de produits finis — reposent sur des compétences différentes de celles mobilisées par les autres participants. C'est pourquoi je propose une « game jam » qui leur est spécifiquement dédiée : la « PromptJam ».\n Dans cette « jam », seuls les projets créés exclusivement via une IA sont admis. Les participants doivent inclure, sur la page de leur jeu, un fichier texte contenant l'instruction unique ayant servi à générer le projet. Il n'est pas possible de revenir en arrière pour affiner le projet par des interventions humaines successives ; l'instruction doit constituer une entrée unique et unifiée (bien qu'il soit possible de demander à l'IA de synthétiser plusieurs étapes préalables en une instruction finale). Cette instruction sera soumise à OpenAI afin d'en vérifier la validité. Les participants sont encouragés à explorer les techniques des uns et des autres pour perfectionner leurs propres compétences en matière de rédaction d'instructions (« prompt engineering »). Les jeux doivent être soumis sous la forme d'un fichier HTML unique (<200ko), sans ressources externes ; tout — des formes et couleurs aux animations, traductions, sons, mus",
+  "entrou": "2026-12-23T06:42",
+  "atualizado": "2026-12-23T06:42",
+  "upd": "Item novo no mural (coleta de 23/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:joystix-dtu-winter-game-jam",
+  "fonte": "itch.io",
+  "orgao": "toonshifters.itch.io",
+  "esfera": "",
+  "t": "JoyStix DTU Winter Game Jam 2026",
+  "d": [
+   "Game jam online de uma semana para estudantes e desenvolvedores indie da Índia. Tema revelado em 24/12/2026; criação de 25 a 31/12. Inscrição obrigatória no Unstop. Prêmio: ₹5.000 em produtos (sem conversão).",
+   "Por que interessa: Game jam de desenvolvimento de jogos completos, com inscrição aberta, mas restrita a estudantes e indies da Índia e feita em inglês; é preciso se cadastrar no Unstop."
+  ],
+  "url": "https://itch.io/jam/joystix-dtu-winter-game-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "Revelação do tema",
+    "2026-12-24",
+    "2026-12-24",
+    "a"
+   ],
+   [
+    "Período de desenvolvimento do jogo",
+    "2026-12-25",
+    "2026-12-31",
+    "o"
+   ],
+   [
+    "envio dos jogos",
+    "2026-12-31",
+    "2027-01-05",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://toonshifters.itch.io.\nTítulo: JoyStix DTU Winter Game Jam 2026\nEnvio dos jogos: 2026-12-31 a 2027-01-05\nTexto: class=\"jam_content user_formatted\"> \r\n JoyStix (DTU) Presents \r\n Winter Game jam\n Winter Game Jam 2026\n A week-long online game development challenge open to students and indie developers across India .\r\n Participants will have a limited time to conceptualize, design, and build a complete game based on the announced jam theme .\r\n Theme: To be announced (theme is not decided yet and will be revealed when the jam begins).\n Theme Revealed: 24th December 2026 | Build Time: 25th – 31st December 2026 \n RULES\n Plagiarism: Strictly prohibited.\n Timeline: Game must be built entirely during 25–31 December 2026.\n Theme: Games must implement the announced theme.\n Assets: You may reuse your own assets or 3rd party assets only if you have commercial usage rights.\n Team Size: 1–5 members.\n JUDGING CRITERIA (90 points)\n Originality - 15 points\n Theme Implementation - 20 points\n Visuals & Asset Harmony - 20 points\n Gameplay & Fun Factor - 20 points\n Polish & Completeness - 15 points\n SUBMISSION PROCESS\n ⚠️ IMPORTANT: The entry will be considered invalid if the participant has not registered on Unstop.\r\n The submission requires documentation including credits, assets, and compiled game (Optional but recommended: Upload a Git repository link).\n Submission Page Must Include: \r\n Overview: Title, Genre, brief gameplay description.\n Visuals: Screenshots, concept art, or gameplay videos.\n Narrative: Brief synopsis (if applicable).\n Technical: Game engine, tools, and technologies used.\n PRIZES\n Prize Pool: ₹5,000 (In-Kind)\n Register on Unstop: https://unstop.com/p/undecided-dtu-new-delhi-1870928 \n Join WhatsApp Group: https://chat.whatsapp.com/IbogBslADOZ7pwLzvJ1zmb",
+  "entrou": "2026-12-23T06:42",
+  "atualizado": "2026-12-23T06:42",
+  "upd": "Item novo no mural (coleta de 23/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:iguwinterjam2027",
+  "fonte": "itch.io",
+  "orgao": "jules-makes-games.itch.io",
+  "esfera": "",
+  "t": "IGU Winter Jam 2027",
+  "d": [
+   "Game jam online da Indie Game Utopia. Crie um jogo entre 11 e 25 de janeiro de 2027. Votação depois, resultado em 1 de fevereiro. Prêmio: cargo no Discord e chave itch.io de até US$ 30 (cerca de R$ 165).",
+   "Por que interessa: Game jam de criação de jogos, com inscrição aberta e tema relacionado a jogos digitais."
+  ],
+  "url": "https://itch.io/jam/iguwinterjam2027",
+  "cid": "Online",
+  "km": null,
+  "premio": 165,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-11",
+    "2027-01-25",
+    "o"
+   ],
+   [
+    "Anúncio do vencedor",
+    "2027-02-01",
+    null,
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://jules-makes-games.itch.io.\nTítulo: IGU Winter Jam 2027\nEnvio dos jogos: 2027-01-11 a 2027-01-25\nTexto: class=\"jam_content user_formatted\"> Welcome to the IGU Winter Jam!\n This is the sixteenth Indie Game Utopia game jam, and the goal is simple. You will have from Jan. 11 at 12:00 PM CEST to Jan. 25 at 12:00 PM CEST to create a game. After that, all participants will be able to vote on each other's entries, and the winner will be announced on Feb. 1. \n The theme of the jam will be announced when the jam starts! \n Joining the jam: \n To join, click the \"join jam\" button, and consider joining the Discord server or the Revolt/Stoat server if you're not already a member. Joining the server is optional, but if you don't, you have to tell us how we can contact you if you win. After joining, you can start working on your submission on your own or find people in the server to form a team.\n Prizes: \n A special \"Game Jam Winner\" role in the Discord and Stoat servers to let everyone know that you won the jam.\n An itch.io key for a game of the winner's choosing. The maximum price is $30, and if the winning submission is created by a team, all team members can pick a prize for themselves.\n Rules: \n Respect each other.\n No harassment. This includes stalking, sending death threats, unwanted sexual advances, doxxing, personal attacks or attempting to bait others, among other things.\n No hate speech. This includes sexist, racist, homophobic, biphobic, transphobic, ableist, antisemitic or classist language or calling for violence against a person or group of people, among other things. When this is targeted at another person in the game jam, it counts as harassment.\n No NSFW submissions.\n Each participant only gets one submission.\n No low-effort content. This includes spam, asset flips and \"troll\" submissions that have no real substance other than an attempt to be offensive or shocking.\n No submissions that contain illegal material.\n No submissions that require additional hardware, like VR games or games that can only be played with a controller, because not everyone has those devices and all participants should be able to play each game that gets submitted.\n No submissions that require you to download additional files that don't come with the game.\n No NFT or crypto stuff. This includes submissions that promote NFTs or links to sites where you can buy or sell them.\n All submissions can only be submitted to this game jam.\n All game assets must either be your own work, other pe ople's work that you have been given permission to use (in which case, evidence of the creator granting permission has to be provided) or work that is in the public domain/falls under a license that allows you to use it. The original creator(s) must be properly credited on the game page.\n If you are found to be using stolen or AI-generated assets in your submission, your submission will be disqualified. This includes assets in the game itself as well as the game's Itch.io page and all other promotional materials.\n If we suspect that you are using stolen or AI-generated assets, we might ask for proof that you're not, and failure to cooperate with us on this will lead to disqualification and a ban from future jams. It is your own responsibility as a participant, not ours, to vet all third-party assets to ensure that none of them are AI-generated assets. \n Using generative AI in any capacity will lead to disqualification and a ban from future jams. \n For team projects, we have a 1-submission-per-team rule, and all team members must be clearly specified on the game page and in the submission. Refusal to do this will lead to disqualification. Using sockpuppet accounts will lead to disqualification and a ban from future jams.\n The main point here is to have fun. It's fine to have a bit of fun competition, but keep it friendly, don't let it get to the point where it gets toxic.\n As stated at the top of the page, all submissions must be games created after the game jam starts. The same goes for the assets (except for third-party assets)\n The four criteria that the game will be rated on: \n Fun: How fun is the game to play and does it have replay value?\n Graphics: How good does it look?\n Music / Sound Design: How good is the music and the sound effects?\n Concept: How interesting is the concept?\n Link to the Indie Game Utopia Discord server \n Link to the Indie Game Utopia Stoat server \n Legal notes: \n After the jam is over, all participants retain ownership of their work. Feel free to keep working on your game after the jam is over. By joining, you agree to the terms and conditions outlined on this page, and you agree that you are responsible for the content you submit to this game jam.",
+  "entrou": "2026-12-23T06:42",
+  "atualizado": "2026-12-23T06:42",
+  "upd": "Item novo no mural (coleta de 23/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "secultgo:secult-goias-abre-selecao-de-pareceristas-para-avaliacao-de-projetos-audiovisuais",
+  "fonte": "Secult GO",
+  "orgao": "Secretaria de Estado da Cultura de Goiás",
+  "esfera": "estadual",
+  "t": "Secult Goiás abre seleção de pareceristas para avaliação de projetos audiovisuais",
+  "d": [
+   "Seleção de 12 pareceristas audiovisuais com bolsa de R$ 5 mil, paga em duas parcelas. Exige 3 anos de atuação no audiovisual e residência no Brasil. Inscrições até 5/1/2027 pela plataforma Plateia Editais da UFG.",
+   "Por que interessa: Bolsa de extensão em avaliação de projetos audiovisuais, com curso de capacitação de 20 horas; relacionado a fomento cultural e audiovisual, sem relação direta com jogos ou software."
+  ],
+  "url": "https://goias.gov.br/cultura/secult-goias-abre-selecao-de-pareceristas-para-avaliacao-de-projetos-audiovisuais/",
+  "cid": "Goiânia-GO",
+  "km": 210,
+  "premio": null,
+  "salario": 5000,
+  "tipos": [
+   "fomento"
+  ],
+  "cron": [
+   [
+    "Esclarecimento de dúvidas",
+    "2026-12-21",
+    "2026-12-22",
+    "o"
+   ],
+   [
+    "Inscrições",
+    "2026-12-23",
+    "2027-01-05",
+    "as"
+   ]
+  ],
+  "publicado": "2026-12-22",
+  "texto_aviso": "Fonte: Secretaria de Estado da Cultura de Goiás (notícia oficial).\nTítulo: Secult Goiás abre seleção de pareceristas para avaliação de projetos audiovisuais\nTexto: Edital oferece 12 bolsas de R$ 5 mil e prevê curso gratuito de capacitação, em parceria com a UFG e a Fundação RTVE\n A Secretaria de Estado da Cultura de Goiás (Secult) publicou, nesta segunda-feira (21/12), o edital de seleção de pareceristas para atuar na avaliação de projetos inscritos nos editais de Produção e Comercialização do Programa Arranjos Regionais FSA – Goiás 2026. A iniciativa, realizada em parceria com a Universidade Federal de Goiás (UFG) e a Fundação Rádio e Televisão Educativa e Cultural (Fundação RTVE), oferece 12 bolsas de extensão no valor de R$ 5 mil cada.\n O período para esclarecimento de dúvidas sobre o edital será nesta segunda e terça-feira (21 e 22/12). Já as inscrições são gratuitas e poderão ser realizadas desta quarta-feira (23/12) ao dia 5 de janeiro de 2027, até as 18h, exclusivamente pela plataforma Plateia Editais, da UFG, por meio do link: https://web.ufg.br/plateia-editais/#/edital/sp-pareceristas-arranjos-regionais-fsa-goias .\n Podem participar pessoas com 18 anos ou mais, residentes no Brasil, que comprovem pelo menos três anos de atuação profissional no setor audiovisual. São aceitas experiências em áreas como direção, roteiro, produção, montagem, fotografia, direção de arte, animação, comercialização de filmes, curadoria, programação de festivais, crítica cinematográfica, pesquisa, docência, avaliação de projetos e gestão pública de fomento ao audiovisual.\n Cada profissional selecionado receberá uma bolsa de extensão no valor total de R$ 5 mil, paga em duas parcelas de R$ 2,5 mil, mediante o cumprimento das atividades previstas no edital.\n Inscrições \n Para participar, os interessados devem preencher o formulário e anexar a documentação exigida na plataforma Plateia Editais. Entre os documentos solicitados estão identificação com foto e CPF, comprovante de residência, currículo Lattes, memorial de experiência e formação, comprovantes de atuação profissional e declaração de inexistência de impedimento e disponibilidade.\n O edital completo, com os critérios de seleção, a relação de documentos e o cronograma das etapas, estará disponível no site da Secult Goiás e na plataforma Plateia Editais. Dúvidas e pedidos de esclarecimento poderão ser encaminhados para o e-mail execult@ufg.br , nos dias 21 e 22 de dezembro.\n Seleção e capacitação \n Além da atuação na avaliação dos projetos, os 12 profissionais selecionados participarão de um curso de extensão on-line, com carga horária de 20 horas e certificação pela UFG. A formação será seguida de uma etapa supervisionada.\n Do total de vagas, até quatro serão destinadas a profissionais com experiência comprovada na área de animação. O processo seletivo também prevê ações afirmativas, com reserva mínima de três vagas para pessoas negras (pretas e pardas), uma para pessoas indígenas e uma para pessoas com deficiência.\n A seleção será realizada por meio de análise documental e curricular, considerando a experiência como parecerista, a formação acadêmica e o tempo de atuação profissional no audiovisual. Os candidatos deverão apresentar memorial de experiência e formação, currículo e documentação comprobatória, conforme as orientações do edital.\n Secretaria de Estado da Cultura – Governo de Goiás",
+  "entrou": "2026-12-23T06:42",
+  "atualizado": "2026-12-23T06:42",
+  "upd": "Item novo no mural (coleta de 23/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:twists-and-revelations",
   "fonte": "itch.io",
   "orgao": "qkingsoftware.itch.io",
