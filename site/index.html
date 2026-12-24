@@ -224,6 +224,11 @@ html.ifull,html.ifull body{overflow:hidden}
 .toast[hidden]{display:none}
 .toast button{min-height:40px;padding:4px 14px;font:700 15px Inter;color:#1d1d1b;background:#f4f1e8;border:0;border-radius:8px;cursor:pointer}
 @media(min-width:1001px){.toast{bottom:24px}}
+/* arte das fontes: marca oficial com o nome embaixo (ao lado, no filtro) */
+.logo.art{display:inline-flex;flex-direction:column;align-items:center;gap:2px;border:0;background:#fff;color:#1d1d1b;padding:3px 5px;line-height:1.1}
+.logo.art img{display:block;height:24px;width:auto;max-width:82px;object-fit:contain}
+.item .logo.art img{height:34px;max-width:120px}
+.chip .logo.art{flex-direction:row;gap:6px}.chip .logo.art img{height:18px}
 /* diálogos */
 .dlg{width:min(620px,94vw);max-height:88vh;border:0;border-radius:12px;padding:0 20px 20px;background:#fffdf6;color:#1d1d1b;box-shadow:0 12px 40px #0009;font:15px/1.5 Inter}
 .dlg::backdrop{background:#000a}
@@ -410,6 +415,9 @@ function quando(it){const{ini,fim}=it.pz;
  return{k:'sem',dd:null}}
 const enc=it=>quando(it).k==='enc';
 const emDias=n=>n===0?'hoje':n===1?'amanhã':n+' dias';
+// arte de cada fonte: arquivo em site/ (marca oficial). Fonte sem arquivo aqui continua só com o nome.
+const ARTE={'PNCP':'fonte-pncp.svg','DOU':'fonte-dou.svg','itch.io':'fonte-itchio.svg','Devpost':'fonte-devpost.svg'};
+const fonteArte=f=>ARTE[f]?`<span class="logo art"><img src="${ARTE[f]}" alt=""><span>${f}</span></span>`:`<span class="logo">${f}</span>`;
 // bandeira vermelha: a parte vermelha encolhe (e a cinza cresce) conforme o período de inscrição passa
 function newFrac(it){const{ini,fim}=it?it.pz:{};if(!fim)return 1;if(fim<today)return 0;if(!ini||ini>=today)return 1;return Math.min(1,(days(today,fim)+1)/(days(ini,fim)+1))}
 let gid=0;
@@ -454,7 +462,7 @@ function card(it){
   pz=`<div class="pz" title="parte escura = tempo que ainda resta"><span class="pzb"><i style="width:${Math.round(newFrac(it)*100)}%"></i></span><small>${w.dd===0?'último dia':w.dd===1?`falta 1 de ${tot} dias`:`faltam ${w.dd} de ${tot} dias`}</small></div>`}
  const dec=it.dec==='fav'?heart(40):it.dec==='sem'?'<span class="stamp">Sem chance</span>':`<svg class="nolike" width="40" height="40" viewBox="0 0 24 24" role="img" aria-label="sem marca (clique para favoritar)"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.4h2c.7-1.1 2.1-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="none" stroke="#1d1d1b" stroke-width="1.2" stroke-dasharray="2 1.6"/></svg>`;
  return `<article class="item${it.st==='descartado'?' off':''}" data-id="${it.id}">
-<div class="b1 c" data-z="Fonte" tabindex="0" role="button" aria-label="Fonte: mudar"><span class="logo">${it.fonte}</span>${pop(it,"Fonte")}</div>
+<div class="b1 c" data-z="Fonte" tabindex="0" role="button" aria-label="Fonte: mudar">${fonteArte(it.fonte)}${pop(it,"Fonte")}</div>
 <div class="b2 c" data-z="Status" tabindex="0" role="button" aria-label="Status: mudar">${flag(it.st,it)}${pop(it,"Status")}${it.upd?`<span class="qb" data-q="${it.id}" title="clique para marcar como visto">${quest(40)}</span>`:''}</div>
 <div class="b3 c" data-z="Dinheiro" tabindex="0" role="button" aria-label="Valor: mudar">${money(it)||'<span class="vazio">valor não informado</span>'}${pop(it,"Dinheiro")}</div>
 <div class="a4 r"><b tabindex="0" data-open="1">${it.t}</b></div>
@@ -514,7 +522,7 @@ function agrupa(v){const g=new Map();for(const i of v){const k=[busca?i.id:serie
 function row(it){const w=quando(it);
  const mn=it.premio?`<svg width="16" height="20" viewBox="0 0 90 96" aria-hidden="true"><path d="M32 60 L22 94 L34 86 L40 95 L46 64Z" fill="#3b6fd8"/><path d="M58 60 L68 94 L56 86 L50 95 L44 64Z" fill="#3b6fd8"/><circle cx="45" cy="40" r="34" fill="${mc(it.premio)}"/><circle cx="45" cy="40" r="20" fill="#fff9"/></svg>${brl(it.premio,1)}`:it.salario?`<svg width="24" height="14" viewBox="0 0 104 56" aria-hidden="true"><rect x="2" y="6" width="100" height="44" rx="4" fill="#5fae6e"/><circle cx="20" cy="28" r="9" fill="none" stroke="#e8f5ea" stroke-width="4"/></svg>R$ ${it.salario.toLocaleString('pt-BR')}`:'';
  const tps=it.tipos.map(t=>t==='SENAI'?'<span class="sn" title="SENAI">SENAI</span>':`<svg width="20" height="20" viewBox="0 0 40 40" role="img" aria-label="${t}"><title>${t}</title>${ICON[t]}</svg>`).join('');
- return `<div class="rw"><button class="row${it.st==='descartado'?' off':''}" data-row="${it.id}" aria-current="${sel===it.id}"><span class="up"></span><span class="fl">${it.st?miniFlag(it.st,it):dotFlag(34,26)}</span><span class="lg"><span class="logo">${it.fonte}</span></span><b>${it.t}${it.res?' <span class="rsd mini">exige morar em outra cidade</span>':''}</b><span class="meta"><span class="tt">${tps}</span><span class="dc">${it.dec==='fav'?heart(22):it.dec==='sem'?'<span class="stamp mini">Sem chance</span>':''}</span><span class="mn">${mn}</span><span class="pl">${lugar(it.cid)}${it.km==null?'':' · '+it.km.toLocaleString('pt-BR')+' km'}</span></span><span class="dy">${w.k==='sem'?'<small>prazo não informado</small>':w.k==='enc'?'encerrado':`<small>${w.k==='abre'?'abre':'fecha'}${w.dd>1?' em':''}</small>${emDias(w.dd)}`}</span></button>${it.upd?`<button class="upb" type="button" data-q="${it.id}" title="marcar como visto" aria-label="Novidade: marcar como visto">${quest(22)}</button>`:''}</div>`+(sel===it.id&&!narrow()?`<div class="rowopen slot${openAnim?' anim':''}">${card(it)}</div>`:'')}
+ return `<div class="rw"><button class="row${it.st==='descartado'?' off':''}" data-row="${it.id}" aria-current="${sel===it.id}"><span class="up"></span><span class="fl">${it.st?miniFlag(it.st,it):dotFlag(34,26)}</span><span class="lg">${fonteArte(it.fonte)}</span><b>${it.t}${it.res?' <span class="rsd mini">exige morar em outra cidade</span>':''}</b><span class="meta"><span class="tt">${tps}</span><span class="dc">${it.dec==='fav'?heart(22):it.dec==='sem'?'<span class="stamp mini">Sem chance</span>':''}</span><span class="mn">${mn}</span><span class="pl">${lugar(it.cid)}${it.km==null?'':' · '+it.km.toLocaleString('pt-BR')+' km'}</span></span><span class="dy">${w.k==='sem'?'<small>prazo não informado</small>':w.k==='enc'?'encerrado':`<small>${w.k==='abre'?'abre':'fecha'}${w.dd>1?' em':''}</small>${emDias(w.dd)}`}</span></button>${it.upd?`<button class="upb" type="button" data-q="${it.id}" title="marcar como visto" aria-label="Novidade: marcar como visto">${quest(22)}</button>`:''}</div>`+(sel===it.id&&!narrow()?`<div class="rowopen slot${openAnim?' anim':''}">${card(it)}</div>`:'')}
 function quest(H){return `<svg width="${Math.round(H*.55)}" height="${H}" viewBox="0 0 22 40" role="img" aria-label="atualização"><path d="M4 3 H18 L15 26 H7Z" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5" stroke-linejoin="round"/><circle cx="11" cy="33.5" r="4.5" fill="#ffd23f" stroke="#1d1d1b" stroke-width="2.5"/></svg>`}
 function heart(W){return `<svg width="${W}" height="${W}" viewBox="0 0 24 24" role="img" aria-label="favorito"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.7 4.5c2.2 0 3.6 1.3 4.3 2.4h2c.7-1.1 2.1-2.4 4.3-2.4 3.7 0 5.8 3.9 4.3 7.3C19.5 16.4 12 21 12 21z" fill="#ff4f9a"/></svg>`}
 function miniFlag(st,it){if(isRec(it))return recFlag(st,34,26,{pole:3,path:'M5 3 H31 L25.5 10 L31 17 H5Z',sw:2},0);let bg=ST[st][1],d='';if(st==='novo'&&it){const r=novoFill(it,3,32);d=r[0];bg=r[1]}return `<svg width="34" height="26" viewBox="0 0 34 26" role="img" aria-label="${ST[st][0]}">${d}<rect width="3" height="26" fill="#8a6a43"/><path d="M3 2 H32 L26 10 L32 18 H3Z" fill="${bg}"/></svg>`}
@@ -525,7 +533,7 @@ function ico(f,v,l,c){
  if(f==='Tipo')return tipo(v);
  if(f==='Lugar')return `<span class="msign">${lugar(l)}</span>`;
  if(f==='Sua decisão')return v==='fav'?heart(20)+'<span class="ci">favorito</span>':v==='sem'?'<span class="stamp mini">Sem chance</span>':'<span class="ci">sem marca</span>';
- if(f==='Fonte')return `<span class="logo">${l}</span>`;
+ if(f==='Fonte')return fonteArte(l);
  if(f==='Residência')return `<span class="rsd">${l}</span>`;
  if(f==='Atualização')return v==='upd'?quest(20)+'<span class="ci">retificação ou novo documento</span>':'<span class="ci">sem atualização</span>';
  return l}
