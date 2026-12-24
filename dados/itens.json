@@ -1,5 +1,389 @@
 [
  {
+  "id": "itch:nimble-fox-new-years-jam",
+  "fonte": "itch.io",
+  "orgao": "nimble-fox-ai.itch.io",
+  "esfera": "",
+  "t": "New Year's Nimble Game Jam",
+  "d": [
+   "Game jam online de 25 a 31 de dezembro de 2026, com o tema revelado em 25/12. Jogos feitos na plataforma Nimble Fox. Prêmios de 500, 300 e 200 dólares em créditos da plataforma.",
+   "Por que interessa: Game jam de desenvolvimento de jogos digitais, com prêmios e uso de software de criação de jogos, relevante para um desenvolvedor de jogos."
+  ],
+  "url": "https://itch.io/jam/nimble-fox-new-years-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-24",
+    "2026-12-31",
+    "o"
+   ],
+   [
+    "Construção dos jogos",
+    "2026-12-25",
+    "2026-12-31",
+    "a"
+   ],
+   [
+    "Jogar e avaliar os jogos",
+    "2027-01-01",
+    "2027-01-04",
+    "a"
+   ],
+   [
+    "Anúncio dos vencedores",
+    "2027-01-05",
+    "2027-01-05",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://nimble-fox-ai.itch.io.\nTítulo: New Year's Nimble Game Jam\nEnvio dos jogos: 2026-12-24 a 2026-12-31\nTexto: class=\"jam_content user_formatted\"> This jam runs on Nimble Fox. You join, build, submit and rate there. It opens on 25 Dec, behind door 25 of Repo’s Advent Calendar. Press Join jam on this page and we’ll email you the moment it starts.\n Everyone who joins gets free building credits on Nimble Fox: an AI game maker that runs online.\n 📅 Dates (Helsinki time, UTC+2)\n Build: 25 Dec, 00:00 to 31 Dec, 23:59\n Play & rate: 1 Jan to 4 Jan, 23:59\n Winners: 5 Jan\n 🎨 Theme\n The theme shows up at the top of this page when the jam starts on 25 Dec.\n 🏆 Prizes\n 🥇 1st: $500 in Nimble Fox credits\n 🥈 2nd: $300 in Nimble Fox credits\n 🥉 3rd: $200 in Nimble Fox credits\n Build and change your games with credits on Nimble Fox. \n All three winners also get a secret New Year's Nimble Game Jam Badge, and their game gets a boost in Explore on Nimble Fox. \n ✅ Rules\n Join solo or in a team of up to 3 (you plus 2 teammates).\n One game per team.\n Make your game during the jam, 25 to 31 Dec.\n Game must be built and published on Nimble Fox.\n Rate to win: rate at least 5 other entries to be eligible to win. Your game also needs at least 5 ratings to be placed.\n Rating happens on Nimble Fox in your own queue of games. \n 🙋 How to take part\n Press Join jam on this page. We’ll email you the link when the jam opens on 25 Dec.\n On 25 Dec, join the jam on Nimble Fox . Your free credits land in your account.\n Build your game by 31 Dec, 23:59.\n Submit it on the Nimble Fox jam page.\n Play and rate other entries from 1 to 4 Jan.\n Want your game listed on this itch page too? After you submit on Nimble Fox, you can also add its itch page here. Ratings and prizes only happen on Nimble Fox.\n 💬 Questions?\n 👉 Ask us on Discord .",
+  "entrou": "2026-12-24T06:43",
+  "atualizado": "2026-12-24T06:43",
+  "upd": "Item novo no mural (coleta de 24/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:micro-jam-074",
+  "fonte": "itch.io",
+  "orgao": "t33dev.itch.io",
+  "esfera": "",
+  "t": "Micro Jam 074: Plague ($350+ Prizes)",
+  "d": [
+   "Game jam quinzenal no itch.io, com tema Plague e premiação em dinheiro de US$ 350 (cerca de R$ 1.925). Envio dos jogos de 22 a 24/01/2027. Proibida IA generativa em arte e áudio; código permitido. Jogos em inglês.",
+   "Por que interessa: Game jam de desenvolvimento de jogos, compatível com o perfil de desenvolvedor de jogos e software."
+  ],
+  "url": "https://itch.io/jam/micro-jam-074",
+  "cid": "Online",
+  "km": null,
+  "premio": 1925,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-22",
+    "2027-01-24",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://t33dev.itch.io.\nTítulo: Micro Jam 074: Plague ($350+ Prizes)\nEnvio dos jogos: 2027-01-22 a 2027-01-24\nTexto: class=\"jam_content user_formatted\"> 💡 WHAT IS MICRO JAM?\n Micro Jam is a bi-weekly Game Jam (game development competition) held on itch.io. Every Jam has a pre-set theme and a surprise prerequisite that is divulged once the Jam starts. The prerequisite can be voted on in the Micro Jam Discord server and is open for interpretation.\n All voting will be held here on itch.io during a 48 hour voting period that starts when the submission window closes. \n It's absolutely fine if you do not finish your game in time. You can submit it late within 6 hours after the submission window closes!\n ▸ Special thanks to Easel and Ziva for sponsoring and making these jams possible. \n Micro Jam Official website: https://www.microjam.xyz/ \n ➤ Discord ➤ Twitter \n NEW RULE: NO GENERATIVE AI ART OR AUDIO \n ⚠️ Micro Jam has banned generative AI for art and audio. ⚠️ \n Using Gen AI to create, edit, or procedurally code any visual or audio asset is strictly prohibited and will result in disqualification and removal .\n What it's used for Generative AI allowed? \r\n Game art & models (graphics, sprites, textures) NO \r\n UI NO \r\n Cover / capsule art NO \r\n Audio (music, sound effects, voices) NO \r\n Coding & debugging ✅ YES (as an assistive tool) \r\n 📖 THEME\n This week's theme for Micro Jam 074 is Plague! \n This is open for interpretation, but just remember that use of theme is a criterion being voted on.\n ▸ Plagues can be anything that spreads: a curse, a swarm, a rumour, a computer virus, a zombie horde, or a garden of weeds. Please keep it clean and avoid gore or disturbing graphics (see Rules below). \n 📝 PREREQUISITE\n The prerequisite will be revealed once the Jam begins.\n 💸 SPONSORED BY\n Thank you to our amazing sponsors! This Jam would not be running without them, so please click on their graphic to learn more about them:\n Want to sponsor the prize pool? Email tommy@microjam.dev \n 💰 PRIZES\n ▸ First of all, everyone can get a certificate of participation upon request in our Discord server ! \n When submission is over, there will be a 48 hour voting period held on itch.io . Rate as many games as you can, as those votes count toward prizes.\n Our current CASH prize pool (per biweekly Jam) is $350 USD 💸\n ⚖️ HOW WINNERS ARE DECIDED \n ➤ Judge's Choice: The top 10 games rated on itch.io will be played and judged by our judges, who decide the final placements.\n ➤ Special categories (Best Games Made with Ziva & Easel): all entries in these categories will be judged by our judges.\n ➤ Judge decisions are the final placement. \n Judge's Choice (From Top 10 Web Games)\n ▸ The top 10 games rated on itch.io are judged by our judges, who decide the final placements below. Judge decisions are final. \n 🥇 1st Place: \n ➤ A signed, digital certificate of achievement\n ➤ $30 USD via PayPal\n ➤ Special role in our Discord community\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n ➤ Steam Key for lifetime 1BitDragon usage\n 🥈 2nd Place: \n ➤ A signed, digital certificate of achievement\n ➤ $20 USD via PayPal\n ➤ Special role in our Discord community\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n ➤ Steam Key for lifetime 1BitDragon usage\n 🥉 3rd Place: \n ➤ $15 USD via PayPal\n ➤ A signed, digital certificate of achievement\n ➤ Special role in our Discord community\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n ➤ Steam Key for lifetime 1BitDragon usage\n 🌟 4th Place: \n ➤ A signed, digital certificate of achievement\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n 🌟 5th Place: \n ➤ A signed, digital certificate of achievement\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n Best Games Made With Ziva\n ▸ If you used Ziva, please add the tag #ziva to your itch.io page. \n ▸ All games in this category are judged by our judges. Judge decisions are final. \n 🥇 1st Place: \n ➤ $30 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🥈 2nd Place: \n ➤ $25 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🥉 3rd Place: \n ➤ $20 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🌟 4th Place: \n ➤ $15 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🌟 5th Place: \n ➤ $10 USD via PayPal\n ➤ A signed, digital certificate of achievement\n Best Game Made With Easel\n ▸ If you used Easel, please add the tag #easel to your itch.io page. \n ▸ All games in this category are judged by our judges. Judge decisions are final. \n 🥇 1st Place: \n ➤ $30 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🎯 RATING\n When submission is over, there will be a 48 hour voting period held on itch.io . During those 48 hours, you can rate games directly on this jam's itch.io page, and those votes count toward prizes.\n These are the criteria:\n ➤ Art - Quality, consistency, and creativity of the game's visual presentation.\n ➤ Audio - Quality and effectiveness of the music, sound effects, and overall audio.\n ➤ Polish - Attention to detail, presentation, smoothness, and overall refinement.\n ➤ Fun - How enjoyable, engaging, and satisfying the game is to play.\n ➤ Theme - How creatively and effectively the game incorporates the jam's theme.\n ➤ Prerequisite - How well the jam's prerequisite has been incorporated.\n ▸ After the 48 hour voting period on itch.io has ended, a judge panel will assess a bracket of games to be chosen for a prize (see \"Prizes\" section above). \n ▸ The top 10 games rated on itch.io will be judged by our judges, and all games in the special categories (Ziva, Xorin and Easel) will be judged by our judges. Judge decisions are the final placement. \n 📜 RULES\n ➤ Keep your game content clean (no explicit, NSFW, or disturbing graphics)\n ➤ Keep your game content in English (the title can be in any language)\n ➤ You can submit your game late, within the 6 hou",
+  "entrou": "2026-12-24T06:43",
+  "atualizado": "2026-12-24T06:43",
+  "upd": "Item novo no mural (coleta de 24/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:games-for-change-student-challenge-game-jam-february-2027",
+  "fonte": "itch.io",
+  "orgao": "gamesforchange.itch.io",
+  "esfera": "",
+  "t": "Games for Change Student Challenge Game Jam (February Edition)",
+  "d": [
+   "Game jam global de jogos com temas de impacto social, para jovens de 13 a 25 anos, solo ou em equipes de até 6. Envio até 2027-02-14 e portal até 2027-03-29. Prêmio principal de US$ 10.000 (cerca de R$ 55.000) no concurso.",
+   "Por que interessa: Game jam e concurso de design de jogos com impacto social, relacionados diretamente ao desenvolvimento de jogos e software."
+  ],
+  "url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-february-2027",
+  "cid": "Online",
+  "km": null,
+  "premio": 55000,
+  "salario": null,
+  "tipos": [
+   "game jam",
+   "concurso"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-02-05",
+    "2027-02-14",
+    "o"
+   ],
+   [
+    "Envio final no portal do Student Challenge",
+    null,
+    "2027-03-29",
+    "o"
+   ],
+   [
+    "Divulgação dos finalistas",
+    null,
+    "2027-05-31",
+    "os"
+   ],
+   [
+    "Cerimônia virtual de premiação dos vencedores",
+    "2027-06-01",
+    "2027-06-30",
+    "a"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://gamesforchange.itch.io.\nTítulo: Games for Change Student Challenge Game Jam (February Edition)\nEnvio dos jogos: 2027-02-05 a 2027-02-14\nTexto: class=\"jam_content user_formatted\"> \n Sure, games are fun. \n But they can also explore big ideas, tell stories, let you step into someone else’s shoes and imagine a better world.\n This jam is your launchpad for the 2026–2027 Games for Change Student Challenge , a global game design competition where young people make games for impact: games that explore real-world issues and inspire people to think, feel or act differently. There's a $10,000 top prize and other rewards.\n How it works \n Step 1: Make your game here on itch.io during the jam.\n Step 2: Submit it to the G4C Student Challenge to compete for prizes. One game. Two chances to shine.\n 🤫 It's a secret... for now!\n The theme will be revealed at the top of this page when the jam starts. While you wait, find your teammates in the Student Challenge Discord and choose your game-making tool.\n This game jam is open to young people aged 13–25 , solo or in teams of up to 6.\n First jam? Perfect, beginners are welcome!\n Under 18? Ask a parent or guardian before you join and publish on itch.io. You’ll also need their consent to enter the Student Challenge.\n Under 13? You can’t join on itch.io, but you can still enter the Student Challenge directly through the Competition portal .\n Over 25? You can still participate in this Game Jam, but you won't be eligible to enter the Student Challenge competition.\n Need a team? Find teammates in the Student Challenge Discord .\n Your submission should:\n Be inspired by this jam's theme.\n Be made by you (solo or a team of up to 6, aged 13–25).\n Be your own original idea and design. Templates and tutorials are fine as a starting point.\n Be made during this jam.\n Use assets you made, bought or found free to reuse (and credit them). Don’t copy existing games, films, music or characters.\n Include an AI disclosure. AI can help, but the game design, story and gameplay must be yours.\n Be playable in a web browser via an itch.io URL.\n The G4C Student Challenge is an international game design competition where young people create games and artwork about social impact themes. Since 2015, it has helped 100,000+ young people in 92 countries build game design skills, share their ideas and make positive change.\n Your itch.io game is your ticket in. Don’t stop halfway!\n Register on the Competition portal to start your submission (have your itch.io link ready).\n Check the Competition handbook for requirements and judging criteria.\n This jam ends on February 11, but you can keep improving your game and submit it on the portal any time before March 29, 2027, 11:59 PM PT. \n Once you finalize your submission on the Student Challenge Competition portal, don’t update your game. Changes can break your link and may get you disqualified.\n Finalists will be revealed by the end of May 2027, and winners announced at the virtual awards ceremony in June 2027.\n Find teammates, share your progress, get feedback and stay up to date with Student Challenge news. It all happens in the Student Challenge Discord .\n At Games for Change, we believe games can make the world better, and that starts here. Be kind, be creative, and help make this jam a safe, welcoming space for everyone.\n Do I need to know how to code? No! Tools like Twine, Bitsy, Scratch and Construct need little or no coding. New to making games? Explore free guides and resources on G4C Learn .\n Can I make a game that isn’t web-based? Your game must be playable in a browser on itch.io. Most tools can export to the web, including Godot, Unity (WebGL), GameMaker, Construct, Twine, Bitsy and Scratch.\n Can I keep working on my game after the jam? Yes! Keep improving it and submit it on the Competition portal before March 29, 2027. Once you finalize your portal submission, don’t update your game.\n Do I have to enter the Student Challenge? No, but it’s the only way to compete for the prizes. It’s highly encouraged!\n Can I use assets or templates I didn’t make? Yes, if you made, bought or found them free to reuse (and credit them). Templates and tutorials are fine as a starting point, but the idea and design must be yours.\n Can I use AI? AI can help, but the game design, story and gameplay must be yours. You’ll need to include an AI disclosure.\n I don’t have a team. Can I still join? Absolutely! Join solo, or find teammates in the Discord .\n I’m older than 25. Can I still join the game jam? Yes! You can join this game jam, but you won’t be eligible to enter the Student Challenge competition.\n How does voting work? If you or your team submitted a game, play other jam games and give them 1 to 5 stars until February 18. Start with 5 random games, then rate any game you like. Remember to be kind!\n Do the votes affect my Student Challenge submission? No. Jam votes are just for fun and feedback. The Student Challenge has its own judges, and they score your game separately.\n Still have questions? Email us at studentchallenge@gamesforchange.org or ask for help in the Discord .\n Hosted by Games for Change , a global nonprofit that drives real-world impact through games and immersive media.",
+  "entrou": "2026-12-24T06:43",
+  "atualizado": "2026-12-24T06:43",
+  "upd": "Item novo no mural (coleta de 24/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:unpopular-opinion-1",
+  "fonte": "itch.io",
+  "orgao": "intensed-dev.itch.io",
+  "esfera": "",
+  "t": "Unpopular Opinion Jam #1",
+  "d": [
+   "Game jam online e gratuita: 1 semana para criar um jogo sobre um tema divulgado no início, em equipe ou sozinho. Sem prêmio em dinheiro. Depois, uma semana para votar nos jogos dos outros.",
+   "Por que interessa: Game jam de criação de jogos, aberta a qualquer pessoa, em linha com o perfil de desenvolvedor de jogos e software."
+  ],
+  "url": "https://itch.io/jam/unpopular-opinion-1",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-04",
+    "2027-01-10",
+    "o"
+   ],
+   [
+    "Votação da comunidade",
+    "2027-01-11",
+    "2027-01-17",
+    "a"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://intensed-dev.itch.io.\nTítulo: Unpopular Opinion Jam #1\nEnvio dos jogos: 2027-01-04 a 2027-01-10\nTexto: class=\"jam_content user_formatted\"> Unpopular Opinion Jam #1\n Unpopular Opinion Jam #1 is a small online game jam. You get one week to build a game around a theme that is announced when the jam starts, followed by one week in which participants play and rate each other's entries.\n The jam runs from January 4 to January 10, 2027. Entry is free, and you can take part alone or in a team.\n About the jam\n The name says what the jam is about: ideas that would normally not make the cut. Make the game you actually want to make, even if you think nobody else will like it. That is usually where the interesting entries come from.\n The jam is meant to stay small and relaxed. There is no entry fee and no cash prize. What you get out of it is a finished game, feedback from other developers and a week of playing what everyone else built.\n Who can join\n The jam is open to everyone, whether you have shipped ten games or none. Since the schedule is short, this is also a good place to try a first small project. An entry does not have to be polished; it has to be finished and submitted on time.\n You can work alone or in a team of any size. Only one person per team needs to submit the game.\n Engines and AI\n There is no engine requirement. You can use Godot, Unity, Unreal, GameMaker, Defold, Ren'Py, a framework, your own code, or no engine at all.\n If you use AI, please note it on your game page so that voters know what they are looking at. Using AI to generate code is unallowed, but you are allowed to use AI to learn something new or debug anything.\n Schedule\n Jam and submission period: January 4, 2027 (2:00 PM CET) to January 10, 2027 (2:00 PM CET)\n Community voting: January 11 to January 17, 2027 CET\n Results: announced after voting closes\n Theme\n The theme is published on the first day of the jam, January 4, 2027 at 2:00 PM Central European Time.\n Once the jam has started, the theme appears at the top of this page. If you cannot see it, reload the page.\n Rating and results\n Everyone who submits a game can rate the other entries in five categories:\n Fun: is the game fun to play?\n Visuals/Graphics: style, readability, UI, animations, atmosphere, models, sprites\n Sounds: music, sound effects, audio feedback, mood\n Idea: interpretation of the theme, original idea\n Game Design: story, setting, worldbuilding, matches with idea\n Accessibility: language support, color symbols (manually ranked) \n The community ratings decide the ranking. The best games in each category are announced after the voting week.\n How to take part\n Join the jam on this page.\n On January 4, reload the page to see the theme.\n Build your game within the seven days, using whatever tools you like.\n Submit it before January 10, 2:00 PM CET.\n During the voting week, play other entries and rate them.\n Rules\n Engine: Any engine, framework or tool is allowed. Your game can also be made without an engine.\n Theme: Your game must follow the announced theme and be submitted before the deadline.\n AI: You may use AI tools, and you may also leave them out. Please state on your game page if you used AI.\n Teams: Solo or any team size. One member submits the game; the others can be added as contributors.\n Platforms: Your game should run on PC (Windows, macOS or Linux) or, preferably, in a web browser (HTML5). It must work with mouse and keyboard and must not require paid software or special hardware.\n Existing assets: Pre-made art, audio, code, libraries and templates are allowed if you have the right to use them. The game itself must be created, or substantially developed, during the jam.\n Content: Respect other participants. No illegal content, pornography, hate speech or discriminatory material.\n Age: Participants must be at least 13 years old. Younger developers can take part through a parent or legal guardian.\n Other jams: You may also submit your game to other jams if their rules allow it.\n Ownership: Your game belongs to you. The organizers claim no ownership. If your game, screenshots or gameplay footage are featured in jam-related posts, you will be credited.\n Questions\n Leave a comment on this page and we will get back to you.\n Good luck, and see you on January 4.",
+  "entrou": "2026-12-24T06:43",
+  "atualizado": "2026-12-24T06:43",
+  "upd": "Item novo no mural (coleta de 24/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:gamedevs-against-cancer-2027-03-march",
+  "fonte": "itch.io",
+  "orgao": "mackmakesgames1.itch.io",
+  "esfera": "",
+  "t": "Gamedevs Against Cancer — March 2027",
+  "d": [
+   "Game jam de bundle indie beneficente, com envio de jogos de qualquer gênero de 2027-03-01 a 2027-04-01. Metade da receita vai para pesquisa contra o câncer; a outra metade é dividida igualmente entre os jogos incluídos. Sem ranking ou votação.",
+   "Por que interessa: Game jam de jogos digitais, aberta a qualquer desenvolvedor, com envio de jogos ao bundle; remuneração depende da venda e não há valor fixo."
+  ],
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-03-march",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-03-01",
+    "2027-04-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — March 2027\nEnvio dos jogos: 2027-03-01 a 2027-04-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the March 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+  "entrou": "2026-12-24T06:43",
+  "atualizado": "2026-12-24T06:43",
+  "upd": "Item novo no mural (coleta de 24/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:gamedevs-against-cancer-2027-12-december",
+  "fonte": "itch.io",
+  "orgao": "mackmakesgames1.itch.io",
+  "esfera": "",
+  "t": "Gamedevs Against Cancer — December 2027",
+  "d": [
+   "Game jam de bundle indie mensal, com envio de jogos de qualquer gênero até 2028-01-01. Metade da receita líquida vai para pesquisa contra o câncer e metade para os desenvolvedores, dividida igualmente por jogo. Preço planejado de US$15, sem ranking ou votação.",
+   "Por que interessa: Game jam de jogos digitais aberta a qualquer desenvolvedor, alinhada ao trabalho com jogos."
+  ],
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-12-december",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-12-01",
+    "2028-01-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — December 2027\nEnvio dos jogos: 2027-12-01 a 2028-01-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the December 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+  "entrou": "2026-12-24T06:43",
+  "atualizado": "2026-12-24T06:43",
+  "upd": "Item novo no mural (coleta de 24/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:games-for-change-student-challenge-game-jam-march-2027",
+  "fonte": "itch.io",
+  "orgao": "gamesforchange.itch.io",
+  "esfera": "",
+  "t": "Games for Change Student Challenge Game Jam (March Edition)",
+  "d": [
+   "Game jam online para jovens de 13 a 25 anos, com tema secreto revelado no início. Jogos devem rodar no navegador via itch.io. Envio até 2027-03-21 na jam e até 2027-03-29 no portal. Prêmio principal de US$ 10.000 (cerca de R$ 55.000) na competição.",
+   "Por que interessa: Game jam e competição de design de jogos com impacto social, relacionadas diretamente a jogos digitais e desenvolvimento de games."
+  ],
+  "url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-march-2027",
+  "cid": "Online",
+  "km": null,
+  "premio": 55000,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-03-12",
+    "2027-03-21",
+    "o"
+   ],
+   [
+    "Envio final no portal da competição",
+    null,
+    "2027-03-29",
+    "o"
+   ],
+   [
+    "Divulgação dos finalistas",
+    null,
+    "2027-05-31",
+    "os"
+   ],
+   [
+    "Cerimônia virtual de premiação dos vencedores",
+    "2027-06-01",
+    "2027-06-30",
+    "a"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://gamesforchange.itch.io.\nTítulo: Games for Change Student Challenge Game Jam (March Edition)\nEnvio dos jogos: 2027-03-12 a 2027-03-21\nTexto: class=\"jam_content user_formatted\"> \n Sure, games are fun. \n But they can also explore big ideas, tell stories, let you step into someone else’s shoes and imagine a better world.\n This jam is your launchpad for the 2026–2027 Games for Change Student Challenge , a global game design competition where young people make games for impact: games that explore real-world issues and inspire people to think, feel or act differently. There's a $10,000 top prize and other rewards.\n How it works \n Step 1: Make your game here on itch.io during the jam.\n Step 2: Submit it to the G4C Student Challenge to compete for prizes. One game. Two chances to shine.\n 🤫 It's a secret... for now!\n The theme will be revealed at the top of this page when the jam starts. While you wait, find your teammates in the Student Challenge Discord and choose your game-making tool.\n This game jam is open to young people aged 13–25 , solo or in teams of up to 6.\n First jam? Perfect, beginners are welcome!\n Under 18? Ask a parent or guardian before you join and publish on itch.io. You’ll also need their consent to enter the Student Challenge.\n Under 13? You can’t join on itch.io, but you can still enter the Student Challenge directly through the Competition portal .\n Over 25? You can still participate in this Game Jam, but you won't be eligible to enter the Student Challenge competition.\n Need a team? Find teammates in the Student Challenge Discord .\n Your submission should:\n Be inspired by this jam's theme.\n Be made by you (solo or a team of up to 6, aged 13–25).\n Be your own original idea and design. Templates and tutorials are fine as a starting point.\n Be made during this jam.\n Use assets you made, bought or found free to reuse (and credit them). Don’t copy existing games, films, music or characters.\n Include an AI disclosure. AI can help, but the game design, story and gameplay must be yours.\n Be playable in a web browser via an itch.io URL.\n The G4C Student Challenge is an international game design competition where young people create games and artwork about social impact themes. Since 2015, it has helped 100,000+ young people in 92 countries build game design skills, share their ideas and make positive change.\n Your itch.io game is your ticket in. Don’t stop halfway!\n Register on the Competition portal to start your submission (have your itch.io link ready).\n Check the Competition handbook for requirements and judging criteria.\n This jam ends on March 21, but you can keep improving your game and submit it on the portal any time before March 29, 2027, 11:59 PM PT. \n Once you finalize your submission on the Student Challenge Competition portal, don’t update your game. Changes can break your link and may get you disqualified.\n Finalists will be revealed by the end of May 2027, and winners announced at the virtual awards ceremony in June 2027.\n Find teammates, share your progress, get feedback and stay up to date with Student Challenge news. It all happens in the Student Challenge Discord .\n At Games for Change, we believe games can make the world better, and that starts here. Be kind, be creative, and help make this jam a safe, welcoming space for everyone.\n Do I need to know how to code? No! Tools like Twine, Bitsy, Scratch and Construct need little or no coding. New to making games? Explore free guides and resources on G4C Learn .\n Can I make a game that isn’t web-based? Your game must be playable in a browser on itch.io. Most tools can export to the web, including Godot, Unity (WebGL), GameMaker, Construct, Twine, Bitsy and Scratch.\n Can I keep working on my game after the jam? Yes! Keep improving it and submit it on the Competition portal before March 29, 2027. Once you finalize your portal submission, don’t update your game.\n Do I have to enter the Student Challenge? No, but it’s the only way to compete for the prizes. It’s highly encouraged!\n Can I use assets or templates I didn’t make? Yes, if you made, bought or found them free to reuse (and credit them). Templates and tutorials are fine as a starting point, but the idea and design must be yours.\n Can I use AI? AI can help, but the game design, story and gameplay must be yours. You’ll need to include an AI disclosure.\n I don’t have a team. Can I still join? Absolutely! Join solo, or find teammates in the Discord .\n I’m older than 25. Can I still join the game jam? Yes! You can join this game jam, but you won’t be eligible to enter the Student Challenge competition.\n How does voting work? If you or your team submitted a game, play other jam games and give them 1 to 5 stars until March 28. Start with 5 random games, then rate any game you like. Remember to be kind!\n Do the votes affect my Student Challenge submission? No. Jam votes are just for fun and feedback. The Student Challenge has its own judges, and they score your game separately.\n Still have questions? Email us at studentchallenge@gamesforchange.org or ask for help in the Discord .\n Hosted by Games for Change , a global nonprofit that drives real-world impact through games and immersive media.",
+  "entrou": "2026-12-24T06:43",
+  "atualizado": "2026-12-24T06:43",
+  "upd": "Item novo no mural (coleta de 24/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "run:cozy-winter",
+  "fonte": "RUN",
+  "orgao": "RUN",
+  "esfera": "",
+  "t": "RUN.labs: Cozy Winter, desafio criativo semanal gratuito no RUN (23 a 30/12)",
+  "d": [
+   "Desafio semanal gratuito da plataforma RUN com tema Cozy Winter. Crie um jogo, história, vídeo ou aventura original e inscreva pelo Creator Hub até 30/12 ao meio-dia (PT). Quem tiver trabalho válido ganha 5.000 créditos, sem valor em dinheiro.",
+   "Por que interessa: Desafio de criação de jogos e software no RUN, com tema e formato livres para desenvolvedores de games."
+  ],
+  "url": "https://events.run.world/events/cozy-winter/",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "Semana de criação do tema Cozy Winter",
+    "2026-12-23",
+    "2026-12-30",
+    "a"
+   ],
+   [
+    "Fechamento das inscrições",
+    "2026-12-30",
+    "2026-12-30",
+    "o"
+   ],
+   [
+    "Permanência da fileira no catálogo do RUN",
+    "2026-12-30",
+    "2027-01-06",
+    "a"
+   ]
+  ],
+  "publicado": null,
+  "texto_aviso": "Fonte: RUN (plataforma de game jams com prêmio em dinheiro).\nTítulo: RUN.labs: Cozy Winter, a free weekly creator challenge on RUN (Dec 23 to Dec 30)\nTexto: RUN _ \n Discord \n All events \n Weekly Theme \n Live now \n Cozy Winter week · live \n Weekly Theme: Cozy Winter \n Build anything: games, shows, stories, adventures, whatever you want, and land in the weekly theme row in the catalog with everyone else who shows up.\n Open now · closes Dec 30 \n Every qualifying creator earns 5,000 credits \n Start Building \n Join the Discord \n Required: read this first \n Build in any format, then enter it from Creator Hub.\n Publish to RUN, then enter it from Creator Hub before December 30 at noon PT.\n How to enter \n Pick a studio, build it, publish.\n Any RUN studio counts. Build around this week's theme, publish it, then enter it from this week's card in Creator Hub before the close to land in the catalog row.\n 01 \n Pick your studio\n Games, interactive fiction, short-form video, and adventures all count equally this week. Open whichever studio matches what you want to make, pictured below.\n 02 \n Build around Cozy Winter\n Cozy is a design goal. A cat scheming for the warmest spot, a cabin you slowly furnish, a snow day with nothing due, a knitting pattern with a secret in it, a kitchen that smells like December. Riff on the hearth, the blanket, the window with snow behind it, whatever it sparks for you. Solo or with friends, no team-size cap.\n 03 \n Publish and enter\n Share it to RUN, then open Creator Hub, find this week's card, click Enter, and pick your project. Do it before December 30 at noon PT; publishing alone doesn't enter it. Keep refining right up to the close; your latest published version is what lands in the catalog row.\n 02 / The week is live \n Building's open. Here's where to put your energy.\n Seven days, and everyone who publishes lands together in a row in RUN's catalog all week. No leaderboard to climb, just a deadline to hit.\n Publish early, refine often\n Your latest published version is what counts, so get a first pass up early and keep polishing all week.\n Share your process\n Post progress in #weekly-theme on Discord. Half the fun of a weekly prompt is watching everyone's take on the same theme take shape.\n Every entry lands in the row\n There's nothing to rank and nothing to win. Publish on-theme, enter it from Creator Hub, and you're in RUN's catalog row for Cozy Winter week while the week runs.\n About \n A weekly prompt for creators of every format.\n RUN.labs is a running series of 7-day creative challenges. Every Wednesday we drop a theme, and you have until the following Wednesday at noon PT to build something around it, in whatever format you work in: a game, an interactive story, a short video, an adventure.\n There's no prize pool and no leaderboard. Publish your entry, then enter it from this week's card in Creator Hub before the week closes. No forms. The theme's row goes up in RUN's catalog the moment the week opens and stays there until a week after it closes; every entry lands in it once you enter it, side by side, so it's less a competition and more a weekly show-and-tell for whatever the theme sparked in you.\n This week's prompt: Cozy Winter. The holiday week, built for staying in. A game about tending a fireplace and the people around it, a story that never leaves one snowed-in cottage, a video of the world's most elaborate cocoa, an adventure measured in blankets. Low stakes, high warmth. Build it in Game Studio, Story Studio, Video Studio, or Adventure Studio, then enter it from Creator Hub.\n Dates Dec 23–30 Theme Cozy Winter: warmth, comfort, and small joys while the snow falls outside Eligibility Original work only, any format, entered from Creator Hub \n Theme & rules \n What counts as an entry\n To enter: build something on this week's theme in Game Studio, Story Studio, Video Studio, or Adventure Studio, publish it to RUN, then enter it from this week's card in Creator Hub before the Wednesday noon PT close. Publishing alone doesn't enter it, and there's no separate form. \n Made this week: your entry has to be created and published to RUN during the week. Projects started or published before the week opens can't be entered. \n Any format counts: games, interactive fiction, short-form video, and adventures are all eligible under the same theme and the same week. \n All original: your entry must be your own original work made for this week's theme. No clones, no copyrighted characters or assets you don't have the rights to. \n Everyone in the row: there's no ranking and no leaderboard. Every on-theme entry before the close lands together in a row in RUN's catalog during the week. \n Every creator with a qualifying entry earns 5,000 credits. To qualify, your entry has to stay published and public on RUN for the full seven days after the close; the credits land in your account once those seven days are up. One award per creator, however many entries you publish. Credits are for building on RUN: they have no cash value and can't be transferred or cashed out. \n We reserve the right to pull entries that clearly aren't on theme. If an entry has no real connection to the week's theme, we may remove it from the catalog row and withhold its credits, at our discretion. The same goes for anything that breaks the content rules. \n Submissions close Wednesday at noon PT. The catalog row is up from the moment the week opens and stays up until a week after the close. \n Schedule \n Milestones\n Dec 23 · 12:00 PT \n Cozy Winter week opens \n Building opens in Game Studio, Story Studio, Video Studio, and Adventure Studio. \n Dec 23 – Dec 30 \n Build week \n Seven days to build around the theme in any format. Entries land in the Cozy Winter week row in RUN's catalog all week. Drop-in help in #weekly-theme. \n Dec 30 · 12:00 PT \n Submissions close \n Anything published after this won't count. \n Dec 30 – Jan 6 \n Row stays up \n The Cozy Winter week row stays in RUN's catalog for a week after the close. Keep ",
+  "entrou": "2026-12-24T06:43",
+  "atualizado": "2026-12-24T06:43",
+  "upd": "Item novo no mural (coleta de 24/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "minc:assuntos/noticias/escult-abre-inscricoes-para-curso-de-portugues-voltado-a-produtores-culturais-estrangeiros",
   "fonte": "MinC",
   "orgao": "Ministério da Cultura",
