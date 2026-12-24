@@ -416,8 +416,9 @@ function quando(it){const{ini,fim}=it.pz;
 const enc=it=>quando(it).k==='enc';
 const emDias=n=>n===0?'hoje':n===1?'amanhã':n+' dias';
 // arte de cada fonte: arquivo em site/ (marca oficial). Fonte sem arquivo aqui continua só com o nome.
-const ARTE={'PNCP':'fonte-pncp.svg','DOU':'fonte-dou.svg','itch.io':'fonte-itchio.svg','Devpost':'fonte-devpost.svg'};
-const fonteArte=f=>ARTE[f]?`<span class="logo art"><img src="${ARTE[f]}" alt=""><span>${f}</span></span>`:`<span class="logo">${f}</span>`;
+const ARTE={'PNCP':'fonte-pncp.svg','DOU':'fonte-dou.svg','itch.io':'fonte-itchio.svg','Devpost':'fonte-devpost.svg','MinC':'fonte-minc.png','Funarte':'fonte-funarte.png','FAPEG':'fonte-fapeg.png','Secult GO':'fonte-secultgo.png','RUN':'fonte-run.png','Rio Verde':'fonte-rioverde.png','IF Goiano':'fonte-ifgoiano.png','Calendário':'fonte-calendario.svg'};
+const ARTE_COM_NOME=['Funarte','FAPEG']; // o nome já está escrito na marca
+const fonteArte=f=>ARTE_COM_NOME.includes(f)?`<span class="logo art"><img src="${ARTE[f]}" alt="${f}"></span>`:ARTE[f]?`<span class="logo art"><img src="${ARTE[f]}" alt=""><span>${f}</span></span>`:`<span class="logo">${f}</span>`;
 // bandeira vermelha: a parte vermelha encolhe (e a cinza cresce) conforme o período de inscrição passa
 function newFrac(it){const{ini,fim}=it?it.pz:{};if(!fim)return 1;if(fim<today)return 0;if(!ini||ini>=today)return 1;return Math.min(1,(days(today,fim)+1)/(days(ini,fim)+1))}
 let gid=0;
