@@ -1,5 +1,290 @@
 [
  {
+  "id": "itch:gamedevs-against-cancer-2027-10-october",
+  "fonte": "itch.io",
+  "orgao": "mackmakesgames1.itch.io",
+  "esfera": "",
+  "t": "Gamedevs Against Cancer — October 2027",
+  "d": [
+   "Game jam beneficente de jogos indie; envio de 2027-10-01 a 2027-11-01. Aceita jogos de qualquer gênero, inclusive gratuitos. Metade da renda do pacote vai para pesquisa contra o câncer; a outra metade é dividida entre os desenvolvedores.",
+   "Por que interessa: Game jam de jogos indie, diretamente ligada ao desenvolvimento de games, com divisão de renda entre os participantes."
+  ],
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-10-october",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-10-01",
+    "2027-11-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — October 2027\nEnvio dos jogos: 2027-10-01 a 2027-11-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the October 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+  "entrou": "2026-12-26T06:28",
+  "atualizado": "2026-12-26T06:28",
+  "upd": "Item novo no mural (coleta de 26/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:gamedevs-against-cancer-2027-09-september",
+  "fonte": "itch.io",
+  "orgao": "mackmakesgames1.itch.io",
+  "esfera": "",
+  "t": "Gamedevs Against Cancer — September 2027",
+  "d": [
+   "Game jam de bundle indie beneficente com envio de jogos de qualquer gênero até 2027-10-01. Metade da receita vai para pesquisa contra o câncer, metade para os desenvolvedores. Sem ranking nem votação.",
+   "Por que interessa: Game jam de jogos digitais aberta a qualquer desenvolvedor, com divisão de receita entre os participantes."
+  ],
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-09-september",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-09-01",
+    "2027-10-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — September 2027\nEnvio dos jogos: 2027-09-01 a 2027-10-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the September 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+  "entrou": "2026-12-26T06:28",
+  "atualizado": "2026-12-26T06:28",
+  "upd": "Item novo no mural (coleta de 26/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:gamedevs-against-cancer-2027-06-june",
+  "fonte": "itch.io",
+  "orgao": "mackmakesgames1.itch.io",
+  "esfera": "",
+  "t": "Gamedevs Against Cancer — June 2027",
+  "d": [
+   "Game jam beneficente do itch.io: envie seu jogo para o bundle de junho de 2027 (US$15, 50% para pesquisa contra o câncer e 50% para os desenvolvedores). Aceita jogos de qualquer gênero, sem votação.",
+   "Por que interessa: Game jam de jogos digitais aberta a qualquer desenvolvedor, com inscrição pelo itch.io e relação direta com jogos."
+  ],
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-06-june",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-06-01",
+    "2027-07-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — June 2027\nEnvio dos jogos: 2027-06-01 a 2027-07-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the June 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+  "entrou": "2026-12-26T06:28",
+  "atualizado": "2026-12-26T06:28",
+  "upd": "Item novo no mural (coleta de 26/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:gamedevs-against-cancer-2027-07-july",
+  "fonte": "itch.io",
+  "orgao": "mackmakesgames1.itch.io",
+  "esfera": "",
+  "t": "Gamedevs Against Cancer — July 2027",
+  "d": [
+   "Game jam mensal de bundle indie: envie seu jogo até 2027-08-01. Vendas de US$15 (R$ 82,50): 50% para pesquisa contra o câncer e 50% para os devs. Sem ranking. Gratuitos e pagos aceitos.",
+   "Por que interessa: Game jam de jogos digitais com inscrição aberta, relacionada diretamente ao desenvolvimento de games."
+  ],
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-07-july",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-07-01",
+    "2027-08-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — July 2027\nEnvio dos jogos: 2027-07-01 a 2027-08-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the July 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+  "entrou": "2026-12-26T06:28",
+  "atualizado": "2026-12-26T06:28",
+  "upd": "Item novo no mural (coleta de 26/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:gamedevs-against-cancer-2027-04-april",
+  "fonte": "itch.io",
+  "orgao": "mackmakesgames1.itch.io",
+  "esfera": "",
+  "t": "Gamedevs Against Cancer — April 2027",
+  "d": [
+   "Game jam de bundle indie mensal com envio de jogos de qualquer gênero, sem ranking. Metade da receita vai a pesquisa contra o câncer e metade aos desenvolvedores. Preço planejado de US$ 15. Inscrições de 2027-04-01 a 2027-05-01.",
+   "Por que interessa: Game jam de jogos independentes, diretamente relacionada a desenvolvimento de jogos, que aceita inscrição de qualquer pessoa."
+  ],
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-04-april",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-04-01",
+    "2027-05-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — April 2027\nEnvio dos jogos: 2027-04-01 a 2027-05-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the April 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+  "entrou": "2026-12-26T06:28",
+  "atualizado": "2026-12-26T06:28",
+  "upd": "Item novo no mural (coleta de 26/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:gamedevs-against-cancer-2027-05-may",
+  "fonte": "itch.io",
+  "orgao": "mackmakesgames1.itch.io",
+  "esfera": "",
+  "t": "Gamedevs Against Cancer — May 2027",
+  "d": [
+   "Game jam de bundle indie com jogos de qualquer gênero; metade da receita vai para pesquisa contra o câncer e metade para os desenvolvedores, dividida igualmente por jogo. Preço planejado de US$15. Envio até 2027-06-01.",
+   "Por que interessa: Game jam de jogos digitais aberta a qualquer desenvolvedor, com repasse de receita aos participantes, relacionada a jogos indie."
+  ],
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-05-may",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-05-01",
+    "2027-06-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — May 2027\nEnvio dos jogos: 2027-05-01 a 2027-06-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the May 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+  "entrou": "2026-12-26T06:28",
+  "atualizado": "2026-12-26T06:28",
+  "upd": "Item novo no mural (coleta de 26/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:game-mod-hub-easter-jam",
+  "fonte": "itch.io",
+  "orgao": "darkflame5190.itch.io",
+  "esfera": "",
+  "t": "Game Mod Hub Easter Mod Jam: mods de jogos free-to-play com tema de Páscoa",
+  "d": [
+   "Jam gratuita de mods para jogos free-to-play da Steam com tema de Páscoa ou primavera. Envio de 15 a 29 de janeiro de 2027. Votação pública de 30 de janeiro a 5 de fevereiro. Mod deve ter arquivo mod.json e funcionar com o Game Mod Hub.",
+   "Por que interessa: Jam de mods para jogos digitais, relacionada ao desenvolvimento de jogos e software."
+  ],
+  "url": "https://itch.io/jam/game-mod-hub-easter-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-15",
+    "2027-01-30",
+    "o"
+   ],
+   [
+    "Período da jam (envio dos mods)",
+    "2027-01-15",
+    "2027-01-29",
+    "o"
+   ],
+   [
+    "Votação pública",
+    "2027-01-30",
+    "2027-02-05",
+    "a"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://darkflame5190.itch.io.\nTítulo: Game Mod Hub Easter Mod Jam\nEnvio dos jogos: 2027-01-15 a 2027-01-30\nTexto: class=\"jam_content user_formatted\"> Welcome to the Game Mod Hub Easter Mod Jam ! 🐣🌷\n Pick ANY Free-to-Play game on Steam and build an Easter or spring themed mod — egg hunts, bunny chaos, pastel spring skies, festive loot drops, or any creative seasonal twist! (Free-to-Play only so everyone can try and vote on every submission without buying a game!)\n RULES\n The modded game must be Free-to-Play on Steam .\n Your mod must work cleanly with Game Mod Hub (include a mod.json file with \"createdBy\": \"user\" so it shows up automatically in Your Mods ).\n Need help building a mod? Grab Game Mod Hub and check out Instructions → Develop Your Own Mods to build with Google Antigravity!\n Keep it safe and legitimate — no malware, no pirated game files, and no permanent edits to Steam game folders.\n All submissions MUST be FREE ($0 / No payments) — paid projects are NOT eligible and cannot be submitted.\n TIMELINE\n Jam Runs: Jan 15, 2027 (12:00 AM CST) – Jan 29, 2027 (11:59 PM CST)\n Public Voting: Jan 30 – Feb 5, 2027 (11:59 PM CST) — Creativity, Fun Factor, and Polish!\n Happy Easter & happy modding! 🥚✨",
+  "entrou": "2026-12-26T06:28",
+  "atualizado": "2026-12-26T06:28",
+  "upd": "Item novo no mural (coleta de 26/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:dtj36-35",
   "fonte": "itch.io",
   "orgao": "devsthatjam.itch.io",

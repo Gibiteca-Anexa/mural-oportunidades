@@ -1800,12 +1800,159 @@
   "palavra": "Devpost: sem prêmio em dinheiro ou só para convidados",
   "em": "2026-12-25T06:40"
  },
+ "itch:trijam-405": {
+  "t": "Trijam #405: The 3 hour game jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/trijam-405",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:ggj27-hobbypont": {
+  "t": "GGJ27 HobbyPont",
+  "cid": "Online",
+  "url": "https://itch.io/jam/ggj27-hobbypont",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:marconis-weekend-comic-jam": {
+  "t": "MarcoJac’s Weekend Comic Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/marconis-weekend-comic-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:monthly-silly-jam-uno": {
+  "t": "Monthly Silly Jam #1",
+  "cid": "Online",
+  "url": "https://itch.io/jam/monthly-silly-jam-uno",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:studiobool-new-years-jam-2027": {
+  "t": "studiobool New Years Jam 2027",
+  "cid": "Online",
+  "url": "https://itch.io/jam/studiobool-new-years-jam-2027",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:creative-block-iii-pottery": {
+  "t": "Creative Block III: Games about… POTTERY!",
+  "cid": "Online",
+  "url": "https://itch.io/jam/creative-block-iii-pottery",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:heatfight": {
+  "t": "HeatFight Charity Jam 2027",
+  "cid": "Online",
+  "url": "https://itch.io/jam/heatfight",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:2030-annual-jam": {
+  "t": "2030 Annual Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/2030-annual-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:2039-annual-jam": {
+  "t": "2039 Annual Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/2039-annual-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:unafraid-wrong-turn": {
+  "t": "Wrong Turn | Unafraid Engine Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/unafraid-wrong-turn",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:usecases-on-artificial-intelligence": {
+  "t": "Usecases on Artificial Intelligence",
+  "cid": "Online",
+  "url": "https://itch.io/jam/usecases-on-artificial-intelligence",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:2040-annual-jam": {
+  "t": "2040 Annual Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/2040-annual-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:kiro-game-jam-fr": {
+  "t": "KIRO GAME JAM FR",
+  "cid": "Online",
+  "url": "https://itch.io/jam/kiro-game-jam-fr",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:splice-sydney-jam": {
+  "t": "splice Sydney Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/splice-sydney-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:gex-jam-2027": {
+  "t": "GEX JAM 2027",
+  "cid": "Online",
+  "url": "https://itch.io/jam/gex-jam-2027",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:2033-annual-jam": {
+  "t": "2033 Annual Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/2033-annual-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:2037-annual-jam": {
+  "t": "2037 Annual Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/2037-annual-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:unafraid-one-switch": {
+  "t": "One Switch | Unafraid Engine Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/unafraid-one-switch",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:unafraid-after-hours": {
+  "t": "After Hours | Unafraid Engine Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/unafraid-after-hours",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:georgia-winter-jam-20267-": {
+  "t": "Georgia Back To School Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/georgia-winter-jam-20267-",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
+ "itch:2042-annual-jam": {
+  "t": "2042 Annual Jam",
+  "cid": "Online",
+  "url": "https://itch.io/jam/2042-annual-jam",
+  "palavra": "itch.io: sem prêmio, sem organizador da lista e não está em português",
+  "em": "2026-12-26T06:28"
+ },
  "itch:games-for-change-student-challenge-game-jam-2026-27": {
   "t": "Games for Change Student Challenge Game Jam (January Edition)",
   "cid": "Online",
   "url": "https://itch.io/jam/games-for-change-student-challenge-game-jam-2026-27",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:games-for-change-student-challenge-game-jam-2026-27",
    "fonte": "itch.io",
@@ -1876,7 +2023,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/equipamento-cultural-do-minc-palacio-gustavo-capanema-conquista-premio-internacional-de-iluminacao",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/equipamento-cultural-do-minc-palacio-gustavo-capanema-conquista-premio-internacional-de-iluminacao",
    "fonte": "MinC",
@@ -1912,7 +2059,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/ritual-indigena-yaokwa-e-declarado-patrimonio-cultural-da-humanidade",
    "fonte": "MinC",
@@ -1948,7 +2095,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/programa-ciclo-de-saberes-com-mestras-e-mestres-das-culturas-tradicionais-conheca-o-resultado-do-edital",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/programa-ciclo-de-saberes-com-mestras-e-mestres-das-culturas-tradicionais-conheca-o-resultado-do-edital",
    "fonte": "MinC",
@@ -1993,7 +2140,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-retifica-resultado-final-do-edital-de-fomento-a-rede-de-pontoes-cultura-viva",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/minc-retifica-resultado-final-do-edital-de-fomento-a-rede-de-pontoes-cultura-viva",
    "fonte": "MinC",
@@ -2056,7 +2203,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-divulga-resultado-da-analise-de-recursos-do-3o-lote-do-edital-de-intercambio-cultural-2026",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/minc-divulga-resultado-da-analise-de-recursos-do-3o-lote-do-edital-de-intercambio-cultural-2026",
    "fonte": "MinC",
@@ -2099,7 +2246,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ministerio-da-cultura-abre-selecao-para-24-vagas-em-equipes-da-incubadora-de-organizacoes-culturais-populares-no-amazonas-e-em-rondonia",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/ministerio-da-cultura-abre-selecao-para-24-vagas-em-equipes-da-incubadora-de-organizacoes-culturais-populares-no-amazonas-e-em-rondonia",
    "fonte": "MinC",
@@ -2144,7 +2291,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/noir/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:noir",
    "fonte": "RUN",
@@ -2207,7 +2354,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/octoberjam/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:octoberjam",
    "fonte": "RUN",
@@ -2264,7 +2411,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/odyssey/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:odyssey",
    "fonte": "RUN",
@@ -2321,7 +2468,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/outer-space/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:outer-space",
    "fonte": "RUN",
@@ -2384,7 +2531,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/pirates/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:pirates",
    "fonte": "RUN",
@@ -2435,7 +2582,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/run-labs-anime/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:run-labs-anime",
    "fonte": "RUN",
@@ -2498,7 +2645,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/september-2026-jam/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:september-2026-jam",
    "fonte": "RUN",
@@ -2536,7 +2683,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/silk-road/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:silk-road",
    "fonte": "RUN",
@@ -2593,7 +2740,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/stay-awhile/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:stay-awhile",
    "fonte": "RUN",
@@ -2662,7 +2809,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/tiny-worlds/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:tiny-worlds",
    "fonte": "RUN",
@@ -2714,7 +2861,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/trivia-night/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:trivia-night",
    "fonte": "RUN",
@@ -2777,7 +2924,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/viddy-jam/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:viddy-jam",
    "fonte": "RUN",
@@ -2815,7 +2962,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/weather/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:weather",
    "fonte": "RUN",
@@ -2878,7 +3025,7 @@
   "cid": "Goiânia-GO",
   "url": "https://goias.gov.br/cultura/secult-goias-seleciona-33-profissionais-para-oficina-de-pitching-audiovisual/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "secultgo:secult-goias-seleciona-33-profissionais-para-oficina-de-pitching-audiovisual",
    "fonte": "Secult GO",
@@ -2923,7 +3070,7 @@
   "cid": "Goiânia-GO",
   "url": "https://goias.gov.br/cultura/secult-goias-e-sebrae-oferecem-oficina-gratuita-de-pitching-para-profissionais-do-audiovisual/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "secultgo:secult-goias-e-sebrae-oferecem-oficina-gratuita-de-pitching-para-profissionais-do-audiovisual",
    "fonte": "Secult GO",
@@ -2978,7 +3125,7 @@
   "cid": "Goiânia-GO",
   "url": "https://goias.gov.br/cultura/goiania-recebe-72-pilotos-de-25-paises-para-o-goias-fim-intercontinental-games-2026/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "secultgo:goiania-recebe-72-pilotos-de-25-paises-para-o-goias-fim-intercontinental-games-2026",
    "fonte": "Secult GO",
@@ -3023,7 +3170,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-destaca-o-papel-da-arte-e-da-cultura-na-promocao-da-saude-mental",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/minc-destaca-o-papel-da-arte-e-da-cultura-na-promocao-da-saude-mental",
    "fonte": "MinC",
@@ -3072,7 +3219,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-destaca-a-forca-da-arte-popular-e-o-protagonismo-feminino-em-encontro-com-roxinha-lisboa",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/minc-destaca-a-forca-da-arte-popular-e-o-protagonismo-feminino-em-encontro-com-roxinha-lisboa",
    "fonte": "MinC",
@@ -3108,7 +3255,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/ibercena-anuncia-selecao-de-projetos-brasileiros-de-teatro-danca-e-circo-na-convocatoria-2026-2027",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/ibercena-anuncia-selecao-de-projetos-brasileiros-de-teatro-danca-e-circo-na-convocatoria-2026-2027",
    "fonte": "MinC",
@@ -3144,7 +3291,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-atualiza-cronograma-do-programa-rouanet-nas-favelas-2",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/minc-atualiza-cronograma-do-programa-rouanet-nas-favelas-2",
    "fonte": "MinC",
@@ -3225,7 +3372,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-divulga-resultado-final-da-3a-reuniao-de-enquadramento-e-qualificacao-do-edital-de-intercambio-cultural",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/minc-divulga-resultado-final-da-3a-reuniao-de-enquadramento-e-qualificacao-do-edital-de-intercambio-cultural",
    "fonte": "MinC",
@@ -3261,7 +3408,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/programa-territorios-da-escrita-curso-nacional-de-escrita-literaria-recebeu-mais-de-22-mil-inscricoes",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/programa-territorios-da-escrita-curso-nacional-de-escrita-literaria-recebeu-mais-de-22-mil-inscricoes",
    "fonte": "MinC",
@@ -3316,7 +3463,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/festival-com-apoio-da-lei-rouanet-promove-laboratorios-formativos-gratuitos-de-artes-visuais-e-tecnologia",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/festival-com-apoio-da-lei-rouanet-promove-laboratorios-formativos-gratuitos-de-artes-visuais-e-tecnologia",
    "fonte": "MinC",
@@ -3365,7 +3512,7 @@
   "cid": "Goiânia-GO",
   "url": "https://eventos.ifgoiano.edu.br/cafe2026/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "ifgoiano:cafe2026",
    "fonte": "IF Goiano",
@@ -3408,7 +3555,7 @@
   "cid": "Ceres-GO",
   "url": "https://eventos.ifgoiano.edu.br/efpibidceres/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "ifgoiano:efpibidceres",
    "fonte": "IF Goiano",
@@ -3451,7 +3598,7 @@
   "cid": "Rio Verde-GO",
   "url": "https://www.rioverde.go.gov.br/mostra-fotografica-consciencia-negra-recebe-inscricoes-ate-17-de-novembro-em-rio-verde/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "rioverde:mostra-fotografica-consciencia-negra-recebe-inscricoes-ate-17-de-novembro-em-rio-verde",
    "fonte": "Rio Verde",
@@ -3495,7 +3642,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/programa-funarte-aberta",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "funarte:2026/programa-funarte-aberta",
    "fonte": "Funarte",
@@ -3530,7 +3677,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/premio-ibero-americano-de-danca",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "funarte:2026/premio-ibero-americano-de-danca",
    "fonte": "Funarte",
@@ -3565,7 +3712,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/programa-funarte-memoria-das-artes",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "funarte:2026/programa-funarte-memoria-das-artes",
    "fonte": "Funarte",
@@ -3600,7 +3747,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/laczos-artisticos-2013-chamada-especial-cplp",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "funarte:2026/laczos-artisticos-2013-chamada-especial-cplp",
    "fonte": "Funarte",
@@ -3635,7 +3782,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/build-in-public/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:build-in-public",
    "fonte": "RUN",
@@ -3697,7 +3844,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/cant-stop-now/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:cant-stop-now",
    "fonte": "RUN",
@@ -3734,7 +3881,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/doodle/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:doodle",
    "fonte": "RUN",
@@ -3796,7 +3943,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/eldritch/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:eldritch",
    "fonte": "RUN",
@@ -3846,7 +3993,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/fat-bear/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:fat-bear",
    "fonte": "RUN",
@@ -3902,7 +4049,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/feel-the-beat/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:feel-the-beat",
    "fonte": "RUN",
@@ -3964,7 +4111,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/folklore/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:folklore",
    "fonte": "RUN",
@@ -4014,7 +4161,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/food-fight/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:food-fight",
    "fonte": "RUN",
@@ -4064,7 +4211,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/full-throttle/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:full-throttle",
    "fonte": "RUN",
@@ -4126,7 +4273,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/glow/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:glow",
    "fonte": "RUN",
@@ -4182,7 +4329,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/harvest/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:harvest",
    "fonte": "RUN",
@@ -4238,7 +4385,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/heartlines/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:heartlines",
    "fonte": "RUN",
@@ -4306,7 +4453,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/heist/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:heist",
    "fonte": "RUN",
@@ -4368,7 +4515,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/idle-hands/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:idle-hands",
    "fonte": "RUN",
@@ -4442,7 +4589,7 @@
   "cid": "Online",
   "url": "https://events.run.world/events/liminal/",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "run:liminal",
    "fonte": "RUN",
@@ -4492,7 +4639,7 @@
   "cid": "Online",
   "url": "https://itch.io/jam/four-games-game-jam-2069",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:four-games-game-jam-2069",
    "fonte": "itch.io",
@@ -4530,7 +4677,7 @@
   "cid": "Online",
   "url": "https://itch.io/jam/critterjam",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:critterjam",
    "fonte": "itch.io",
@@ -4587,7 +4734,7 @@
   "cid": "Online",
   "url": "https://itch.io/jam/nexa-mini-jams",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:nexa-mini-jams",
    "fonte": "itch.io",
@@ -4625,7 +4772,7 @@
   "cid": "Online",
   "url": "https://itch.io/jam/midwinter-mini-jam",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:midwinter-mini-jam",
    "fonte": "itch.io",
@@ -4682,7 +4829,7 @@
   "cid": "Nacional",
   "url": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=530&pagina=170",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "dou:24776346",
    "fonte": "DOU",
@@ -4720,7 +4867,7 @@
   "cid": "Online",
   "url": "https://itch.io/jam/dtj36-33",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:dtj36-33",
    "fonte": "itch.io",
@@ -4777,7 +4924,7 @@
   "cid": "Online",
   "url": "https://itch.io/jam/la-gameja-navideja-seis",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:la-gameja-navideja-seis",
    "fonte": "itch.io",
@@ -4822,7 +4969,7 @@
   "cid": "Online",
   "url": "https://itch.io/jam/janhacks-2027",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:janhacks-2027",
    "fonte": "itch.io",
@@ -4868,7 +5015,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-divulga-resultado-final-consolidado-do-edital-de-intercambio-audiovisual",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/minc-divulga-resultado-final-consolidado-do-edital-de-intercambio-audiovisual",
    "fonte": "MinC",
@@ -4903,7 +5050,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/cultura/pt-br/assuntos/noticias/livro-leitura-e-formacao-artistica-consolidacao-das-acoes-e-oferta-de-politicas-publicas-que-chegam-na-ponta",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "minc:assuntos/noticias/livro-leitura-e-formacao-artistica-consolidacao-das-acoes-e-oferta-de-politicas-publicas-que-chegam-na-ponta",
    "fonte": "MinC",
@@ -4938,7 +5085,7 @@
   "cid": "Nacional",
   "url": "https://www.gov.br/funarte/pt-br/fomento/chamadas-2026/convocatoria-mostra-dos-estudantes-da-16a-quadrienal-de-praga-2013-pq-2027",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "funarte:2026/convocatoria-mostra-dos-estudantes-da-16a-quadrienal-de-praga-2013-pq-2027",
    "fonte": "Funarte",
@@ -4973,7 +5120,7 @@
   "cid": "Online",
   "url": "https://itch.io/jam/dtj36-34",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:dtj36-34",
    "fonte": "itch.io",
@@ -5036,7 +5183,7 @@
   "cid": "Barreiras-BA",
   "url": "https://pncp.gov.br/app/editais/50525166000108/2026/28",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "50525166000108-1-000028/2026",
    "fonte": "PNCP",
@@ -5083,7 +5230,7 @@
   "cid": "Online",
   "url": "https://itch.io/jam/blank-cartridge-jam",
   "palavra": "IA: não é oportunidade com inscrição",
-  "em": "2026-12-25T06:40",
+  "em": "2026-12-26T06:28",
   "item": {
    "id": "itch:blank-cartridge-jam",
    "fonte": "itch.io",
@@ -5134,6 +5281,96 @@
    "entrou": "2026-12-25T06:40",
    "atualizado": "2026-12-25T06:40",
    "upd": "Item novo no mural (coleta de 25/12/2026).",
+   "interessa": true,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
+ "itch:gamedevs-against-cancer-2027-11-november": {
+  "t": "Gamedevs Against Cancer — November 2027",
+  "cid": "Online",
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-11-november",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-26T06:28",
+  "item": {
+   "id": "itch:gamedevs-against-cancer-2027-11-november",
+   "fonte": "itch.io",
+   "orgao": "mackmakesgames1.itch.io",
+   "esfera": "",
+   "t": "Gamedevs Against Cancer — November 2027",
+   "d": [
+    "Game jam de bundle indie beneficente com jogos de qualquer gênero. Venda planejada a US$15, com 50% para pesquisa sobre câncer e 50% para desenvolvedores. Envio de 2027-11-01 a 2027-12-01 no itch.io.",
+    "Por que interessa: Game jam ligada a jogos indie, com envio de jogos para bundle; relevante para desenvolvedor de jogos."
+   ],
+   "url": "https://itch.io/jam/gamedevs-against-cancer-2027-11-november",
+   "cid": "Online",
+   "km": null,
+   "premio": null,
+   "salario": null,
+   "tipos": [
+    "game jam"
+   ],
+   "cron": [
+    [
+     "envio dos jogos",
+     "2027-11-01",
+     "2027-12-01",
+     "o"
+    ]
+   ],
+   "cron_oficial": true,
+   "publicado": null,
+   "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — November 2027\nEnvio dos jogos: 2027-11-01 a 2027-12-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the November 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+   "entrou": "2026-12-26T06:28",
+   "atualizado": "2026-12-26T06:28",
+   "upd": "Item novo no mural (coleta de 26/12/2026).",
+   "interessa": true,
+   "oportunidade": false,
+   "residencia": "nao",
+   "local_residencia": "",
+   "ia": "claude-haiku-5-5"
+  }
+ },
+ "itch:gamedevs-against-cancer-2027-08-august": {
+  "t": "Gamedevs Against Cancer — August 2027",
+  "cid": "Online",
+  "url": "https://itch.io/jam/gamedevs-against-cancer-2027-08-august",
+  "palavra": "IA: não é oportunidade com inscrição",
+  "em": "2026-12-26T06:28",
+  "item": {
+   "id": "itch:gamedevs-against-cancer-2027-08-august",
+   "fonte": "itch.io",
+   "orgao": "mackmakesgames1.itch.io",
+   "esfera": "",
+   "t": "Gamedevs Against Cancer — August 2027",
+   "d": [
+    "Game jam de bundle indie mensal em que jogos de qualquer gênero são aceitos, sem ranking. Metade da receita vai para pesquisa sobre câncer e metade aos desenvolvedores. Inscrições de 2027-08-01 a 2027-09-01.",
+    "Por que interessa: Game jam de jogos digitais aberta a qualquer desenvolvedor, compatível com a atuação em desenvolvimento de jogos."
+   ],
+   "url": "https://itch.io/jam/gamedevs-against-cancer-2027-08-august",
+   "cid": "Online",
+   "km": null,
+   "premio": null,
+   "salario": null,
+   "tipos": [
+    "game jam"
+   ],
+   "cron": [
+    [
+     "envio dos jogos",
+     "2027-08-01",
+     "2027-09-01",
+     "o"
+    ]
+   ],
+   "cron_oficial": true,
+   "publicado": null,
+   "texto_aviso": "Fonte: itch.io, game jam organizada por https://mackmakesgames1.itch.io.\nTítulo: Gamedevs Against Cancer — August 2027\nEnvio dos jogos: 2027-08-01 a 2027-09-01\nTexto: class=\"jam_content user_formatted\"> Submit your game to the August 2027 edition of Gamedevs Against Cancer , a monthly indie game bundle organized by MackMakesGames. Submissions are open to everyone. Games from any genre or theme are welcome, including new and previously released games. Every submission that meets the rules below will be accepted. There is no ranking or voting.\n Bundle price and payout\n This edition is planned to sell for US$15 . The planned split is 50% of distributable proceeds to cancer research and 50% to participating developers . The developer half is divided equally per included game. Each included game earns one share, including eligible free games. The beneficiary and final payout details will be announced before checkout opens. Creators will review and approve the final itch.io bundle terms before their projects are included.\n Submission rules\n Free games: Each developer may submit up to one free game per monthly edition.\n Paid games: Include an accessible, playable demo for the organizer to review. Put the demo on the itch.io project page or provide a link in your submission.\n One edition per game: Submit each game to one monthly edition under the standard rules. MackMakesGames may approve a well-made game for inclusion in additional editions at the organizer’s discretion. Ask for approval before submitting a repeat entry. Each additional edition requires creator approval.\n Rights and access: Submit a playable game you have permission to distribute in a paid bundle. Include the supported platforms, and make sure the build or demo can be accessed for review. Entries must follow itch.io’s terms.\n How to submit\n Join this jam and use Submit your project during the submission window shown above. Select your itch.io game and include the demo link for a paid game. This jam collects entries. The bundle checkout will be announced separately after submissions close.",
+   "entrou": "2026-12-26T06:28",
+   "atualizado": "2026-12-26T06:28",
+   "upd": "Item novo no mural (coleta de 26/12/2026).",
    "interessa": true,
    "oportunidade": false,
    "residencia": "nao",
