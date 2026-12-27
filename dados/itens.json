@@ -1,5 +1,107 @@
 [
  {
+  "id": "itch:proneko-jam-2027",
+  "fonte": "itch.io",
+  "orgao": "proneko.itch.io",
+  "esfera": "",
+  "t": "PRONEKO Jam 2027",
+  "d": [
+   "Game jam de jogos ambientados no universo PRONEKO. Sem premiação em dinheiro e inscrição gratuita. Envio de 9 a 25 de julho de 2027. Aberta a todos, equipes de até quatro pessoas.",
+   "Por que interessa: Jam de desenvolvimento de jogos digitais em qualquer engine, alinhada à área de desenvolvedor de games."
+  ],
+  "url": "https://itch.io/jam/proneko-jam-2027",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-07-09",
+    "2027-07-25",
+    "o"
+   ],
+   [
+    "Início da jam e revelação do tema",
+    "2027-07-09",
+    "2027-07-09",
+    "o"
+   ],
+   [
+    "Prazo de envio dos jogos",
+    "2027-07-25",
+    "2027-07-25",
+    "o"
+   ],
+   [
+    "Período de avaliação e resultados",
+    "2027-07-25",
+    "2027-08-08",
+    "a"
+   ],
+   [
+    "Exibição dos melhores jogos no PRONEKO Day",
+    "2027-09-24",
+    "2027-09-24",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://proneko.itch.io.\nTítulo: PRONEKO Jam 2027\nEnvio dos jogos: 2027-07-09 a 2027-07-25\nTexto: class=\"jam_content user_formatted\"> A game jam set in the PRONEKO universe. \n Make a small game that takes place in the PRONEKO universe, the science-fiction universe created by Adam Porkolab. Any genre, any engine, alone or in a team of up to four. The participants rate the entries, and the best are shown on PRONEKO Day , Friday 24 September 2027, in a YouTube premiere.\n Joining is free. There are no cash prizes.\n The universe\n The PRONEKO universe is introduced on pronekoverse.com ; the official material published there before the start (such as the PRONEKO Codex) is the reference for the jam. These canon names and terms may be used freely:\n Names — Somatarchy, Rim Colonies, Throne-Watchers\n Somatarchy — The empire of the PRONEKO universe. Its measurement knows deviation, not performance.\n Rim Colonies — The outermost settlements of the Somatarchy, where the voiceprint arrives late.\n Biometric Voiceprint — The signal to which the Throne-Watchers compare every citizen's beat.\n Throne-Watchers — Those who compare a citizen's beat to the voiceprint; the deviation is fed back into the next day's measure.\n Rim Mercy — The tolerated deviation of the Rim Colonies: lateness is not a sin, only distance.\n Epikardia — The dawn heart-synchrony of the empire; in the Rim Colonies it opens with drumming.\n Dawn-wager — The only known form of betting in the Somatarchy: a wager on the hour at which the voiceprint touches down.\n You may invent your own characters, places and stories within the universe. Jam entries are non-canon .\n Theme\n Every PRONEKO Jam has the same frame: games set in the PRONEKO universe . Each edition also has a theme, revealed when the jam starts: Friday 9 July 2027, 17:00 UTC (19:00 in Budapest). Use it in any way you like.\n Timeline\n All times are UTC (Budapest time in brackets).\n Joining open since 1 November 2026 Jam starts, theme revealed Friday 9 July 2027, 17:00 UTC (19:00 in Budapest) Submission deadline Sunday 25 July 2027, 17:00 UTC (19:00 in Budapest) Rating ends, results Sunday 8 August 2027, 17:00 UTC (19:00 in Budapest) Top entries shown on PRONEKO Day Friday 24 September 2027 \r\n Rules\n Make the game during the jam. Code, assets and tools you made earlier or licensed may be used if their licence allows it; list them on your entry page and in the submission form.\n The game must be set in the PRONEKO universe.\n Enter alone or in a team of up to four people. One entry per person or team.\n Any engine or tool. The entry must run in a web browser or on Windows, Linux or macOS.\n Do not use generative AI to create the entry's art, audio, music or story text.\n Do not put PRONEKO in your game's title; describe your game as a \"PRONEKO Jam entry\".\n Entries are free to play or download during the jam and the rating period.\n Mark mature content on your entry page and follow the itch.io content guidelines.\n Open to everyone. Participants under 18 need the consent of a parent or guardian.\n Rating\n The participants rate the entries on itch.io in four categories, from one to five stars:\n Universe — How well does the game capture the PRONEKO universe?\n Gameplay — Is it fun, clear and complete?\n Atmosphere — Art, sound and writing.\n Theme — How well does the game use this edition's theme?\n The overall ranking is the average of the four scores. Only participants (submitters and contributors) can rate; the rating queue shows you a few random entries first, so every game gets played.\n Your rights and the PRONEKO name\n You keep all rights to your own work.\n The PRONEKO universe and the PRONEKO name remain Adam Porkolab's.\n You may use the name only in the form \"PRONEKO Jam entry\".\n Commercial use of the PRONEKO universe or name — selling your entry, for example — needs written permission.\n By submitting you accept the PRONEKO Community Licence , which also lets us show your entry on pronekoverse.com, in the PRONEKO Herald and on PRONEKO Day.\n Questions\n Ask in the jam's Community tab or write to info@pronekoverse.com.\n Magyarul: pronekoverse.com/hu/events/jam/ \n PRONEKO is a registered trade mark in the European Union (EUTM 019199282).",
+  "entrou": "2026-12-27T06:29",
+  "atualizado": "2026-12-27T06:29",
+  "upd": "Item novo no mural (coleta de 27/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:lsdjam-2026",
+  "fonte": "itch.io",
+  "orgao": "figglewatts.itch.io",
+  "esfera": "",
+  "t": "LSDJAM 2026",
+  "d": [
+   "Game jam anual para criar uma experiência interativa sobre sonhos, em homenagem ao jogo LSD: Dream Emulator. Sem julgamento nem prêmios. Uso de IA generativa proibido. Envio até 28/02/2027.",
+   "Por que interessa: Game jam para criar jogos digitais, com foco em experiências interativas e exploração."
+  ],
+  "url": "https://itch.io/jam/lsdjam-2026",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-10-21",
+    "2027-02-28",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://figglewatts.itch.io.\nTítulo: LSDJAM 2026\nEnvio dos jogos: 2026-10-21 a 2027-02-28\nTexto: class=\"jam_content user_formatted\"> Welcome to the annual LSDJAM event for 2026! This is the 7th LSDJAM!\n Create an interactive experience based on dreams to celebrate the release of LSD: Dream Emulator.\r\n 「LSDドリームエミュレータ」の28周年を祝う、夢にベースしたインタラクティブなエクスペリエンスを創造するゲームを作ろう！ \r\n The 22nd of October 1998 marked the release of LSD: Dream Emulator, the cult-classic PS1 game.\r\n 1998年10月22日は、プレイステーションのカルト作品「LSDドリームエミュレータ」の発売を示す。\r\n LSD is an exploration game where the player explores surreal dreamscapes without any objectives. The dreams in the game are based on a dream diary that was kept for ten years. Originally created by Japanese artist Osamu Sato, the game was intended to be unlike any other game available at the time.\r\n 目標もなくて、「LSD」というゲームは、プレイヤーにオープンワールドの超現実的な夢の風景を探検する体験を送るゲームである。あのゲームに入っている夢は、ある人の10年間ちゃんと書いていた夢日記にベースして、実現になった。画家・作曲家・グラフィックデザイナ佐藤理によって創造されて、どのゲームでも似ていないように志された。\r\n In celebration of the original game's release, let's make some games in the same style to show our love for it!\r\n 「LSD」の発売記念を祝うため、あの唯一な奇ゲーへの愛を込めて、同じモチーフにするゲームを作ろう！\r\n In case you haven't heard of LSD before, here's a YouTube video from Kotaku that explains it far better than I ever could: \n もしかして「LSD」のことをご存じない方がいたら、こちらのKotakuによるビデオをご覧になってください。（ナレーションは英語）\n </span> \r\n Community\n The jam's community is hosted in the LSD Revamped Discord server ( https://discordapp.com/invite/NVmTEynCvZ ) - there is an #lsdjam channel there where you can talk about jam-related stuff with everyone. You can also of course use the Community tab here on itch.io too!\n ジャムのコミュニティは、LSD Revamped Discord サーバー ( https://discordapp.com/invite/NVmTEynCvZ ) でホストされています。そこには #lsdjam チャンネルがあり、ジャム関連のことをみんなと話し合うことができます。もちろん、itch.io のコミュニティ タブも使用できます。\n Goal\n Make a dream emulator. \nドリーム・エミュレータを作ること。\n What is a dream emulator? An interactive audiovisual experience that lets you explore a dream, or multiple dreams. \n ドリーム・エミュレータって何？ オーディオとビデオを込めて、夢を探検する体験をまとめるゲーム。 \n Whose dreams am I emulating? Anyone's! You could do your own, a friend's, or perhaps what you imagine someone else's dreams are like!\n 誰の夢をエミュレートする？ 誰の夢でもいい！自分の夢、友達の夢、ゲームのために想像した夢でも大丈夫！\n Guidelines\n The game should be in some way based around dreams or dreaming.\n夢や夢を見ることにベースするゲーム。\n Don't rush or stress yourself! The jam isn't judged, and the deadline is a soft deadline. I'll happily make late submission links for anyone that needs them. The only goals here are to celebrate LSD's release, and make something cool and interesting!\n急がなくても大丈夫！このゲームジャムには審判、「勝ち」や「負け」はない。そして、締め切り日が過ぎたゲームの投稿はOK。締め切りが過ぎてもまだ時間が要る方に喜んで遅く受け取ります。このゲームジャムの第一は、「LSD」の記念を祝うことなので、面白いゲームを作ってください！\n Please don't use generative AI in your jam entry, usage of generative AI is explicitly prohibited for any entries in this jam.\nジャムへのエントリーでは生成 AI を使用しないでください。このゲーム ジャムへのエントリーでは、生成 AI の使用は明示的に禁止されています。\n You can work with as many people as you want. If you're looking for people to team up with then make a post in the community tab!\n投稿のゲームは、一人で作った作品でも、チームで作った作品でもOK。もしチームを作りたい、入りたいなら、「Community」タブへ。\n You can use things created outside of the jam in your entry. However, the entry must have been worked on during the jam. You can't submit a previous project that you are doing no work on whatsoever.\n他人が作ったデジタル・アセットを使ってもいい。\n If your game contains content of a sensitive nature, please make sure it has content warnings in places that are impossible to miss (the game page, the splash screen, etc).\nもしもセンシティブな内容が入っていたなら、注意の画面か見落とせない注意の知らせも入れてください。（ダウンロードのページとか、ゲームの最初とか）\n You can make multiple entries if you want, but they have to be different games/experiences.\n同じチームか同じゲームクリエイターからの二重投稿は大丈夫だけど、ちゃんとしている別の作品を願います。\n Your entry can be made in anything! You could make it in Godot, Game Maker, RenPy, whatever you'd like! As long as people can play it!\nどのゲームエンジンでもOK。Godot、Game Maker、Renpyなど、何でもいい。プレイヤーが楽しめることが第一。\n Tips\n Try to be experimental, see if you can make something unlike anything else.\nエクスペリメンタルで作ってみてください。他のゲームに似ていないよう、プレイヤーは新しい体験が出来るよう、何でもOK。\n Exploration is the name of the game, create interesting environments!\n面白い探検のため、面白い環境やエリアを作ってみてください。\n If you can't think of any dream-like ideas, the LSD Revamped discord ( https://discordapp.com/invite/NVmTEynCvZ ) has a channel where people post their dreams (#dream-journal). It's also a great place to discuss the jam itself - we have a channel specifically for the jam (#lsdjam).\n公式Discordサーバーはこちら👉👉👉 https://discordapp.com/invite/NVmTEynCvZ サーバーに入って、他のファンと話してみてください！\n Use the community tab of the jam to meet other participants and team up!\n ---\n Here is the logo with no background in case you would like to use it for anything :)\n Submitted so far (35) \n All submissions · Browser playable (24) · Windows (15) macOS (5) Linux (4) Android (4) No submissions match your filter\n Add to collection Oomy Dreams Explore dreams as a bunny Bloof Adventure Play in browser Add to collection Wobbly Jelly Arena Bump the rival jellies off the floating island — be the last jelly wobbling! ShaheerDigital Action Play in browser Add to collection Tokyo Neon · طوكيو نيون Open-world life in Tokyo: drive, fly, fall in love · عيش حياتك في طوكيو: سوق، طير، حب Ziadgg Simulation Add to collection Tile Triple Match Match 3 tiles, clear the board! ShaheerDigital Puzzle Play in browser Add to collection REM — eight dreams, then you forget A dream you wipe your way through. Eight dreams, then you forget. Made for LSDJAM 2026. Nebula Network Play in browser Add to collection NULLSLEEP $1 wander through 11 strange dreams, explore mysterious places, and find your way to the final awakening. obsession Adventure Add to collection No Signal October 2007. Home alone for the night. inckl Adventure Play in browser Add to collection Who killed English? Yodak Platformer Add to collection Gibbon Banana Swing Swing through the jungle, grab every banana — and don't splash into the river! One-button arcade fun for kids! ShaheerDig",
+  "entrou": "2026-12-27T06:29",
+  "atualizado": "2026-12-27T06:29",
+  "upd": "Item novo no mural (coleta de 27/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:gamedevs-against-cancer-2027-10-october",
   "fonte": "itch.io",
   "orgao": "mackmakesgames1.itch.io",
