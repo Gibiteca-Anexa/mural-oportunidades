@@ -1,5 +1,140 @@
 [
  {
+  "id": "itch:games-for-cats-jam",
+  "fonte": "itch.io",
+  "orgao": "stmn.itch.io",
+  "esfera": "",
+  "t": "Games for Cats Jam",
+  "d": [
+   "Game jam online de jogos de toque para gatos, com envio de 15 a 31 de janeiro de 2027. Jogos em HTML5 para tablet, sem custo. Não há prêmio em dinheiro; os três melhores ganham vídeo com o gato jogando e um selo.",
+   "Por que interessa: Game jam de jogos para tablet em HTML5, relacionada ao desenvolvimento de jogos digitais, que o desenvolvedor pode participar."
+  ],
+  "url": "https://itch.io/jam/games-for-cats-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-15",
+    "2027-01-31",
+    "o"
+   ],
+   [
+    "Início da jam",
+    "2027-01-15",
+    null,
+    "a"
+   ],
+   [
+    "Encerramento do envio dos jogos",
+    "2027-01-31",
+    null,
+    "o"
+   ],
+   [
+    "Resultados",
+    "2027-02-17",
+    null,
+    "os"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://stmn.itch.io.\nTítulo: Games for Cats Jam\nEnvio dos jogos: 2027-01-15 a 2027-01-31\nTexto: class=\"jam_content user_formatted\"> Your next player has four paws\n Make a small touch game for a cat. When the jam ends, I put every entry on a tablet, set it down in front of Lala, my cat, and we find out who understood the audience.\n No theme. No cat needed. Solo devs, teams and first timers are all welcome.\n Dates\n January 15: the jam starts\n January 31: submissions close\n February 1 to 17: Lala plays, your cats vote\n February 17: results, on World Cat Day (one of several, cats insisted)\n How games are judged\n Two questions: did the cat care, and did you? Each one is answered twice, by us and by you.\n Cat Interest\n Does the cat watch, tap, chase and come back for more? Walking away is also feedback.\n Cat Interest (Lala). The main prize. Lala, my Ragdoll, plays every game and I write down what happens. A game that gets ignored gets a second try on another day, because cats have moods.\n Cat Interest (Your Cats). Only cats may vote here. If you or your team submit a game, put the other games in front of your cat and enter the stars on its behalf, since paws are bad at forms. No cat? Borrow one.\n Effort\n Graphics, sound, polish and ideas. A tiny finished game beats a big broken one. Humans may vote here.\n Effort (Host). My own ranking.\n Effort (Participants). Stars from everyone who submitted a game.\n Rules\n Touch only. The cat has no mouse. It would only eat it.\n It must run in the browser on a tablet. I test on an iPad-type tablet, so upload an HTML5 build that is playable on the itch.io page. No installs.\n Free to play, and made during the jam. Existing engines, code libraries and assets you have the rights to are fine.\n AI is allowed for code, art, sound, anything. Just fill in the AI disclosure on your project page.\n Be kind to the cat. No sudden loud sounds, no strobe effects.\n Keep the play area clean. No ads, links or pop-ups a paw could open.\n One entry per person or team. Keep it family friendly.\n Designing for paws\n Use yellow and blue. Red and green look dull and alike to a cat, so a red bug on grass almost disappears. A yellow fish on blue water is hard to miss.\n Move it. Quick darts, short stops and hiding at the edge beat smooth, steady motion.\n Go big. A paw is not a fingertip. Use large targets and forgive a near miss.\n Expect many touches at once. Paws land with several toes, and sometimes with the whole cat.\n Let the cat win. A caught target should react: squeak, splash, burst, then come back.\n Skip the menu. One tap from me to start, then no buttons the cat can hit by accident.\n Test on a real tablet. Check full screen, landscape, swipes and that sound starts after the first touch.\n What do I win?\n This is the first edition, so there are no cash prizes. The top three games in Cat Interest (Lala) get a video of Lala playing them, yours to use on your page and in your trailer, plus a Cat Approved badge.\n Questions\n Can I enter if I don't have a cat? \nYes. Lala is on duty.\n Can humans enjoy the game too? \nSure, but only one of us gets to purr about it.\n What if the cat hates everything? \nThen we have learned something about cats. Effort still counts.\n Something unclear? Ask in the community tab.\n Hosted by stmn and one very strict cat.",
+  "entrou": "2026-12-28T06:51",
+  "atualizado": "2026-12-28T06:51",
+  "upd": "Item novo no mural (coleta de 28/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:drunk-yeti-arcade-jam-1",
+  "fonte": "itch.io",
+  "orgao": "drunkyeti.itch.io",
+  "esfera": "",
+  "t": "Drunk Yeti Arcade Jam #1 — One Button, One Twist",
+  "d": [
+   "Game jam online para criar um jogo pequeno e original em torno de uma ação principal com um botão. Jogos em HTML5 ou WebGL, enviados de 08 a 15 de janeiro de 2027. Prêmio de 1º lugar: US$ 25 (cerca de R$ 138) e 2º lugar: US$ 10.",
+   "Por que interessa: Game jam de criação de jogos digitais, com premiação em dinheiro e inscrição aberta a qualquer pessoa."
+  ],
+  "url": "https://itch.io/jam/drunk-yeti-arcade-jam-1",
+  "cid": "Online",
+  "km": null,
+  "premio": 138,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-08",
+    "2027-01-15",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://drunkyeti.itch.io.\nTítulo: Drunk Yeti Arcade Jam #1 — One Button, One Twist\nEnvio dos jogos: 2027-01-08 a 2027-01-15\nTexto: class=\"jam_content user_formatted\"> \n One Button, One Twist\n Build a small original game around one main gameplay action. The twist can come from the level, the rules, the timing, or what the button does over time. Menus, movement, accessibility alternatives and pause controls do not count against the theme.\n How to enter\n Submit an HTML5 or WebGL game that opens in a desktop browser. Include controls, supported devices, and credits for every contributor and third-party asset. Teams are welcome. Share only work you have the rights to distribute and label mature content clearly.\n Voting and showcases\n Participants vote on other entries for Theme, Playability and Craft. Jam Winners follow the voting results. Studio Picks are separate from the ranked winners. Selected games may be featured in the Drunk Yeti Arcade with creator permission and credit.\n Awards\n First place: $25 . Second place: $10 . Both winning games will be featured on the Drunk Yeti Studio website with mobile-optimized builds, creator permission and credits. We’ll work with the creators to check the phone layout and touch controls before the showcase.\n See the four-week Arcade Jam schedule .\n From the studio arcade: Watch A Rocket’s Intensity gameplay or play the arcade build .",
+  "entrou": "2026-12-28T06:51",
+  "atualizado": "2026-12-28T06:51",
+  "upd": "Item novo no mural (coleta de 28/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:promptjam",
+  "fonte": "itch.io",
+  "orgao": "sounow123.itch.io",
+  "esfera": "",
+  "t": "PromptJam 1: game jam com código, arte e áudio feitos só por IA",
+  "d": [
+   "Game jam em que jogos devem ser feitos 100% por IA (código, visuals e áudio). A história e o conceito são obrigatoriamente humanos. Prêmio de US$ 50 (R$ 275) ao 1º lugar. Envio dos jogos de 28 a 31/01/2027.",
+   "Por que interessa: Game jam ligada a jogos digitais e inteligência artificial, com prêmio em dinheiro. Exige fluxo de trabalho só com IA, o que contraria o modo de produção convencional do desenvolvedor, mas o tema é diretamente relevante."
+  ],
+  "url": "https://itch.io/jam/promptjam",
+  "cid": "Online",
+  "km": null,
+  "premio": 275,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-28",
+    "2027-01-31",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://sounow123.itch.io.\nTítulo: PromptJam 1\nEnvio dos jogos: 2027-01-28 a 2027-01-31\nTexto: class=\"jam_content user_formatted\"> \n We’re flipping the script on traditional game jams! Games made with conventional, hand-made workflows are not allowed here—your game's code, visuals, and audio must 100% be AI-generated.\n The theme is currently a secret! It will be revealed on the day the jam starts at the top of this page.\n Allowed AI Models (All Free to Use) For coding & generation: You may only use GPT-6.2 Sol , GPT-6 Luna , or Gemini Helyum . (All of these models are completely free to use. Open-source and free AI models such as DeepSeek, Kimi, or Bilge Kumru are also allowed, though we do not recommend using them.) \n Banned tools: Using Cloud Code is strictly prohibited.\n Visuals, Audio & Code Code: Must be written entirely by AI.\n Visuals: Must be generated entirely by AI (you can use either GPT or Gemini).\n Audio & Music: Must be created entirely by AI.\n Story & Game Concept (Critical Rule!) The story and core game idea must be 100% your own .\n If we detect that the story or concept was generated by AI, the game will be immediately disqualified .\n When submitting your game, you must include both of the following:\n Playable Game Build: A Windows .exe, an Android .apk, or a browser-playable HTML version of your game.\n Project File / Chat History (Proof): To help us verify your process and ensure all rules were followed, you must download and submit your AI chat log along with your project (for example, click the three dots in the top-right corner of Gemini or GPT and select \"Download this chat\" ).\n Once the submission deadline passes, all games and chat logs will be individually reviewed by the judges .\n Submissions that follow all rules (approved models only, human-made story/concept, and full chat log included) will be approved and ranked based on Theme, Story/Concept, AI Execution, and Gameplay.\n Judges \n Selman Gürgün \n Serhat Mammadov\n 🏆 Prizes \n Grand Prize (1st Place): ) $50 USD to cover the Steam Direct publishing fee, so the winning developer can release their game on Steam!\n !!!!!!!!!An important criterion to keep in mind: you must place first among at least 55 people.!!!!!!!!!!!\n ⚠️ Important Disqualification Warning \n Please make sure to upload your AI chat history / project log on the same page where you submit your game. Any submission submitted without the AI chat log (proof of your conversation with the AI) will be immediately disqualified .",
+  "entrou": "2026-12-28T06:51",
+  "atualizado": "2026-12-28T06:51",
+  "upd": "Item novo no mural (coleta de 28/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:proneko-jam-2027",
   "fonte": "itch.io",
   "orgao": "proneko.itch.io",
