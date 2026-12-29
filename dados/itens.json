@@ -1,5 +1,587 @@
 [
  {
+  "id": "itch:adventures-in-dolmenwood-jam",
+  "fonte": "itch.io",
+  "orgao": "necroticgnome.itch.io",
+  "esfera": "",
+  "t": "Adventures in Dolmenwood Game Jam",
+  "d": [
+   "Game jam para criar módulos de aventura curtos (até 2.500 palavras em PDF) para o RPG Dolmenwood. Prêmios: US$ 500 (R$ 2.750) ouro, US$ 400 silver e US$ 300 para o público. Envio até 15/02/2027.",
+   "Por que interessa: Game jam de criação de aventuras para RPG, com prêmios em dinheiro, aberta a participantes de qualquer lugar e relacionada a design de jogos."
+  ],
+  "url": "https://itch.io/jam/adventures-in-dolmenwood-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": 2750,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-15",
+    "2027-02-16",
+    "o"
+   ],
+   [
+    "Envio do módulo de aventura",
+    "2027-01-15",
+    "2027-02-15",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://necroticgnome.itch.io.\nTítulo: Adventures in Dolmenwood Game Jam\nEnvio dos jogos: 2027-01-15 a 2027-02-16\nTexto: class=\"jam_content user_formatted\"> \n To celebrate the amazing Dolmenwood role-playing game community, Necrotic Gnome is partnering with 3D6 Down the Line to host the first official Adventures in Dolmenwood Game Jam . This event is all about creating short adventure modules within the fantasy fairytale forest of Dolmenwood.\n A panel of judges from Necrotic Gnome and 3D6 DTL will award cash prizes to the winning entries. A winning adventure will also be featured on an upcoming episode of 3d6 Down the Line. An additional cash prize will be awarded to the ranked “community pick” for best module.\n Submit an adventure module PDF for use with the Dolmenwood role-playing game before February 15, 2027 .\n Adventures must be no longer than 2,500 words.\n Submissions must be new, original adventures. Already-published adventures are not allowed.\n Adventures must be published under the Dolmenwood Third-Party Licence .\n Collaboration is allowed and encouraged but take note that one account must act as the “owner” and submit the game jam entry. Any awarded prize money will be paid out to a single account.\n Creators may set their submissions as paid content but a free copy must be distributed to judges via 3pp@necroticgnome.com .\n No racism, sexism, transphobia, or any other bigotry/hate speech is tolerated.\n No AI generated content allowed.\n And some recommendations:\n We recommend a site-based adventure with 10-20 keyed areas and a map.\n We recommend setting adventures in original, general locations within Dolmenwood instead of specific, canonical locales (e.g. “a barrow mound in Hex #1504” rather than “the interior of Hoarblight Keep”)\n We recommend featuring at least 1 monster from the Dolmenwood Monster Book.\n Feel free to follow the structure and area description format used in official Dolmenwood adventures, for example The Weaver & The Redcaps .\n Entries will be judged by Necrotic Gnome staff and 3D6 Down the Line cast members:.\n Gavin Norman: Founder of Necrotic Gnome and creator of Dolmenwood and Old-School Essentials .\n Jon Britton: Host and referee for 3d6 Down the Line and the author of “ Feats of Exploration .”\n Edward “Ted” Hunter: Cast member of 3d6 Down the Line and the author of “ The Tomb of Armansquagulat .”\n Chance Dudinack: Staff writer for Necrotic Gnome, a contributor to Dolmenwood, and the author of “ Black Wyrm of Brandonsford .”\n Brad Kerr: Staff writer for Necrotic Gnome, co-host of “Between Two Cairns,” and the author of “ Against the Horselord .” \n Noah Green: Editor for Necrotic Gnome, a contributor to Dolmenwood, and the author of “ Shadows and Flesh .” \n Submissions will be judged on the following, equally-weighted criteria:\n Writing : Is the prose clear, concise, and evocative?\n Creativity: Are the ideas presented in the work fun, original, interesting, or unexpected?\n Playability : Are ideas effectively communicated for ease of use at the table?\n Use of setting: Does the adventure feel appropriately “Dolmenwood?”\n Visuals: Do the art, maps, and layout contribute positively to the adventure?\n Judges pick gold: $500\n Judges pick silver: $400\n Audience pick: $300\n 3D6 Down the Line will pick a winning entry to feature on an upcoming episode. \n Prize money will be awarded via PayPal or Wise.\n Dolmenwood online rules reference: https://www.dolmenwood.necroticgnome.com/rules .\n Dolmenwood creator kit, third-party license, and publishing guidelines: https://necroticgnome.com/pages/publishing-for-dolmenwood .\n All art by the fabulous Pau Hami .",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:uplifting-game-jam-cash-prizes-12",
+  "fonte": "itch.io",
+  "orgao": "lightbearsoftware.itch.io",
+  "esfera": "",
+  "t": "Uplifting Game Jam - CASH PRIZES $$",
+  "d": [
+   "Game jam da LightBear Software para jogos que inspirem e tragam alegria. Prêmios em dólar: US$ 50 para o 1º lugar, caindo até US$ 15 para o 5º (cerca de R$ 275 e R$ 82,50). Envio de 1 de junho a 14 de junho de 2027, em inglês.",
+   "Por que interessa: Game jam de desenvolvimento de jogos, com prêmios em dinheiro e uso de ferramentas de software, alinhada ao perfil de desenvolvedor de jogos."
+  ],
+  "url": "https://itch.io/jam/uplifting-game-jam-cash-prizes-12",
+  "cid": "Online",
+  "km": null,
+  "premio": 275,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-06-01",
+    "2027-06-14",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://lightbearsoftware.itch.io.\nTítulo: Uplifting Game Jam - CASH PRIZES $$\nEnvio dos jogos: 2027-06-01 a 2027-06-14\nTexto: class=\"jam_content user_formatted\"> \r\n ✦ LightBear Software ✦\n is Hosting Our Twelfth Game Jam! \n Make a game that uplifts, inspires, and brings joy. Make us smile. Help us heal. Show us hope. Remind us what love is all about. Help us find peace. Let's make games that feel like a warm hug 🤗 \n Image above from Jeremy Bishop \n ✦ 🏆 PRIZES! (USD) ✦\n ✧ 🥇 1st Place ✧\n $50 Cash Prize\n+ 1 year CraftPix Membership \n ✧ 🥈 2nd Place ✧\n $35 Cash Prize\n+ 1 year CraftPix Membership \n ✧ 🥉 3rd Place ✧\n $25 Cash Prize\n+ 1 year CraftPix Membership \n ✧ 4th Place ✧\n $20 Cash Prize\n+ 1 year CraftPix Membership \n ✧ 5th Place ✧\n $15 Cash Prize\n+ 1 year CraftPix Membership \n Payments will be sent via Zelle, CashApp or PayPal . We'd love to work with the creators of the top games on future publishing deals! 🚀\n ✦ 🏅 How Winners Are Chosen ✦\n The top 5 games will be selected from the top 15 in the itch.io rating queue, based on these seven categories:\n Theme • Upliftment • Gameplay/Fun • Visuals / Art\nCreativity / Innovation • Smoothness / Polish • Music/Sfx\n ✦ 📜 RULES ✦\n 💖 Games must be designed to uplift the player. \n👤 Discord Requirement: Submitters must be \nLevel 1 or higher on our Discord server.\n🛠️ Tools & Assets: Any development tools and external \nassets may be used, provided they are free or properly \npurchased. All creators and tools must be credited\n in your game's description.\n🤖 AI Usage: Generative AI is optional in only one of these \ncategories: Art, Audio, or Coding. You can choose which one.\n👥 Team Size: Maximum of 5 people per team.\n👨‍👩‍👧‍👦 Family Friendly: Games must be appropriate for a family-friendly audience.\n⏱️ Release Date: Games must be released within the submission period.\n📥 Submissions: Only one submission per person or team is allowed.\n ✦ 🎮 THEME ✦\nTo be revealed June 1!\n ✦ 🏆 SPONSORS ✦\n 🏆 Prizes from CraftPix: the Top 5 Teams (up to 5 members per team) will each receive a 1-Year Membership Subscription to CraftPix.net, that's up to 25 memberships total!\n ✦ ❓ Questions? ✦\n Feel free to reach out! 📧 Contact us at Discord\n ✦ 💬 Join Our Server✦\r\n✦ & Follow Our Socials ✦\n Discord \r\n Links",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:uplifting-game-jam-cash-prizes-11",
+  "fonte": "itch.io",
+  "orgao": "lightbearsoftware.itch.io",
+  "esfera": "",
+  "t": "Uplifting Game Jam - CASH PRIZES $$",
+  "d": [
+   "Game jam da LightBear Software para jogos que animem, inspirem e tragam alegria. Envio de 2027-03-01 a 2027-03-14. Prêmios em dólar: US$50, 35, 25, 20 e 15 (1º ao 5º lugar), mais 1 ano de assinatura CraftPix. Não exige residência.",
+   "Por que interessa: Game jam de jogos digitais com prêmios em dinheiro, aberta a inscrições e relacionada a desenvolvimento de jogos."
+  ],
+  "url": "https://itch.io/jam/uplifting-game-jam-cash-prizes-11",
+  "cid": "Online",
+  "km": null,
+  "premio": 273,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-03-01",
+    "2027-03-14",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://lightbearsoftware.itch.io.\nTítulo: Uplifting Game Jam - CASH PRIZES $$\nEnvio dos jogos: 2027-03-01 a 2027-03-14\nTexto: class=\"jam_content user_formatted\"> \r\n ✦ LightBear Software ✦\n is Hosting Our Eleventh Game Jam! \n Make a game that uplifts, inspires, and brings joy. Make us smile. Help us heal. Show us hope. Remind us what love is all about. Help us find peace. Let's make games that feel like a warm hug 🤗 \n Image above from Jeremy Bishop \n ✦ 🏆 PRIZES! (USD) ✦\n ✧ 🥇 1st Place ✧\n $50 Cash Prize\n+ 1 year CraftPix Membership \n ✧ 🥈 2nd Place ✧\n $35 Cash Prize\n+ 1 year CraftPix Membership \n ✧ 🥉 3rd Place ✧\n $25 Cash Prize\n+ 1 year CraftPix Membership \n ✧ 4th Place ✧\n $20 Cash Prize\n+ 1 year CraftPix Membership \n ✧ 5th Place ✧\n $15 Cash Prize\n+ 1 year CraftPix Membership \n Payments will be sent via Zelle, CashApp or PayPal . We'd love to work with the creators of the top games on future publishing deals! 🚀\n ✦ 🏅 How Winners Are Chosen ✦\n The top 5 games will be selected from the top 15 in the itch.io rating queue, based on these seven categories:\n Theme • Upliftment • Gameplay/Fun • Visuals / Art\nCreativity / Innovation • Smoothness / Polish • Music/Sfx\n ✦ 📜 RULES ✦\n 💖 Games must be designed to uplift the player. \n👤 Discord Requirement: Submitters must be \nLevel 1 or higher on our Discord server.\n🛠️ Tools & Assets: Any development tools and external \nassets may be used, provided they are free or properly \npurchased. All creators and tools must be credited\n in your game's description.\n🤖 AI Usage: Generative AI is optional in only one of these \ncategories: Art, Audio, or Coding. You can choose which one.\n👥 Team Size: Maximum of 5 people per team.\n👨‍👩‍👧‍👦 Family Friendly: Games must be appropriate for a family-friendly audience.\n⏱️ Release Date: Games must be released within the submission period.\n📥 Submissions: Only one submission per person or team is allowed.\n ✦ 🎮 THEME ✦\nTo be revealed March 1!\n ✦ 🏆 SPONSORS ✦\n 🏆 Prizes from CraftPix: the Top 5 Teams (up to 5 members per team) will each receive a 1-Year Membership Subscription to CraftPix.net, that's up to 25 memberships total!\n ✦ ❓ Questions? ✦\n Feel free to reach out! 📧 Contact us at Discord\n ✦ 💬 Join Our Server✦\r\n✦ & Follow Our Socials ✦\n Discord \r\n Links",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:what-are-you-afraid-of-",
+  "fonte": "itch.io",
+  "orgao": "earacorn.itch.io",
+  "esfera": "",
+  "t": "WHAT ARE YOU AFRAID OF? (game jam de horror pessoal)",
+  "d": [
+   "Game jam de horror sem vencedor e sem prêmio: crie um projeto narrativo ou experimental que assuste você mesmo. Aceita jogos, HQs, poesia, zines, curtas. Proíbe IA generativa, fan art e assets de jogo. Inscrições de envio: 2026-06-01 a 2027-01-01. Hoje já está aberta.",
+   "Por que interessa: Game jam de horror aberta para jogos e outras mídias narrativas, relevante para um desenvolvedor de jogos e software."
+  ],
+  "url": "https://itch.io/jam/what-are-you-afraid-of-",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-06-01",
+    "2027-01-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://earacorn.itch.io.\nTítulo: WHAT ARE YOU AFRAID OF?\nEnvio dos jogos: 2026-06-01 a 2027-01-01\nTexto: class=\"jam_content user_formatted\"> THIS JAM IS 18+ AND BY ITS NATURE INCLUDES DARK TOPICS AND THEMES \n Imagine the perfect horror project. A project that was tailor made to terrify you personally. Every aspect crafted expertly to send cold sweat down your spine, make your stomach sink with dread, make you feel observed, witnessed, known in the worst way possible. What would that project look like? What medium would it be? What would it be about? \r\n For this jam, answer that one question: \r\n What are you afraid of?\r\n GOAL: \r\n Create a project (Video game, Comic, TTRPG, Art Zine, Prose, Poetry, Short Film, etc) with the explicit goal of creating something that terrifies you, the artist. Tap into those phobias, confront your idiosyncrasies, your neurosis, those strange, minor things that make your skin prickle. Whatever medium that perfect project would be, make it as such, even if you have never worked in that medium before. Push yourself mentally and physically to make the perfect horror project crafted just to scare yourself. \r\n Because this is a project expressly about pushing your own comfort zones and experimenting with mediums you’re unfamiliar with, this jam will be much longer than my other jams have been. \r\n Note: Know yourself and what will cause you harm. If participating in this jam would be harmful for you in some way, then don’t do it. This is a prompt, not a challenge. There is no winning. \r\n At the end of this Jam will be a curated Personal Fears bundle. If you’re interested in that, please also feel free to submit your projects to the bundle! Participating in this jam does NOT guarantee that you will be included in the bundle. \r\n THIS IS NOT A RANKED JAM. THERE IS NO WINNER. \r\n Works which utilize Generative AI are not eligible for the jam or bundle. \r\nWorks must be original content. Fan works are also not eligible for this jam or bundle. \r\nThis jam is only accepting full narrative or experimental art projects. Do not submit game assets for this jam. \n FAQ\r\n But what if no one else thinks this is scary?\r\nThat doesn’t matter. Don’t worry about what other people think is scary. This is about what YOU personally think is terrifying, uncomfortable, or makes your skin crawl. If that means an art zine that’s just photos of things you find unsettling, go for it! If that means a comic where you see a child in the woods, that’s the project for you! If that means a video game where you’re chased by giant vacuums, hell yeah! \r\n For example, I am making a game where you walk through a house in the dark and nothing happens, because when I think of the perfect horror experience for me personally, that’s what I envision. It can seem strange and absurd to other people, it doesn’t matter. The only person you’re trying to scare here is yourself. Capture whatever that means to you. \r\n Since this is a horror jam, are there any topics that are off limits? \r\nHorror is the exploration of the taboo, so there is no censorship in regards to what you can or can’t cover in your project. However, safety is important, and content warnings are highly encouraged. They don’t need to be front and center if it could spoil your story, but it is best practice to have them easily available so people can know what they’re getting into beforehand. Horror is about being disturbing, but we still want to avoid harm as best we can. \n Content warnings are not a moral judgment, just a safety tool. \r\n If you have questions about how to approach content warnings for your project, I’ll put together a basic guide to content warnings in the community section. \r\nTHAT BEING SAID. Works that are expressly endorsements of real world violence or intolerance against minority groups or hate speech will not be tolerated. \r\n If NSFW allowed?\nFor the Jam: If your personal hell project involves erotic situations, then absolutely go for it! However, for the bundle, we will for the most part be rejecting full erotica projects due to ITCH’s policies. Sorry! \r\n What should I make? \r\nWhatever will scare you the most! TTRPGs, games, comics, fiction, poetry, art zines, some combination of all of that or more! The more diverse the better! If your ideal project would be a short film, you can also submit that!\r\n Is this jam curated/is there a winner? \r\nThe Jam itself is not curated and there will be no winner. It’s just about the joy of creating something! But, there will be a bundle made after the jam which will be curated, probably to about 20-30 pieces. \nHowever I will be keeping an eye on the submissions to ensure no one submits something against the rules or entirely off theme. \n You say no fan art, are fairytales allowed? \r\nAbsolutely! Where would we be without dark and horror retellings of fairy tales? Fairy tale retellings are welcome and encouraged! Similarly, works exploring public domain horror concepts (Dracula, Carmilla, Frankenstein, H.P. Lovecraft, etc) are also welcome. \r\n Can my jam project be commercial/cost money? \r\nYes! Feel free to put whatever price you would like on it. If you are also submitting to the bundle, I’ll probably reach out for access keys for moderation purposes once I have put together my shortlist. \r\n I’m already working on a project, can I join the jam with that? \r\nYes! You are welcome to begin work early or continue on a project you’re already making. This is about motivation and finishing a project, not a competition with a strict timeline. \r\n I’m a person/company who wants to collaborate with you on this jam and offer prizes for the winner. How can I contact you?\r\nWell! You clearly didn’t read the jam details as there is no winner and no rankings! If you message me offering prizes or asking for free advertising, I’m going to tell you no automatically for not reading the details. If you have a different, interesting idea for collaboration, tell me your favorit",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:public-domain-illustration-jam",
+  "fonte": "itch.io",
+  "orgao": "regularbird.itch.io",
+  "esfera": "",
+  "t": "Public Domain Illustration Pack Jam",
+  "d": [
+   "Game jam de projetos de mesa (RPG, jogo de tabuleiro, ficha) feita a partir de uma imagem sorteada de domínio público. Envio de 2026-12-01 a 2027-02-01. Pode cobrar pelo projeto. Sem IA generativa.",
+   "Por que interessa: Game jam de projetos de jogos de mesa e RPG, com foco em criação de jogos, alinhada ao trabalho com jogos."
+  ],
+  "url": "https://itch.io/jam/public-domain-illustration-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-01",
+    "2027-02-01",
+    "o"
+   ],
+   [
+    "Revelação das imagens sorteadas",
+    "2026-12-01",
+    "2026-12-01",
+    "as"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://regularbird.itch.io.\nTítulo: Public Domain Illustration Pack Jam\nEnvio dos jogos: 2026-12-01 a 2027-02-01\nTexto: class=\"jam_content user_formatted\"> In this jam, you will be assigned at random one image from one of Mark Felps's curated Public Domain Illustration Packs . Your challenge is to create a tabletop project that uses your assigned image. No outside images are allowed! Your tabletop project can be anything: board game, character sheet, ttrpg system, one-page dungeon, magic item, etc.! \n Click here to find your image assignment! This page is updated daily! \n Here are the details:\n Image assignments will be revealed on December 1, 2026, and you will have two months to submit your project. \n Anyone joining after the start will be given an image as quickly as we can assign one. \n Participants may request a replacement image, but we hope you embrace the challenge and stretch your thinking and creativity! \n Participants who would like to make additional projects after their first submission are free to request another image.\n Images may be cropped and modified. No additional images are allowed.\n This jam is not ranked, but we encourage everyone to read and rate submissions. \n Join our Discord to share your progress and get input and feedback.\n Mark has contributed over 900 hand picked images from magazines, books, advertisements, and more, covering all varieties of genres and graphic styles from the early 20th century. Make good things! \n Rules: \n Feel free to charge for your project.\n No generative AI.\n No hateful content.\n Submitted so far (18) \n All submissions No submissions match your filter\n Add to collection Last Run Or Never - One Page TTRPG A GMLess TTRPG about escaping the strange creature terror in town danekopa Add to collection A Near Hill $2 a journaling game about getting what you want Paul Czege Add to collection Myth of the Gate Knight Myth and Knight for Mythic Bastionland EveVsEvil Add to collection D66 Formalities for Greeting Royalty D66 practices that may be asked of a visitor in order to gain a royal's audience... VanceA Add to collection VESTYJ, The Gift Moon A moon for Realis regularbird Add to collection CABIN BOY A letter-writing game of the high seas. Sivad's Sanctum Add to collection Swan Song / Canto de cisne A GMless tabletop role-playing game / Juego de rol de mesa sin máster Garbo Rol Add to collection D66 Formalities for Greeting Royalty, Part II VanceA Add to collection M'Lord's Pus Draining M'Lords Pus Draining, a short, gross one page dungeon for Mörk Borg KnavesQuill Add to collection Cohort Unfinished Diceless Hexcrawl islandsaoirse Add to collection Quant & Keel: The Waters Between Supplement for Cairn rules and options for small water travel Noseatbelts Add to collection Tower of Rabble Build a tower at the behest of a bunch of bozos. Totesmyname Add to collection Night Ride of the Fairy Queen $5 You're on the case riding the rails through time! Basil Wright Add to collection The Man Reading a submission to Public Domain Illustration Pack Jam 2026 Zeugenberg Add to collection YOU ARE NOT THE CAT A TTRPG about a cat Shurebis Add to collection Upon Mine Honor! $1.50 a trick-taking tarot story game epigramps Add to collection THE WICKWARDEN A Custom Background for Cairn 2e Dead Format Press Add to collection THE PRINCESS OF HEAVEN A system-neutral dungeon Fedmar powered by",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:edenspark-game-jam-5",
+  "fonte": "itch.io",
+  "orgao": "edenspark.itch.io",
+  "esfera": "",
+  "t": "EdenSpark Game Jam #5 (tema: Miracles)",
+  "d": [
+   "Game jam online de um mês, tema 'Miracles'. Envio de 2026-12-01 a 2027-01-04. Exige jogo feito na engine EdenSpark, publicado no EdenSpark e no itch.io. Prêmios em dólar: US$ 4.000 em melhor jogo e US$ 1.000 por voto da comunidade. Participação aberta a qualquer pessoa.",
+   "Por que interessa: Game jam de criação de jogos, relacionada diretamente ao trabalho com desenvolvimento de games."
+  ],
+  "url": "https://itch.io/jam/edenspark-game-jam-5",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-01",
+    "2027-01-04",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://edenspark.itch.io.\nTítulo: EdenSpark Game Jam #5\nEnvio dos jogos: 2026-12-01 a 2027-01-04\nTexto: class=\"jam_content user_formatted\"> \n Welcome to the EdenSpark Game Jam series!\n Game Jam #5 Theme \"Miracles\"\n Miracles can be big: the creation of worlds, a last-second rescue, the impossible suddenly happening before everyone's eyes. But they can also be small — snow falling on exactly the right evening, something lost being found, a chance encounter. It's the small miracles that we most often associate with Christmas and the New Year — and making a miracle small yet truly touching may well be far more interesting than yet another grand one. How you interpret the theme is up to you: through story, mechanics, atmosphere, or something we can't even imagine yet. The main thing is that the connection to the theme should come through in the project's design and gameplay.\n Overview\n EdenSpark Game Jam is a series of online game jams for developers and anyone interested in creating games.\n Each month, participants receive a new theme via Discord , Telegram and EdenSpark website , develop a game within a set timeframe, and publish. Participation requires accepting EdenSpark Game Jam Rules .\n Check out the results of the first jam! \n Check out the results of the secons jam! \n Check out the results of the third jam! \n What to expect:\n 1 month of development;\n a great time with like-minded people;\n an opportunity to launch on consoles via the EdenSpark platform (upon consoles support launch);\n an active community around EdenSpark;\n bi-monthly cash prizes;\n a chance to win a grand prize at the end of the year. \n General Participation Terms\n Each monthly jam is a standalone competition.\n Please review the official rules before participating. If you have any questions, feel free to contact us via Discord or Telegram.\n Only games created during the current jam and compliant with these rules are eligible.\n Engine requirement: your game must be built using EdenSpark . Games developed with other engines (Unity, Godot, Unreal, etc.) do not qualify for jam prizes, even if submitted to the jam page.\n The game must be published on both EdenSpark and itch.io.\n To participate, you must be subscribed to at least one official channel: Discord \n Telegram .\n Organizers reserve the right to verify compliance and disqualify entries that violate the rules.\n The game must not violate: EU legislation;\n streaming platform policies (Twitch, YouTube).\n EdenSpark ToS ;\n Participants are expected to follow fair competition principles. Participation in multiple monthly jams is allowed, provided each submission is a separate project created for that specific jam.\n EdenSpark Game Jam Rules\n The full version of the game jam rules is available here . Make sure you understand and accept them, as terms listed there prevail in case of any inconsistency. All rights, obligations, and enforcement are governed by that document.\n Monthly Jam\n Each month features a separate competition with a total prize pool of $5,000 USD, distributed among winners of the current jam.\n Monthly Categories\n Best Game — $4,000 USD Total Prize Pool Three winning projects will be selected by the organizers and/or an invited jury, with prizes awarded as follows: $2,250 USD for 1st place, $1,000 USD for 2nd place, and $750 USD for 3rd place. Awards are based on overall quality, including idea, execution, coherence, and player experience.\n Community Choice — $1,000 USD Awarded to the project chosen by participants through voting.\n Grand Prize\n At the end of the year, all winners of “Best Game” and “Community Choice” will form a shortlist. From this list, the organizers and/or an invited jury will select three projects, with prizes distributed as follows: $50,000 USD for 1st place, $35,000 USD for 2nd place, and $15,000 USD for 3rd place.\n In addition, nine or more $10,000 USD grants will be awarded to selected promising projects, as determined by the organizers. These grants could be awarded to any game that participated in the monthly jam series regardless of whether it got other prizes or not.\n Registration and Community Participation \n Registration Requirements \n To participate in a given month, you must:\n register on the EdenSpark platform;\n register on the website itch.io;\n join the jam page on itch.io (each jam will have its own page);\n join at least one official channel ( Discord or Telegram );\n accept the contest rules;\n submit a game within the current jam deadline, or be part of a team that does. Getting Started Start Here \n Organizers may request verification of participation, identity, team composition, or authorship.\n Team Size \n We recommend teams of up to 7 people — this size typically allows for better coordination and faster decision-making.\n The maximum team size is 10 participants .\n Teams\n A participant may only be part of one team per jam .\n A participant cannot compete both solo and as part of a team in the same jam.\n Team composition cannot be changed after the deadline.\n All team members must be properly registered.\n All team members must be listed as co-authors on itch.io and EdenSpark (where possible).\n If a participant is not properly registered, their contribution may not be considered for prize eligibility.\n Community Participation \n Participants must be subscribed to at least one official channel (Discord or Telegram) in order to:\n receive the theme;\n stay updated on announcements and deadlines;\n communicate with organizers;\n resolve disputes efficiently.\n If a participant unsubscribes from all official channels before results are finalized, organizers may request additional verification.\n What Qualifies as a Jam Project \n A valid submission must:\n be created during the current jam;\n match the jam theme;\n be published on EdenSpark;\n be published and submitted on itch.io;\n use the EdenSpark Launcher and be built for any supported platform;\n be playable in the browser, or have downloadable ",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:makemoves",
+  "fonte": "itch.io",
+  "orgao": "plusoneexp.itch.io",
+  "esfera": "",
+  "t": "Make Moves Jam",
+  "d": [
+   "Game jam online para criar movimentos (moves) no estilo PbtA, com envio de jogos de 2025-12-31 a 2026-12-31. Não há prêmio em dinheiro nem exigência de residência.",
+   "Por que interessa: Game jam de design de jogos e movimentos para RPGs PbtA, relacionada a jogos digitais e design de games."
+  ],
+  "url": "https://itch.io/jam/makemoves",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2025-12-31",
+    "2026-12-31",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://plusoneexp.itch.io.\nTítulo: Make Moves Jam\nEnvio dos jogos: 2025-12-31 a 2026-12-31\nTexto: class=\"jam_content user_formatted\"> It's time to make Moves.\n What This Jam Is: \nThis is a jam to create or share singular Moves using Powered by the Apocalypse (PbtA) design philosophies. The Moves can be stand alone ideas, created for a game that exists, custom moves you have already made, or fever dreams for games that have not and may never happened. \nPbtA games are inspired by or in conversation with Apocalypse World by Meguey & Vincent Baker (the 3rd edition is funding right now ).\n Why This Jam Is: \nWe live in a time where the world around us is challenging in ways that can feel (and often are) overwhelming and intimidating. In the year 2026 the team at Plus One Exp, along with some of our friends, want to challenge ourselves to get more comfortable making Hard Moves. To push back against what is happening in our communities, creative spaces, and world. And while we want to make Hard Moves... maybe that's not your thing, or you don't have the bandwidth.\nThat's fine.\nWe think the world would be better if we were all making intentional moves in 2026. So in addition to challenging ourselves by dropping a zine and some merch reflecting on Hard Moves, we wanted to host a community jam celebrating all kinds of Moves.\nSo this is our invitation to you. \nThis year, make a Move.\nLet your life, dreams, fantasies, or choices inspire you and others. \nMake your moves Hard, Sharp, Cool, Weird, Aggro, Slick, Gooey, Hot, Cold, Dark, Whale, or Whatever.\nWrite moves that ask questions.\nMoves with a cost. \nMoves that are basic. \nMoves that are special.\nStep up & Make Moves.\n What This Jam Is Not: \nSomething that should drain you or feel like a chore. \nThis isn't a Dungeon23 or a City24 or something that has to be a large chunk of design. \nPick one Move to make this year & try to get it done.\nIf you want to make a lot of Moves.\nThat's great. Make more moves.\n How to Start: \nWe will be dropping tools & resources as we go and we know other folks will also. \nLast night (at the time of writing) Aaron helped 0sarahxfrank0 make her 1st move.\n Each month we will be hosting special guests to talk more about moves they have made, moves they love, and how to make moves. \n Submitted so far (29) \n All submissions · Browser playable (3) · Windows (3) Android (1) No submissions match your filter\n Add to collection When You Use a Power for the First Time A Move for introducing powers Jeff Good (LowGuppy) Add to collection Nature Moves for MOTW Natural magic moves for Monster of the Week gothHoblin Add to collection Judd Butchers the Poor Saavyhead's Amazing Craft a Thing Move (and other parts of Apocalypse World). judd.karlman@gmail.com Adventure Add to collection Sus au monstre - Anthologie de manoeuvres pour Monster of the Week Qui revient de Loin Add to collection Augury in Litany $10 A sex and sorcery TTRPG Jellyfishlines Add to collection Covert Koalas: Phasco Hand-drawn game about hidden koalas GameGlis Puzzle Add to collection The Snowflake Anthology A Collection Of Single Pbta Moves Inspired By Snowflakes Screwball Games Add to collection Moves to put Mysteries into any PbtA 2 moves to add emergent mysteries to any PbtA game; inspired by the Carved from Brindlewood system. ad delirium Add to collection Ruin archer obedKlein Educational Add to collection ZAHA $1 ZAHA-GAMES Play in browser Add to collection Isolated an optional condition for Masks: A New Generation ad delirium Add to collection The Gym Junkie - A Custom MotW Playbook Do monsters even lift? Dorian Blackwood Add to collection Help Comes (When You Need It Most) An MC Move for Your PbtA game. shrinemother Add to collection The Hanky Panky Move A Sex Move for Brindlewood Bay wellevorkanagawa Add to collection PAWN'S CROWN (Demo) Vampire Platformer GIF Add to collection pigeon core game A rules-light one-shot RPG about a teenage pigeon punk band trying to escape their own overdramatic lyrics. martynajasinska Add to collection FightLab hunglhp94 Fighting Play in browser Add to collection DYSPHORIA PROJECT [WARNING] Stay calm, you can go crazy. Psycodreams Studios™ Add to collection The Number a short lyric game & PBTA move about suicidal thoughts Norbez Jones (call me Bez) Role Playing Add to collection Softer Edges Homebrew optional rules for Monsterhearts 2 Sondeirypt Games Add to collection Intercepting Signals Additional homebrew character options for Public Access Sondeirypt Games <a class=\"action_btn add_to_collection_btn\" data-game_id=\"53",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:finish-your-nsfw-project-2026-q4",
+  "fonte": "itch.io",
+  "orgao": "dragulair.itch.io",
+  "esfera": "",
+  "t": "Finish your NSFW Project! 2026 - Q4",
+  "d": [
+   "Game jam sem prêmios para terminar ou atualizar projetos NSFW (adultos) até 2027-01-01. Sem premiação nem ranking; apenas incentivo para concluir trabalhos. Inscrição online no itch.io.",
+   "Por que interessa: Game jam de jogos digitais, relacionada ao desenvolvimento de games, mas voltada a conteúdo adulto e sem prêmio. As inscrições ainda estão abertas até 2027-01-01."
+  ],
+  "url": "https://itch.io/jam/finish-your-nsfw-project-2026-q4",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-10-16",
+    "2027-01-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://dragulair.itch.io.\nTítulo: Finish your NSFW Project! 2026 - Q4\nEnvio dos jogos: 2026-10-16 a 2027-01-01\nTexto: class=\"jam_content user_formatted\"> \n 🔞 THIS PAGE IS FOR ADULTS ONLY! 🔞\n The Goal ♡\n It is time to get your adult project completed!\nThis game jam is an arbitrary deadline to encourage you to update, or complete any active or outstanding NSFW projects you have started. Or just work on any ideas you're interested in and you've had laying around.\n Ranking is not implemented, and there are no winners or prizes. Just use it as an opportunity to get the work done!\n Community ♡\n We have an active community server on both Discord and Stoat, where you can chat with other adult developers, share your progress, find team members, and just be yourself. We also share resources, inspirations, motivation and knowledge with each other. We use the voice channel often to help each other stay focused while sharing what we work on. (participation optional)\r\n We use Stoat as a backup server: Invite to Stoat Server\r\n Rules ♡\n Please follow these:\r\n This jam is for nsfw content, but if your project is still fetishistic or otherwise suggestive in nature without being explicitly adult, it may still be accepted.\r\n Submitting your paid games are allowed!\r\nDo note that a s of July 2025, Itch.io no longer indexes any paid, or donation allowed NSFW games, so your game will not appear in search results on the site. Details here \r\n Only submit projects that have been published, or updated within the months of the Jam (start, to end of the quarter). Submissions that do not meet this criteria may be removed or disqualified.\r\n You may submit to other jams, as long as they accept submissions to multiple jams as well.\r\n Spam entries (seemingly submitted to irrelevant jams) (not related to adult content), and games that are not marked as adult, will be disqualified or removed from submissions.\r\n Incomplete or prototype submissions are allowed. You can keep working on it later if you want to, or not. You decide what your own goals are.\n Adhere to Itch.io guidelines regarding adult content. You can read them here: What is Allowed Adult content Guidelines \r\n Credits ♡\n Peach Icon - by Endang Firmansyah \r\n Submitted so far (90) \n All submissions · Browser playable (54) · Windows (67) macOS (37) Linux (38) Android (42) No submissions match your filter\n Add to collection NÁCAR 3DX · 18+ Mundo social 3D para adultos. Fiestas, yate, villa y miradas que se alargan. 18+ nacar3dx Simulation Play in browser Add to collection Milky Ranch Milking/Breeding Ranch Management mini-game Verpa Simulation Add to collection goonstack for Mac $19.99 Every clip at once. Moved to goonstack goonstack Add to collection Excess Velvet Champagne and claws. Rutting Bear Productions Simulation Play in browser Add to collection ChokePoint Real-time 2D interactive oral simulation with tactile physics and reactive multi-VA audio. Feverframe Simulation Play in browser GIF Add to collection Sweet Talk: Strip Quiz with Himejima Akeno (NSFW 18+) Pick the answer she really gave and her lace comes off band by band. A lewd anime quiz, free in your browser. Nocturne Waifu AI Puzzle Play in browser GIF Add to collection Slime Sanctuary Slime Sanctuary is a cozy, hand-drawn adult visual novel with a bit of management. HardStuckStudio Visual Novel Play in browser Add to collection Emporium: Assets. Order. Prosperity. Run a corporate empire built on slave contracts. An adult turn-based management sim with BDSM and character training. Ambrozja Simulation Add to collection H-Soul Caller Origins Harem Romance game combined with supernatural, fighting elements Monoliva Visual Novel Add to collection NSFW AI Art Collection — Pack 1 (20 Digital Images) $6.99 20 AI-generated NSFW digital artworks — anime, fantasy and cyberpunk pieces. Instant download. Logikal Editions Add to collection (ES6W) Escape Six Wives: Prototype A motion comic and early draft of Escape Six Wives, a character-driven visual novel. Sebulsik Visual Novel Play in browser Add to collection RogueCard: 18+ Anime Futa Roguelike with Online Play Free 18+ anime roguelike with online play: invite up to 3 friends to your room. Futa is a free body type. RogueCard Action Play in browser GIF Add to collection Monster Girl Ranger A storm, an island, a lot of monster girls and one human. Things escalate from there. YOUR CHOICE. Sir Spiderbro Adventure GIF Add to collection Breast Milkshake Cafe Four girls with overflowing breasts, your two hands, and one business plan. Wild Pear Games Visual Novel Play in browser Add to collection goonstack $19.99 Every clip at once. A packed video wall, local and private. goonstack GIF Add to collection Waifu Arcade: Lewd Strip Mini-Games (NSFW 18+) Quick strip games over 23 anime waifus: win a round and her lace comes off. Free in your browser. Nocturne Waifu AI Action Play in browser <a href=\"https://moon",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:slow-and-steady-vn-game-jam-1-sprint",
+  "fonte": "itch.io",
+  "orgao": "softheartsstudio.itch.io",
+  "esfera": "",
+  "t": "Slow and Steady VN Game Jam #1 SPRINT",
+  "d": [
+   "Jam anual de romances visuais em sprints de dois meses, sem competição. Sprint 01 foca em planejamento e direção criativa. Sem prêmio. Envio dos jogos de 2026-12-01 a 2027-01-31.",
+   "Por que interessa: Game jam de visual novels, relacionada a desenvolvimento de jogos digitais."
+  ],
+  "url": "https://itch.io/jam/slow-and-steady-vn-game-jam-1-sprint",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-01",
+    "2027-01-31",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://softheartsstudio.itch.io.\nTítulo: Slow and Steady VN Game Jam #1 SPRINT\nEnvio dos jogos: 2026-12-01 a 2027-01-31\nTexto: class=\"jam_content user_formatted\"> 🌿 Slow & Steady Visual Novel Jam\n Sprint 01 — Foundations\n One story. One year. One step at a time. \n Welcome to the Slow & Steady Visual Novel Jam , a year-long series of development sprints created to help visual novel developers bring stories to life, one step at a time.\n Unlike traditional game jams, where you're often challenged to create an entire game in just a few days or weeks, Slow & Steady is about something a little different:\n Taking your time, enjoying the process, and making consistent progress toward a game you're truly proud of. \n Whether you're dreaming of creating your very first visual novel, working on a passion project that's been sitting unfinished for years, or developing a commercial-quality game you'd eventually like to publish, you're more than welcome here!\n 🌱 Why I Created This Jam\n I've always loved the idea of game jams, but if you're anything like me, you might find that short deadlines don't always work that well for you.\n Sometimes, a week or even a month just isn't enough to create something that really matches your ideas, especially when you're also juggling work, studies, personal responsibilities, or other projects.\n And sometimes, you don't necessarily want to create another small game just for a jam. You want to work on that one story you've been thinking about for months, or maybe even years, and actually give it the time and attention it deserves.\n That's why I decided to create Slow & Steady !\n I wanted to create a space where we could work on our visual novels together, make meaningful progress without putting unnecessary pressure on ourselves, and hopefully find a little extra motivation and support along the way.\n Over the course of approximately one year, we'll go through a series of development sprints, each with optional goals, suggested activities, and opportunities to share our progress with one another.\n The ultimate goal isn't to finish a game as quickly as possible. It's to build a sustainable creative process, enjoy working on our projects, and slowly get closer to bringing our ideas to life.\n There's no competition, no pressure to keep up, and absolutely no expectation that everyone should progress at the same speed. \n Just a community of creators supporting one another as we work on our stories!\n 📖 How Does It Work?\n The jam is divided into a series of development sprints, each lasting approximately two months.\n Every sprint will have a suggested focus covering a different part of visual novel development, from early planning and narrative design to production, implementation, testing, and polish.\n Each sprint will include:\n An optional development focus: Suggested goals and milestones to help you figure out what to work on next.\n A flexible schedule: Work at your own pace and choose the tasks that make the most sense for your project.\n Community check-ins: Share what you've been working on, celebrate small victories, ask questions, and encourage other developers.\n Progress showcases: At the end of each sprint, you're invited to share what you've accomplished, whether that's a moodboard, a few written scenes, new character artwork, or even a playable demo!\n You don't have to participate in every sprint, and you're welcome to join at any point during the series.\n Already have an ongoing project? Perfect! There's absolutely no need to start something new just for this jam.\n This is your journey, and the sprint guidelines are here to help you, not to restrict you. \n 🌸 Sprint 01 — Foundations\n Suggested focus: Pre-production, planning, and creative direction \n Before we start building our games, let's make sure we know what we're building!\n For this first sprint, the suggested goal is to establish a strong creative foundation for your visual novel.\n Think of this as the pre-production stage: a chance to explore your ideas, figure out exactly what you want your game to be, develop your story, and plan how everything will come together.\n Ideally, by the end of this sprint, you'll have a clear idea of what you want to create, along with the documentation and planning you'll need to start production in Sprint 02.\n Of course, you don't have to complete everything on this list. These are just suggestions to help guide you if you're not quite sure where to start!\n ✨ Optional Development Checklist\n 1. Story & Narrative Design \n Define your game's premise, genre, themes, and intended emotional experience.\n Outline your main plot from beginning to end.\n Break your story into chapters, routes, and scenes.\n Establish what happens in each scene, including important dialogue beats, conflicts, and character development.\n Plan your endings, major choices, and branching paths, if applicable.\n You don't need to write every single line of dialogue yet! The idea is to have a good understanding of what happens throughout your story before jumping into writing the full script.\n 2. Character Development \n Define your main and supporting characters.\n Develop their personalities, motivations, goals, and internal conflicts.\n Plan character relationships and development arcs.\n Create character profiles and visual references.\n Explore character designs, expressions, outfits, and overall visual identities.\n 3. Game Design & Mechanics \n Define the core player experience.\n Plan any gameplay systems or interactive mechanics.\n Map out meaningful choices, branches, routes, and endings.\n Consider how the player's decisions affect the narrative.\n Choose your preferred engine and development tools.\n 4. Art Direction & Moodboards \n Define your visual novel's artistic identity.\n Create moodboards for characters, environments, UI, and overall atmosphere.\n Explore color palettes, lighting, typography, and visual references.\n Establish the mood and aesthetic you want your game",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:ultimate-ai-powered-game-jam-10",
+  "fonte": "itch.io",
+  "orgao": "michyox.itch.io",
+  "esfera": "",
+  "t": "Ultimate AI-Powered Game Jam #10",
+  "d": [
+   "Game jam de jogos feitos com IA generativa, em formato longo. Envio de 17/12 a 31/12/2026, sem valor em dinheiro. Temas opcionais: Fat Hen e Sparrow. Obrigatório usar IA em parte do projeto.",
+   "Por que interessa: Game jam sobre jogos e ferramentas com IA generativa, relacionada a desenvolvimento de jogos e software."
+  ],
+  "url": "https://itch.io/jam/ultimate-ai-powered-game-jam-10",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-17",
+    "2026-12-31",
+    "o"
+   ],
+   [
+    "Avaliação e feedback dos jogos",
+    "2026-12-31",
+    "2027-01-08",
+    "a"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://michyox.itch.io.\nTítulo: Ultimate AI-Powered Game Jam #10\nEnvio dos jogos: 2026-12-17 a 2026-12-31\nTexto: class=\"jam_content user_formatted\"> # 🤖 Ultimate AI-Powered Game Jam #10\n Are you ready to test your absolute limits, experiment freely, and dive headfirst into the future of game creation? Welcome to the **10th milestone edition** of the Ultimate AI-Powered Game Jam!\n This is NOT a space for traditional purists. This is a high-velocity battlefield and an experimental playground for next-generation creators who command Generative AI as their ultimate development partner.\n We believe AI is not a shortcut for the lazy, but a powerful amplifier for human imagination, engineering efficiency, and raw production speed. Prove your capability to direct, prompt, and ship high-performance AI creations!\n Official Discord: https://discord.gg/mDp6PthHrQ \n ---\n ## 🚀 OUR JAM SYSTEM: ALTERNATING SHORT & LONG EDITIONS!\n To ensure every single AI creator has the perfect stage to flourish, the Ultimate AI-Powered Game Jam runs on an alternating two-track format:\n 🎨 Jam #10 (This Event - Long-Term Edition): \nA spacious, stress-free creative marathon running for the rest of the cycle! Tailored for deep mechanics, bold experimental prototypes, unreleased gems, or expanding projects that need room to mature.\n ⚡ Jam #11 (Upcoming - Short-Term Edition): \nThe classic, high-velocity 72-hour adrenaline sprint! (Theme 1 will be pre-released in advance, so stay tuned for early prompt brainstorming!)\n Whether you want the rush of a tight 72-hour blitz or the breathing room to craft and polish without deadlines, our community welcomes your workflow!\n ---\n ### 🌟 Missed the Previous Editions?\n Curious about the community vibe and momentum? Check out our previous Short-Term edition — the sheer scale and quality of games built in just 72 hours will blow your mind:\n 👉 [View Ultimate AI-Powered Game Jam #9 Here] \n https://itch.io/jam/ultimate-ai-powered-game-jam-9 \n ---\n ## 🏆 THE THEMES & FLEXIBLE GUIDELINES\n For Jam #10, we present TWO OPTIONAL INSPIRATION THEMES :\n ### 🌿 Theme 1: \"FAT HEN\"\n ### 🐦 Theme 2: \"SPARROW\"\n ### 💡 How Themes Work in the Long-Term Edition:\n 100% Optional & Open to Interpretation: You are NOT required to follow these themes! They serve strictly as creative catalysts and sandbox exercises for developers seeking prompt inspiration or prepping for future Short-Term sprints (like Jam #11).\n Zero Score Penalty: Whether your entry incorporates wild herbs and small birds, twists the words into something totally unexpected, combines both, or completely ignores them in favor of an unrelated experimental concept, your rating will never be penalized! \n Feel entirely free to build and submit whatever project you are passionate about exploring!\n ---\n ## 📥 WHAT CAN YOU SUBMIT TO THE LONG-TERM EDITION?\n We welcome all wild ideas, playful experiments, and unreleased creations!\n 🎮 AI Experimental Prototypes: Novel game mechanics, mini-games, or tech demos powered by Generative AI workflows.\n 💎 Unreleased Hidden Gems: AI-assisted games created previously that have not yet had their public moment (must NOT have been submitted to other game jams).\n 🛠️ Tools & Interactive Experiences: AI-powered utility tools, creative software, UI experiments, or interactive media beyond conventional games.\n 🏁 Unfinished Sprint Entries: Projects started in previous 72-hour sprints or other workflows that ran out of time. Polish them at your own pace and ship them here!\n ---\n ## 🛑 STRICT RULES\n Gen-AI Usage Required: You MUST use Generative AI tools (LLMs, image generators, music/audio generation, code assistants, etc.) for at least one major component of your project.\n Fresh to Jams Only: Pre-existing projects are permitted, PROVIDED they have NOT been submitted to any other game jam prior to this event .\n Playable / Functional State: Submissions must be in a minimally playable or functional state.\n Compliance & Legality: All tools and assets used must adhere to their respective terms of service. Do not submit works that intentionally infringe on copyrights. The host assumes no liability for external disputes.\n Fair Play: Only verified project submitters hold voting rights. Dummy accounts and automated rating scripts are strictly forbidden.\n ---\n ## 🗓️ SCHEDULE & TIMELINE\n 📝 Jam #10 Submission Period:\n * Starts: Dec 17, 2026 at 21:00 JST (12:00 UTC)— Right after Jam #9 ends! \n* Ends: Dec 31, 2026 at 21:00 JST (12:00 UTC)\n ⭐ Rating & Feedback Period: \n* Dec 31, 2026 at 21:00 JST (12:00 UTC) – Jan 8, 2027 at 21:00 JST (12:00 UTC) (Just before Jam #11 launches!) \n Take your time, iterate peacefully, and enjoy testing each other's creations!\n ---\n ## 🔄 UPDATES & BALANCE PATCHES DURING EVALUATION\n To support playability, community feedback loops, and meaningful iteration, file uploads remain unlocked during the rating period under the following transparent rules:\n ### ⚖️ Permitted Updates:\n Essential Bug Fixes: Resolving fatal launch crashes, browser runtime soft-locks, fatal script errors, or broken builds.\n New Platform Builds: Adding HTML5 browser builds or alternate OS packages (e.g., Mac/Linux) to expand accessibility.\n Numerical Balance Adjustments (Encouraged!): \n* Tweaking stat values (e.g., entity health, damage tables, movement speeds)\n* Adjusting spawn frequencies, difficulty progression, or drop probabilities\n* Resolving level design bottlenecks where testers frequently become trapped\n* Quality-of-Life (QoL) control sensitivity or interface label clarifications\n ### ❌ Prohibited Updates:\n Introducing completely new abilities, character classes, weapons, or core game systems.\n Uploading entirely new visual/audio asset sets or additional narrative chapters/levels.\n Altering the core identity of the gameplay loop to deliver an entirely different game.\n **📝 Update Etiquette:**\n Whenever you push a hotfix or balance revision, please log a clear entry in your project’s Changelog or De",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:bundle4mohammed",
+  "fonte": "itch.io",
+  "orgao": "beauvdalen.itch.io",
+  "esfera": "",
+  "t": "Bundle: Help a family evacuate Gaza #bundle4Mohammed",
+  "d": [
+   "Game jam para montar um bundle de jogos. Todo o dinheiro vai para a família de Mohammed sair de Gaza. Envio de jogos de 15/03/2026 a 01/02/2027. Exige direitos autorais próprios, sem IA e maioridade.",
+   "Por que interessa: Game jam de jogos, aberta para envio até 01/02/2027. A renda não vai para o participante, e a inscrição exige obra própria, sem IA e maior de 18 anos."
+  ],
+  "url": "https://itch.io/jam/bundle4mohammed",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-03-15",
+    "2027-02-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://beauvdalen.itch.io.\nTítulo: Bundle: Help a family evacuate Gaza #bundle4Mohammed\nEnvio dos jogos: 2026-03-15 a 2027-02-01\nTexto: class=\"jam_content user_formatted\"> UPDATE:\n If you don't have anything you can contribute to the jam at the moment and/or you'd like to help beyond this jam, there are also fundraising efforts happening over on Instagram for this campaign, where hundreds of artists are gathering to raise money together to help families evacuate: https://www.instagram.com/p/Dc7C78tEWsC/ \n Regarding the bundle, we've yet to find a nonprofit to team up with us yet even though we've been trying, it's been difficult to find support. :( So until then, we've extended the deadline, once a nonprofit is found to collaborate on the bundle the jam will end. If you happen to know any nonprofits or anyone who might know a nonprofit that can help us, please don't hesitate to reach out with the information, we'd sincerely appreciate the help. Thank you. \n ABOUT THIS BUNDLE:\n We are a group of creatives putting together this bundle in hopes of helping out a young man and his family evacuate Gaza.\n Mohammed, a 23 year old accounting student, and his family lost everything over these past two years: their house, university, friends and family, and their cat - everything was destroyed. Mohammed’s father was also gravely injured at the same time their house was lost. Now, Mohammed and his family are forced to live in a tent that barely protects them from the cold, especially in Winter.\n Despite being faced with such an impossible situation, Mohammed has not given up hope. He has been reaching out and working hard every day in hopes that he can help his family evacuate Gaza.\r\nWe were incredibly touched by Mohammed’s story and his resilient spirit, nobody should have to endure what he has endured for so long, we hope to help him reach his goal with this bundle so that he and his family can finally find safety and live a life every human being deserves without having to worry about food, shelter or medical care.\n All of the funds raised through this bundle will be going to Mohammed and his family directly, to help them evacuate Gaza, to help Mohammed’s father get treated abroad for his injuries, and to help Mohammed’s sister complete her education to become a doctor.\n We thank everyone who will participate in the bundle, it means the world. If you would prefer to donate to Mohammed directly, you can find his crowdfund here. \n You are welcome to submit your work to the bundle as long as you:\n - Own the copyright to your work and did not use AI in your work\n - Are over 18 years old\r\n - Are okay with all the proceeds from this bundle going to Mohammed and his family\r\n - Your work falls into the itchio content guidelines\n We are also thinking of making a digital zine to sell on itch, where all profits would go directly to Mohammed, if you are an artist who would like to contribute a piece please reach out to @beauvandalen \n If you would like to get involved in general with our effort, whether that is through raising awareness for this bundle and Mohammed’s situation, or if you are a non-profit who would like to help, please reach out as well to @beauvandalen - thank you, we are incredibly grateful for your help and for reading, let’s help Mohammed and his family finally find safety together!\n If your submission is accepted:\r\n - We will add it alongside all accepted submissions to the bundle\n - You will then have 20 days to accept your participation in the bundle (*any submissions that don’t confirm their participation within 20 days will be removed from the final bundle)\n - Once all submissions/creators have approved their participation, the bundle will go live for a full month and be sold for 8 - 15 USD depending on how many submissions are received.\r\n- All proceeds from the bundle will go to Mohammed and his family",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:entry-lvl-jam-ii",
+  "fonte": "itch.io",
+  "orgao": "beebbo.itch.io",
+  "esfera": "",
+  "t": "ENTRY LVL JAM II - Game jam de inverno com tema Krampus",
+  "d": [
+   "Game jam em inglês para jogos feitos no período de 1/12/2026 a 31/12/2026, tema principal Krampus e mascote Chumhook como bônus. Sem IA generativa. Prêmio: um Humble Bundle Steam Key Pack para o primeiro lugar, por equipe.",
+   "Por que interessa: Game jam de desenvolvimento de jogos digitais, com inscrição aberta e prêmio, compatível com o perfil de desenvolvedor de jogos."
+  ],
+  "url": "https://itch.io/jam/entry-lvl-jam-ii",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-01",
+    "2027-01-01",
+    "o"
+   ],
+   [
+    "Envio dos jogos",
+    "2026-12-01",
+    "2026-12-31",
+    "o"
+   ],
+   [
+    "Resultados divulgados",
+    "2027-02-05",
+    null,
+    "os"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://beebbo.itch.io.\nTítulo: ENTRY LVL JAM II\nEnvio dos jogos: 2026-12-01 a 2027-01-01\nTexto: class=\"jam_content user_formatted\"> https://discord.gg/wKcj5rveRY Welcome to ENTRY LVL' s second annual game jam, the WINTER ENTRY JAM!\nENTRY\r\n LVL is kicking off this December with a month-long jam, celebrating \r\nindustry hopefuls and early entrants to the video game industry! Come \r\njoin us on December 1st 12:00 AM EST as we kick off our 4 week jam, \r\nfollowing the schedule below:\n DECEMBER 1ST, 12:00AM EST: Jam officially begins! \n DECEMBER 31ST, 11:59:59 EST: The 2nd official ENTRY LVL JAM ends! All submissions are finalized and passed to the judges, who \r\nwill score your game out of 30 and rank your game out of all the \r\nsubmissions. Our top submission will be earning prizes!\n FEBRUARY 5TH 12:00AM EST: Results are finalized and released, and our winner is officially announced!\n We know, we know, rules are the least fun part of a game jam. But we \r\nhave to go over them, promise! These rules will make sure your entry is \r\n100% valid for judging. If you break even one, we'll have to disqualify \r\nyou from the judging, and even completely remove the game from our \r\nsubmissions!\n Submit a Windows Build \n Engines such as \r\nRPG Maker, RenPy, Unreal, Twine, Unity, and Godot are all valid options!\r\n However, mods & non-solo TTRPGs will be difficult for our judges to\r\n play and will be invalid. \n ENGLISH OR AN ENGLISH COPY, PLEASE!\n We are a primarily English speaking crew, so if you submit in a language other than English, please include an English copy or a script to work off of, thank you! \n NO GENERATIVE AI \n This should be simple \r\nenough. Absolutely no generative AI (including generated text!) allowed.\r\n This is a hard no for the folks at ENTRY LVL\n ANY TEAM SIZE IS OK\n Like\r\n the above states, any size of the team is ok! Please make sure to \r\ncredit everyone though. Remember as well that more doesn't always equal \r\nbetter! Sometimes it can be difficult to manage large teams on strict \r\ndeadlines\n PRE-CREATED ASSETS OK\n Use\r\n of pre-made assets are absolutely ok by us; this jam is meant to be \r\ncreator friendly, after all! If you're using free assets (for example, \r\noffered by the Unity Store), please make sure to credit them properly in\r\n your itch page and game.\n PRE-CONCEPT PHASE OK!\n You're\r\n allowed to spend the time period before the jam officially starts to \r\nfind or create a group! You're also allowed to prototype, create concept\r\n art, and moodboards before the jam starts! \n IF IT'S NSFW, PLEASE TAG APPROPRIATELY! THAT BEING SAID, 18+\n This time, we're hoping a lot of folks will push the boundaries of winter horror, and that often includes NSFW or triggering content like gore and sexual themes. This is absolutely fine, but PLEASE ensure that you are appropriately tagging the content to ensure folks playing know what they're getting into. If you're not sure if something \r\nis counted as NSFW, please message us! In accordance with our discord, \r\nplease be over 18 years of age when entering! \n INCLUDE OUR THEMES\n Our ENTRY \r\nJam features two amazing themes (more info below)! Please make sure to \r\ninclude them to make the best use of your points. One of the bonus \r\nthemes is totally optional, but you do get loooooooveeely bonus points \r\nfor adding it! \n YOU'RE ALLOWED TO SUBMIT TO OTHER JAMS BUT... You must respect our rules AND the other jam/s you are submitting to. Failure to comply will lead to disqualification \n MUST SUBMIT ON ITCH.IO BY DEADLINE\n We're\r\n not great at following a billion submissions to a billion sites. For \r\nthat reason and for our judges' sake, we'll only be accepting games \r\nofficially submitted to our ENTRY Jam itch page within our deadline of December 31st at 11:59:59, EST. \n Every good jam has a theme, and because we're even cooler than every \r\nother good jam we have TWO themes. These are concepts, ideas, or \r\nkeywords that must be used within your game or game concept; the more \r\ncreatively the better! One of our themes is a must-have and will grant \r\nyou a maximum of 5 points based on its use. The other is totally \r\noptional, but will get you a bonus point!\n Our MAIN THEME IS KRAMPUS, and you can visit our Discord where updates will be posted first .\n Our secondary theme (or bonus theme) is our mascot, Chumhook! Chumhook is ENTRY LVL's official second mascot: an earthly dragon fit for \r\nruling the great wintry mountains alongside fishhook! Including them in your game will get you a bonus \r\npoint, however that may look.\n Ain't he a sweetheart! (That's him on the right)\n We've decided to leave the popularity contest out of it this time, \r\nand are instead putting the ultimate judgement of your game in the \r\nwonderful and capable hands of our four expert judges!\n Our judgement rubric (patent pending) is a scored rubric of 26 points that our 3 judges will be grading your game out of over the course of January. These points are divided as follows:\n THEME (/5) : Does your game fit the primary theme provided by the ENTRY LVL game jam? \n INNOVATION (/5): Is your game innovative? Does it include unique gameplay, styles, or creative elements? Are your elements original? \n GAMEPLAY (/5): Is your gameplay smooth and easy to understand? Is your game FUN to play? Remember, accessibility counts! \n SOUND DIRECTION (/5): Does your game make good use of sound and music? Is your sound/music original content? \n NARRATIVE DIRECTION (/5): Is your narrative direction easily to follow (as limited as it may be)? Does the script/writing make sense? \n MASCOT USAGE (+1): Did you put our mascot in your game? \n Okay, okay, you want to get to the fun stuff. We do too, don't worry!\nOur prizes are subject to change, but right now FIRST PLACE within our jam by the end of the December is able to win the following:\n ONE (1) HUMBLE BUNDLE STEAM KEY PACK\n Remember, this isn't per person! This is per team, so keep that in mind :)\n We're a social kind of people,",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:open-world-jam-2",
+  "fonte": "itch.io",
+  "orgao": "tech-absurdist.itch.io",
+  "esfera": "",
+  "t": "Open World Jam 2",
+  "d": [
+   "Game jam online para criar jogos de mundo aberto, sem premiação e sem ranking. Envio dos jogos de 30/11/2026 a 28/02/2027. Exige build gratuita para Windows, Linux ou web e proíbe conteúdo gerado por IA.",
+   "Por que interessa: Game jam de jogos de mundo aberto, diretamente ligada ao desenvolvimento de jogos digitais."
+  ],
+  "url": "https://itch.io/jam/open-world-jam-2",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-11-30",
+    "2027-02-28",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://tech-absurdist.itch.io.\nTítulo: Open World Jam 2\nEnvio dos jogos: 2026-11-30 a 2027-02-28\nTexto: class=\"jam_content user_formatted\"> The original Open World Jam , hosted by TheWaether on itch.io and Glorious Trainwrecks, ran from March 11th 2022 to September 30th 2025. It amassed 109 entries on itch.io, 8 entries on Glorious Trainwrecks, and proved at least part of the core thesis of the original jam: open world games can be made on a $0 budget.\n The original jam was unranked. This jam is inspired by, and aspires to continue that tradition. We just want to see some great open world games emerge from this side of the internet! From the original jam:\n what defines an open-world game? well it's very loosely defined. but here's some things - large map with lots of points of interest - back of the game box would describe it as \"vast\" or \"a massive game world\" or such - a continuous space with no load times (YOU DON'T HAVE TO DO THIS PART IF YOU DON'T WANT) - lots of \"collectables\" and \"items\" \r\n see how much of the player's time you can fill with as little effort as possible. maybe some procedurally generated content? maybe some large, sparse expanses? \r\n Use any game engine (or programming language) you want. The perspective need not be first-person or even 3D. Heck, it can be a text adventure game! The map need not span hundreds of square kilometers. The game need not be finished in the mainstream sense of the word. Just make an open world game with a world (and story perhaps) that you care about. We don't need another GTA VI – Drug Wars, Taipan 3000: Special Edition, Yume Nikki and Pokemon Gold are also open world games in their own ways.\n Liberty City from GTA III which, ironically, is the only 3D GTA to not have an in-game map. \n Please make sure there is a Windows/Linux/web build that is free to download. Credit all contributors, including any public domain assets you have used. This is a community-driven event; please play and comment on other entries besides submitting your own. Be kind, constructive, and respectful when discussing other people's work. Everyone, including the jam's host, is here to experiment and learn.\n Feel free to join the official Discord server for this jam using this invite link: https://discord.com/invite/XPxM8rBfnG . Check out the submissions to the original Open World Jam on itch.io and Glorious Trainwrecks to get those creative juices flowing!\n A Note on Deadlines \n Open World Jam 2 will close on the announced date, without extensions. Plan your project around the available time, and don't be afraid to keep your scope small! Your game doesn't need to be polished, feature-complete, or ambitious in scale to belong here. A small, unfinished world made with care is just as welcome as a sprawling adventure. The goal is to make something interesting, not to burn yourself out trying to finish it. \n A Note on AI Usage \n Using AI brings a lot of complexities and nuances, particularly when it comes to the question of authorship. As such, I generally try to stay away from AI-generated games, both as a player and as a developer.\n I don't have a particularly strong stance against AI-assisted coding, as I've seen many colleagues use it (and have used it quite a bit myself) in the workplace, which is not related to game development. However, when it comes to art, music, and writing, my position is much firmer – I'd rather avoid AI-generated content altogether.\n The question of AI usage came up in the jam's official Discord server, and after discussion with TheWaether , we have decided to go for a no-AI policy (and that includes coding).\n AI-powered dev tools are allowed, provided they are used as development aids rather than as a means of generating the game's content. This includes AI-powered IDE features, code completion and autocomplete, debugging assistants, AI-powered search engines, and similar productivity tools. However, using AI to generate content for your game, including code, artwork, music, writing, dialogue, or other creative assets, is not permitted. The distinction is between using AI to help you understand and work with your development tools, and using AI to create the actual game.\n It's perfectly okay to have an unpolished game. At the end of the day, we're all here to learn, experiment, and have fun. The goal shouldn't be perfection.\n Frequently Asked Questions \n Q: Is [weird game] an open-world game? \nA: Yes.\n Q: What if my world is tiny? \nA: That's fine. Depth over breadth.\n Q: What if my game is unfinished? \nA: That's fine too. Open-world games are never really finished.\n Q: Does it have to be 3D? \nA: Nope.\n Q: Does it have to have quests, NPCs, crafting, or procedural generation? \nA: Nope. Make your world however you want.\n Q: Is there a theme? Can I start making my game now? \nA: There is no theme to be announced. The month before submissions open is intended purely as prep time. You can use this time to sketch out your world, prepare the assets and templates you need, or even start building!\n Q: Why is there a no-AI policy? Are you against generative AI? \nA: I'm not against LLMs as a technology (on the contrary I adore them, especially the open weights and open data models) but you really have to take in the context. Using LLMs to examine complex protein structures or accelerate (non-safety-critical) code would be perfectly alright. But using AI to replace humans in areas where human input (and authorship) matters – such as cybersecurity auditing, game development and competitive programming – is misleading. It's like bringing your parent to sit and draw on behalf of you – it's might be interesting to see how good/bad they draw, but it wouldn't be fair to the other kids who are drawing by themselves. So if that's your thing, you'd fare better looking for someplace that allows parents to proxy in for the kids.\n P.S. Open World Jam 2 is an independent continuation of the spirit of the original Open Worl",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "secultgo:governo-de-goias-e-ufg-abrem-inscricoes-para-selecao-de-pareceristas-de-projetos-audiovisuais",
+  "fonte": "Secult GO",
+  "orgao": "Secretaria de Estado da Cultura de Goiás",
+  "esfera": "estadual",
+  "t": "Goiás e UFG abrem seleção de pareceristas para projetos audiovisuais",
+  "d": [
+   "Seleção de 12 pareceristas bolsistas para avaliar projetos do Programa Arranjos Regionais FSA Goiás 2026. Bolsa de R$ 5 mil. Exige 18 anos, 3 anos de atuação em audiovisual. Inscrições até 2027-01-05.",
+   "Por que interessa: Bolsa de pareceristas para avaliar projetos audiovisuais, com remuneração e curso de extensão; relacionada a avaliação de projetos e fomento cultural, não diretamente a jogos ou software."
+  ],
+  "url": "https://goias.gov.br/cultura/governo-de-goias-e-ufg-abrem-inscricoes-para-selecao-de-pareceristas-de-projetos-audiovisuais/",
+  "cid": "Goiânia-GO",
+  "km": 210,
+  "premio": null,
+  "salario": 5000,
+  "tipos": [
+   "fomento",
+   "concurso"
+  ],
+  "cron": [
+   [
+    "Inscrições para a seleção de pareceristas",
+    null,
+    "2027-01-05",
+    "as"
+   ],
+   [
+    "Curso de extensão on-line de formação",
+    "2027-01-25",
+    "2027-01-26",
+    "o"
+   ]
+  ],
+  "publicado": "2026-12-28",
+  "texto_aviso": "Fonte: Secretaria de Estado da Cultura de Goiás (notícia oficial).\nTítulo: Governo de Goiás e UFG abrem inscrições para seleção de pareceristas de projetos audiovisuais\nTexto: Serão selecionados 12 profissionais de todo o país; inscrições gratuitas seguem até 5 de janeiro de 2027 \n O Governo de Goiás, por meio da Secretaria de Estado da Cultura (Secult), está com inscrições abertas para a seleção de pareceristas que atuarão na avaliação de projetos inscritos nos editais de Produção e Comercialização do Programa Arranjos Regionais FSA – Goiás 2026. A seleção, realizada em parceria com a Universidade Federal de Goiás (UFG) e a Fundação Rádio e Televisão Educativa e Cultural (Fundação RTVE), oferece 12 bolsas de extensão no valor de R$ 5 mil cada.\n A oportunidade é aberta a profissionais de todo o Brasil. Para participar é necessário ter 18 anos ou mais, residir no país e comprovar, no mínimo, três anos de atuação profissional no setor audiovisual. As inscrições são gratuitas e devem ser realizadas exclusivamente pela plataforma Plateia Editais, da UFG, até 5 de janeiro de 2027, às 18h, pelo endereço: https://web.ufg.br/plateia-editais/#/edital/sp-pareceristas-arranjos-regionais-fsa-goias .\n Cada profissional selecionado receberá uma bolsa de extensão no valor total de R$ 5 mil. O benefício está vinculado à participação no processo formativo, não constitui remuneração por prestação de serviços e não gera vínculo empregatício. Por se tratar de bolsa, o pagamento não está sujeito à incidência de impostos.\n Perfil e inscrições\nPodem participar profissionais com experiência comprovada em uma ou mais áreas do audiovisual, como direção, roteiro, produção, produção executiva, montagem, direção de fotografia, direção de arte, animação, comercialização de longas-metragens, curadoria e programação de festivais e mostras, crítica cinematográfica, pesquisa, docência, avaliação de projetos e gestão pública de fomento ao audiovisual.\n Para efetivar a inscrição os candidatos devem preencher o formulário disponível na plataforma Plateia Editais e anexar a documentação exigida, incluindo documento de identificação com foto e CPF, comprovante de residência, currículo Lattes, Memorial de Experiência e Formação, comprovantes de atuação profissional, declaração de inexistência de impedimento e disponibilidade, além dos demais documentos previstos no edital.\n A avaliação será realizada por meio de análise documental e curricular, considerando três critérios: experiência como parecerista, formação acadêmica e tempo de atuação profissional no audiovisual. A pontuação máxima é de 100 pontos, sendo exigidos pelo menos 60 pontos para aprovação.\n Capacitação \nAlém da atuação na avaliação dos projetos, os 12 profissionais selecionados participarão de um curso de extensão on-line, com carga horária de 20 horas e certificação pela UFG. A formação será realizada nos dias 25 e 26 de janeiro de 2027 e será seguida de uma etapa formativa supervisionada, na qual os pareceristas atuarão na análise das propostas dos editais de Produção e Comercialização do Programa Arranjos Regionais FSA – Goiás.\n Do total de vagas, até quatro serão destinadas a profissionais com experiência comprovada na área de animação. O edital também prevê ações afirmativas, com reserva de três vagas para pessoas negras (pretas e pardas), uma para pessoas indígenas e uma para pessoas com deficiência.\n Serviço \n Edital de seleção pública de Pareceristas Bolsistas – Programa Arranjos Regionais FSA – Goiás 2026\nNúmero de vagas: 12\nValor da bolsa: R$ 5 mil\nInscrições: até 5 de janeiro de 2027, até as 18h.\nOnde se inscrever: Plataforma Plateia Editais – UFG: https://web.ufg.br/plateia-editais/#/edital/sp-pareceristas-arranjos-regionais-fsa-goias .\nEdital completo: disponível nos sites da Secult Goiás e da plataforma Plateia Editais.\n Fotos : Secult",
+  "entrou": "2026-12-29T06:44",
+  "atualizado": "2026-12-29T06:44",
+  "upd": "Item novo no mural (coleta de 29/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:games-for-cats-jam",
   "fonte": "itch.io",
   "orgao": "stmn.itch.io",
