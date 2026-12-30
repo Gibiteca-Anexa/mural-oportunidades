@@ -1,5 +1,368 @@
 [
  {
+  "id": "itch:micro-jam-075",
+  "fonte": "itch.io",
+  "orgao": "t33dev.itch.io",
+  "esfera": "",
+  "t": "Micro Jam 075: Avalanche ($350+ Prizes)",
+  "d": [
+   "Game jam online no itch.io com tema Avalanche e prêmios em dinheiro, em inglês. Envio dos jogos de 6 a 8 de fevereiro de 2027. Sem IA generativa para arte e áudio. Premiação total de US$ 350, em PayPal.",
+   "Por que interessa: Game jam de desenvolvimento de jogos digitais, alinhada à atuação do desenvolvedor de jogos, com premiação em dinheiro."
+  ],
+  "url": "https://itch.io/jam/micro-jam-075",
+  "cid": "Online",
+  "km": null,
+  "premio": 1930,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-02-06",
+    "2027-02-08",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://t33dev.itch.io.\nTítulo: Micro Jam 075: Avalanche ($350+ Prizes)\nEnvio dos jogos: 2027-02-06 a 2027-02-08\nTexto: class=\"jam_content user_formatted\"> 💡 WHAT IS MICRO JAM?\n Micro Jam is a bi-weekly Game Jam (game development competition) held on itch.io. Every Jam has a pre-set theme and a surprise prerequisite that is divulged once the Jam starts. The prerequisite can be voted on in the Micro Jam Discord server and is open for interpretation.\n All voting will be held here on itch.io during a 48 hour voting period that starts when the submission window closes. \n It's absolutely fine if you do not finish your game in time. You can submit it late within 6 hours after the submission window closes!\n ▸ Special thanks to Easel and Ziva for sponsoring and making these jams possible. \n Micro Jam Official website: https://www.microjam.xyz/ \n ➤ Discord ➤ Twitter \n 🚫 NEW RULE: NO GENERATIVE AI ART OR AUDIO\n ⚠️ Micro Jam has banned generative AI for art and audio. \n Using Gen AI to create, edit, or procedurally code any visual or audio asset is strictly prohibited and will result in disqualification and removal .\n What it's used for Generative AI allowed? \r\n Game art & models (graphics, sprites, textures) No \r\n UI No \r\n Cover / capsule art No \r\n Audio (music, sound effects, voices) No \r\n Coding & debugging Yes, as an assistive tool \r\n 📖 THEME\n This week's theme for Micro Jam 075 is Avalanche! \n This is open for interpretation, but just remember that use of theme is a criterion being voted on.\n 📝 PREREQUISITE\n The prerequisite will be revealed once the Jam begins.\n 💸 SPONSORED BY\n Thank you to our amazing sponsors! This Jam would not be running without them, so please click on their graphic to learn more about them:\n Want to sponsor the prize pool? Email tommy@microjam.dev \n 💰 PRIZES\n ▸ First of all, everyone can get a certificate of participation upon request in our Discord server ! \n When submission is over, there will be a 48 hour voting period held on itch.io . Rate as many games as you can, as those votes count toward prizes.\n Our current CASH prize pool (per biweekly Jam) is $350 USD 💸\n ⚖️ HOW WINNERS ARE DECIDED \n ➤ Judge's Choice: The top 10 games rated on itch.io will be played and judged by our judges, who decide the final placements.\n ➤ Special categories (Best Games Made with Ziva & Easel): all entries in these categories will be judged by our judges.\n ➤ Judge decisions are the final placement. \n Judge's Choice (From Top 10 Web Games)\n ▸ The top 10 games rated on itch.io are judged by our judges, who decide the final placements below. Judge decisions are final. \n 🥇 1st Place: \n ➤ A signed, digital certificate of achievement\n ➤ $30 USD via PayPal\n ➤ Special role in our Discord community\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n ➤ Steam Key for lifetime 1BitDragon usage\n 🥈 2nd Place: \n ➤ A signed, digital certificate of achievement\n ➤ $20 USD via PayPal\n ➤ Special role in our Discord community\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n ➤ Steam Key for lifetime 1BitDragon usage\n 🥉 3rd Place: \n ➤ $15 USD via PayPal\n ➤ A signed, digital certificate of achievement\n ➤ Special role in our Discord community\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n ➤ Steam Key for lifetime 1BitDragon usage\n 🌟 4th Place: \n ➤ A signed, digital certificate of achievement\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n 🌟 5th Place: \n ➤ A signed, digital certificate of achievement\n ➤ 1 year CraftPix memberships for up to 5 team members (worth ~$48 USD)\n Best Games Made With Ziva\n ▸ If you used Ziva, please add the tag #ziva to your itch.io page. \n ▸ All games in this category are judged by our judges. Judge decisions are final. \n 🥇 1st Place: \n ➤ $30 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🥈 2nd Place: \n ➤ $25 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🥉 3rd Place: \n ➤ $20 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🌟 4th Place: \n ➤ $15 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🌟 5th Place: \n ➤ $10 USD via PayPal\n ➤ A signed, digital certificate of achievement\n Best Game Made With Easel\n ▸ If you used Easel, please add the tag #easel to your itch.io page. \n ▸ All games in this category are judged by our judges. Judge decisions are final. \n 🥇 1st Place: \n ➤ $30 USD via PayPal\n ➤ A signed, digital certificate of achievement\n 🎯 RATING\n When submission is over, there will be a 48 hour voting period held on itch.io . During those 48 hours, you can rate games directly on this jam's itch.io page, and those votes count toward prizes.\n These are the criteria:\n ➤ Art - Quality, consistency, and creativity of the game's visual presentation.\n ➤ Audio - Quality and effectiveness of the music, sound effects, and overall audio.\n ➤ Polish - Attention to detail, presentation, smoothness, and overall refinement.\n ➤ Fun - How enjoyable, engaging, and satisfying the game is to play.\n ➤ Theme - How creatively and effectively the game incorporates the jam's theme.\n ➤ Prerequisite - How well the jam's prerequisite has been incorporated.\n ▸ After the 48 hour voting period on itch.io has ended, a judge panel will assess a bracket of games to be chosen for a prize (see \"Prizes\" section above). \n ▸ The top 10 games rated on itch.io will be judged by our judges, and all games in the special categories (Ziva and Easel) will be judged by our judges. Judge decisions are the final placement. \n 📜 RULES\n ➤ Keep your game content clean (no explicit, NSFW, or disturbing graphics)\n ➤ Keep your game content in English (the title can be in any language)\n ➤ You can submit your game late, within the 6 hour grace period, through our Discord\n ➤ Do not delete or change your game files after the 6 hour grace period, since submissions will be locked\n ➤ You can't win 2 prizes in the same category. Your lower ranking ",
+  "entrou": "2026-12-30T06:42",
+  "atualizado": "2026-12-30T06:42",
+  "upd": "Item novo no mural (coleta de 30/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:game-changers-coalition-bolivia-game-jam",
+  "fonte": "itch.io",
+  "orgao": "game-changers-coalition.itch.io",
+  "esfera": "",
+  "t": "Game Changers Coalition Bolivia Game Jam",
+  "d": [
+   "class=\"jam_content user_formatted\"> ¿Eres una adolescente mujer y ... \n 💡 ¿estás llena de ideas para un videojuego?\n🎨 ¿te entusiasma explorar tu creatividad?\n🎮 ¿te gusta videojuegos?\n✅ ¿tienes entre 13 y 18 años?\n🌏 ¿vives en cualquier ciudad o comunidad de Bolivia?\n👾 ¿y tienes ganas de aprender nuev"
+  ],
+  "url": "https://itch.io/jam/game-changers-coalition-bolivia-game-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-11-30",
+    "2027-01-03",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://game-changers-coalition.itch.io.\nTítulo: Game Changers Coalition Bolivia Game Jam\nEnvio dos jogos: 2026-11-30 a 2027-01-03\nTexto: class=\"jam_content user_formatted\"> ¿Eres una adolescente mujer y ... \n 💡 ¿estás llena de ideas para un videojuego?\n🎨 ¿te entusiasma explorar tu creatividad?\n🎮 ¿te gusta videojuegos?\n✅ ¿tienes entre 13 y 18 años?\n🌏 ¿vives en cualquier ciudad o comunidad de Bolivia?\n👾 ¿y tienes ganas de aprender nuevas habilidades, conectar con jóvenes creadores de todo el mundo y contribuir a construir un mundo digital más inclusivo?\n ¡Tenemos buenas noticias! Este Game Jam es para ti. \n Este Game Jam forma parte de la Game Changers Coalition de UNICEF , una iniciativa global que brinda a jóvenes de todo el mundo las habilidades STEAM (Ciencia, Tecnología, Ingeniería, Artes y Matemáticas) que quieren y necesitan para convertirse en programadoras, diseñadoras y líderes de un futuro digital más inclusivo y seguro.\n No necesitas ser una profesional para participar. Solo necesitas una idea, una historia o un mensaje que quieras compartir. ¿Lo demás? Puedes aprenderlo sobre la marcha.\n Tienes el poder de crear tu propia historia. Queremos escucharla. \n El tema es sencillo: “Educación” . Tu videojuego puede ser personal, divertido, reflexivo, abstracto… cualquier cosa que refleje lo que te importa.\n 🎮 Habrá varias categorías de participación, para que cada videojuego tenga la oportunidad de destacar.\n🎮 Puedes enviar un prototipo de juego que hayas creado en papel. Seleccionaremos las mejores ideas, ¡no necesariamente los juegos más profesionales!\n🎮 No se necesita experiencia previa en desarrollo de videojuegos. Damos la bienvenida a participantes de cualquier ámbito y a videojuegos de cualquier nivel.\n 📝 ¿CÓMO FUNCIONA? \n Durante 60 días, podrás crear y enviar un videojuego original, con el apoyo de un curso en línea ofrecido por UNICEF.\n 2. En ENERO se anunciarán las finalistas de seis categorías diferentes.\n 3. Las finalistas están invitadas a acompañarnos en la GRAN FINAL , en la ciudad de La Paz. Nosotros cubriremos todos los gastos de transporte, alimentación y acomodación.\n 4. Gran final: Hackathon GAME JAM Bolivia (La Paz) 28-29 de Enero. \n 🤖 ¿QUIÉN? \n Jóvenes mujeres de 13 a 18 años.\n Que vivan en cualquier ciudad o comunidad de Bolivia.\n 📆 ¿CUÁNDO? \n Apertura del plazo para enviar videojuegos: desde el 30 de noviembre de 2026\n Fecha límite para enviar tu videojuego: 3 de enero de 2027\n Selección de equipos que avanzarán para la fase siguiente: 4 al 12 de enero de 2027 \n Te avisamos si eres finalista: 15 de enero de 2027 \n Gran final: Hackathon GAME JAM Bolivia (La Paz): 28 y 29 de enero de 2027 \n ¿Es tu primera vez creando un videojuego? \n No hay problema. ¡Te ayudamos!\n Haz este curso gratuito en línea y aprenderás a crear tu primer videojuego utilizando Construct 3, un motor de desarrollo de videojuegos fácil de usar para principiantes. El curso está disponible en la plataforma de aprendizaje de UNICEF, Agora, y recibirás un certificado al completarlo.\n Curso en línea \n ¡Regístrate ahora y sé de los primeros en reservar tu lugar!\n♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦\n REGLAS \n Solo se aceptarán juegos creados en Construct..\n Puedes utilizar herramientas de IA, pero debes indicar cómo las utilizaste en la descripción de tu envío; de lo contrario, tu videojuego será descalificado. Más bien, te animamos a emplear tus propias habilidades, a hacer un uso responsable de la IA y a esforzarte al máximo por aprovechar tu propia creatividad y talento. Recuerda: no se trata de lograr el juego más perfecto, sino de contar con las mentes más creativas. \n Los videojuegos no deben incluir contenido dañino, violento o discriminatorio.\n Todos los videojuegos enviados deben ser trabajos originales de los participantes.\n Realizaremos comprobaciones de identidad para verificar que eres una adolescente de entre 13 y 18 años que reside en Bolivia.\n CATEGORÍAS \n Hay un lugar para cada tipo de habilidad. Un panel de expertos de la industria evaluará los videojuegos en siete categorías diferentes:\n Historia y diseño: una historia creativa y personajes que enganchen.\n Arte y animación: que se vea bien y tenga estilo propio (no hace falta nivel profesional).\n Cómo se juega: reglas claras, desafíos divertidos y fáciles de entender.\n Sonido y música: que ayuden a vivir mejor el juego.\n Funcionamiento técnico: que el juego funcione bien.\n Impacto social: que haga reflexionar o enseñe algo sobre la temática.\n 🏆 PREMIOS Y OPORTUNIDADES \n Las participantes tendrán la oportunidad de:\n Hacer que su trabajo sea visto y reconocido por líderes de la industria tecnológica.\n Ser invitadas a participar en la gran final, con todos los gastos cubiertos, si son finalistas.\n Aprender de profesionales de los sectores de tecnología y creatividad.\n Recibir un certificado oficial de participación de UNICEF.\n Vivir una experiencia nacional de innovación y videojuegos.\n Recibir capacitación en emprendimiento a cargo de Santa Cruz Innova y CAINCO.\n 📢 MANTENTE AL DÍA \n Si quieres recibir actualizaciones durante el Game Jam, únete al canal de Whatsapp.\n Unirse al canal de Whatsapp \n ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦ ♦\n Submitted so far (58) \n All submissions · Browser playable (41) · Windows (17) macOS (3) Linux (3) Android (16) · No (1) Sí (57) No submissions match your filter\n Add to collection Juego matemático Alejandra Lopez arauz Adventure Play in browser Add to collection Jhissel_Alvarado__disparos Jhisel26bv Action Add to collection BOLIVIAA QUEST kalishta_kami0ok Play in browser Add to collection EXPLORANDO LA BIOGEOGRAFIA Maciel Alejandra Arandia Educational Play in browser Add to collection SNALIS Lizeth Lesly Play in browser Add to collection Emilce Mendoza--Astro EmilceMbv Adventure Add to collection Amy--repaso_educativo AmyBol26bv Add to collection Sully-ecoaldea Jimena26bv Add to collection Jho",
+  "entrou": "2026-12-30T06:42",
+  "atualizado": "2026-12-30T06:42",
+  "upd": "Item novo no mural (coleta de 30/12/2026).",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:mouse-jam-2027",
+  "fonte": "itch.io",
+  "orgao": "vellyne.itch.io",
+  "esfera": "",
+  "t": "Mouse Jam 2027: game jam com tema Ironmouse",
+  "d": [
+   "Game jam online em inglês com tema Ironmouse (ou Ironmouse + Bubi). Top 20 jogos são jogados ao vivo e os 5 vencedores recebem US$ 1.500 cada (cerca de R$ 8.250). Envio até 2027-01-07.",
+   "Por que interessa: Game jam de desenvolvimento de jogos, relacionada diretamente à área de jogos digitais."
+  ],
+  "url": "https://itch.io/jam/mouse-jam-2027",
+  "cid": "Online",
+  "km": null,
+  "premio": 8250,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-02",
+    "2027-01-07",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://vellyne.itch.io.\nTítulo: Mouse Jam 2027\nEnvio dos jogos: 2026-12-02 a 2027-01-07\nTexto: class=\"jam_content user_formatted\"> \n Mouse Jam is a Game Jam run by Ironmouse!\n In this event, you'll have to create a game that fits Ironmouse theme OR an Ironmouse + Bubi theme!\r\nOnce the Jam is over, all submissions will be open for voting by the community.\r\nMouse will play the Top 20 games on stream and pick her favorite 5 .\n Rules\n Games submitted must not include offensive, discriminatory, or NSFW content of any kind. This is an event for anyone and everyone! So don’t be rude.\n No Sanrio/Cinnamoroll allowed\n Games submitted must be done through itch.io for rating.\n Games submitted must be published to be played on browsers (bonus thumbs up for mobile compatibility!) \n The game's primary language must be in English.\n You may team up! And we encourage it. The maximum number of team members allowed is 6. \n The game itself must be made within the jam time period, and you may not submit any work or updates during the voting period.\n You may use pre-made, publicly available, and purchased assets, or other assets you have the legal rights to use. Just remember to credit properly. \n You can use pre-existing code, extensions, and functions. But do not write code specifically for this jam ahead of time.\n Use of Generative AI is NOT ALLOWED in any capacity. This includes but is not limited to: Audio/Music, Imagery, Game Assets, and Code Scripting.\n No individual or team shall create, distribute, or publish games that include characters, logos, names, or any other elements that are copyrighted or trademarked by other entities without obtaining explicit permission from the copyright or trademark holders.\n Once the submission period ends on Jan 7th, no updates to game content are allowed until voting is complete. Once voting is complete, bug fixes and quality of life fixes are allowed up until Mouse plays the game on stream. These UPDATES SHOULD NOT INCLUDE ADDITIONAL CONTENT and should be uploaded as separate versions.  Updates to the game page, cover art, and game name are allowed at any time during the event. Entries caught violating the no-update policy upon review pre-stream will be automatically disqualified. \n If your country or area of residence is any of the following, you are not eligible and cannot participate in the event and will be automatically disqualified: North Korea, Russia, Iran, Syria, Middle East, Cuba, Somalia, Sudan, China and Kazakhstan.\n Ratings\n Fun & Game Design: Do you want to continue playing? How enjoyable is the game? Is the interface usable?\n Audio: How nice does the game sound? Does it implement cool music and sound effects?\n Visual Style: How nice does the game look? Is the art nice to look at?\n Originality & Innovation: How often did you say \"Wow! That's unexpected and clever\" when playing?\n Theme: How relevant is the game to the jam's theme?\n Once the submission period is closed, you will have two weeks to rate other people’s games.\n Prizes\n Ironmouse will play the Top 20 rated games live on stream. The top 5 games that Ironmouse selects as the winning entries will receive $1500 USD each.\n PLEASE NOTE: If the country or area you reside in does not accept wire transfers from a US bank or Paypal then you cannot participate in this event and you will be automatically disqualified. \n PRIZE LEGAL DISCLAIMER: \n The following legal disclaimer governs the terms and conditions related to any prize money awarded in connection with Mouse Jam 2027 (\"Event\"). By participating in the Event and accepting any prize money, you (\"Participant\") acknowledge and agree to the following: \r\n Eligibility: Participants must meet all eligibility requirements as outlined by the Event organizers for Mouse Jam 2027, including age restrictions, residency limitations, and any other criteria specified in the Event rules. \r\n Accurate Information: Participants must provide accurate and truthful information when entering Mouse Jam 2027, including contact details and any other requested information. Failure to provide accurate information may result in disqualification and forfeiture of any prize money. \r\n Compliance with Laws: Participants must comply with all applicable laws, rules, and regulations, including those related to intellectual property rights, privacy, and the use of third-party assets, materials, or content. Any violation of these laws may lead to disqualification and legal consequences. \r\n Taxes and Expenses: Participants are solely responsible for any taxes, fees, or expenses associated with the receipt and use of prize money from Mouse Jam 2027. The Mouse Jam 2027 organizers will not be held liable for any tax obligations or financial consequences arising from the receipt of prize money. \r\n Award Decisions: The decisions of the Mouse Jam 2027 organizers regarding the allocation and distribution of prize money are final and binding. Participants agree not to challenge or dispute these decisions. \r\n Release and Indemnity: By participating in Mouse Jam 2027, Participants release the Mouse Jam 2027 organizers, their affiliates, partners, sponsors, employees, and representatives from any liability, claims, demands, or damages arising out of or in connection with Mouse Jam 2027, including the receipt and use of prize money. \r\n Intellectual Property: Participants retain ownership of any intellectual property rights they hold in their submitted work for Mouse Jam 2027, subject to any license or agreement specified in the Event rules. However, Participants grant the Mouse Jam 2027 organizers a non-exclusive, royalty-free, worldwide license to use, reproduce, distribute, and display their submitted work for the purpose of promoting Mouse Jam 2027. \r\n Governing Law: This legal disclaimer shall be governed by and construed in accordance with the laws of the jurisdiction of Cook County, Illinois. \r\n By participating in Mouse Jam 2027 and accepting any priz",
+  "entrou": "2026-12-30T06:42",
+  "atualizado": "2026-12-30T06:42",
+  "upd": "Item novo no mural (coleta de 30/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:cute-cozy-game-assets-co-op-bundle-jam",
+  "fonte": "itch.io",
+  "orgao": "piant1315.itch.io",
+  "esfera": "",
+  "t": "Cute & Cozy Game Assets — Co-op Bundle Jam",
+  "d": [
+   "Jam de assets fofos e aconchegantes para jogos (sprites, texturas, ícones, música). Bundle cooperativo de US$10–15, sem taxa do host. Envio até 11/01/2027, em inglês.",
+   "Por que interessa: Jam de assets para jogos digitais, relacionada ao desenvolvimento de games e ao uso de ativos gráficos e sonoros. As inscrições estão abertas até 11/01/2027."
+  ],
+  "url": "https://itch.io/jam/cute-cozy-game-assets-co-op-bundle-jam",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-11-29",
+    "2027-01-11",
+    "o"
+   ],
+   [
+    "Envio dos jogos",
+    "2026-11-30",
+    "2027-01-11",
+    "o"
+   ],
+   [
+    "Janela de aprovação",
+    "2027-01-12",
+    "2027-01-25",
+    "a"
+   ],
+   [
+    "Bundle à venda",
+    "2027-01-26",
+    null,
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://piant1315.itch.io.\nTítulo: Cute & Cozy Game Assets — Co-op Bundle Jam\nEnvio dos jogos: 2026-11-29 a 2027-01-11\nTexto: class=\"jam_content user_formatted\"> Let's make a bundle of cute things together. This jam collects cute & cozy game assets — kawaii pets, healing watercolor, pastoral farms, cafés & tea parties, cozy pixel art — into one co-op bundle that every creator promotes and every creator shares equally. No host cut, no dark stuff, just soft things for soft games.\n What to submit\n Cute & cozy game assets : sprites, textures, clipart, icons, 3D models, UI packs, music & SFX — anything a game developer can drop into a project. Style must read cute / cozy / healing / pastoral / café at a glance. Paid packs and free (pay-what-you-want) packs are both welcome.\n What we don't take\n Dark, horror, gore or grimdark work — this bundle is cute-only, on purpose.\n Unfinished pages, placeholder screenshots, or screenshots that don't show the real contents.\n Stolen or infringing content, or assets you don't have the rights to sell.\n AI-assisted work without disclosure (see below).\n Rules\n Max 2 entries per creator. \n AI policy: AI-assisted work is welcome, but it must be disclosed on your project page. If AI use is found undisclosed and verified, the entry is disqualified and the creator is blacklisted from the next round.\n Quality bar: complete project page, real screenshots that truly reflect the contents, honest description and pricing, no infringement.\n The bundle: after submissions close, all approved entries go into one co-op bundle priced $10–$15 . Revenue is split equally per creator (not per project). The host takes no cut .\n Promotion duty: every submitting creator posts about the bundle once (devlog, community post or social media) when it goes on sale. That's how a co-op bundle earns its reach.\n Timeline\n Submissions: 30 Nov 2026 – 11 Jan 2027 (about 6 weeks).\n Approval window: 12 – 25 Jan 2027 (14 days). Approval links are sent by email; please approve promptly. Entries not approved by the deadline will be pruned so the bundle can launch on time (pruning is capped at 15% of entries).\n Bundle on sale: about 6 weeks from late January 2027.\n Host anchors\n The host's own cute packs are already in as anchors: Kawaii Cute Pets , Watercolor Garden Tea Party , and the Kawaii Cute Pets free sample . More cute packs from the host shop may join before the deadline.\n Questions? Post in the jam community. Cute things only, please.",
+  "entrou": "2026-12-30T06:42",
+  "atualizado": "2026-12-30T06:42",
+  "upd": "Item novo no mural (coleta de 30/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:sprint-18-1st-quarterly",
+  "fonte": "itch.io",
+  "orgao": "silentscarlet.itch.io",
+  "esfera": "",
+  "t": "Sprint 18 (Now quarterly!) - game jam de melhoria de jogos no itch.io",
+  "d": [
+   "Game jam trimestral para melhorar jogos já feitos ou em andamento, com foco em mecânicas, visuais, desempenho e novas funções. Envio de 2026-10-16 a 2027-01-15. Jogos são avaliados pela comunidade. Premia o vencedor com cargo no Discord.",
+   "Por que interessa: Game jam de desenvolvimento de jogos digitais, com feedback da comunidade, relevante para um desenvolvedor de games."
+  ],
+  "url": "https://itch.io/jam/sprint-18-1st-quarterly",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-10-16",
+    "2027-01-15",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://silentscarlet.itch.io.\nTítulo: 🏃‍♀️Sprint 18 (Now quarterly!)\nEnvio dos jogos: 2026-10-16 a 2027-01-15\nTexto: class=\"jam_content user_formatted\"> Hey devs, let’s make our games better together!\r\n This jam is for anyone who is working on a game and wants the kind of community that a game jam brings! Join other devs, encourage each other, and share feedback.\r\n Join discord https://discord.gg/zsr3Bp5NH \r\n This jam is a follow-on from the jams hosted by Evengy as the ownership of the discord server has been passed on. \n How the jam format works\n Because of community feedback, this is the first quarterly jam. This jam will run for three months.\n Bring your game, wherever you are in making it. Whether it's a new game, a jam game you just finished, or something you've been working on for a while that you now want feedback on.\r\n Focus on improvements: polish mechanics, refine visuals, improve performance, or add new features. \r\n Get feedback! At the end of the jam, there is a rating period where lovely community members will rate your game and give your their thoughts.\r\n The winner of the sprint will get a special role in the discord, as well as their own channel.\r\n Rating Criteria:\n How well was the improvement done?\r\n How creative was the improvement?\r\n How bug-free was the improvement?\r\n Does the improvement push the game in the right direction?\r\n Make good progress and have fun!🚀\r\n Submitted so far (83) \n All submissions · Browser playable (68) · Windows (26) macOS (7) Linux (4) Android (4) No submissions match your filter\n Add to collection 10key Survival: Keyboard Game Feel-good keyboard action ASMR! Free Demo: 10KEY Mode Lv 1-8 + Module Gacha + Overclock Racing (5 runs/day). Houseduck Action Play in browser Add to collection Doobies A 4 to 10 player online party slop game. Roll the dice, race the board, win minigames, grab dubs. neek Play in browser Add to collection Tombolanza 5€ Italian Christmas bingo goes roguelike. Mark your card with magic beans and outsmart Grandma. Clamora Lab Card Game Play in browser GIF Add to collection Roster Lock Run an esports club under one roof. Shooter and MOBA, every round is simulated Sidenote Games Simulation Play in browser Add to collection WALL-OP!! Grab a jelly wrestler and fling them at the glass. Every second they stick is yours. JayLabs Fighting Play in browser Add to collection Voidbit - Demo (Alpha) A roguelike deck-builder puzzle platformer in which you don't controller the character directly. erebrus Card Game Play in browser Add to collection Untitled Kart Mario Kart but worse Long_Nguyễn Racing Play in browser Add to collection Everybot — Robot Workshop Build a battle bot, train its pilot, and fight on the ground or in the air. JayLabs Simulation Play in browser Add to collection NEO SHIFT 64: DIVERSE HORIZONS A fast-paced 3D anti-gravity combat racer. Outrun and demolish 63 rivals on procedural neon circuits. kenken0014 Racing Play in browser Add to collection WreckRush Ride the walls, land a KO or score with your bumper. Free online car combat for up to eight drivers. WreckRush Action Play in browser Add to collection Eternal Summer Talk to friends in a seaside village. When you log off, your characters stay and make friends of their own. joehoussais Simulation Play in browser Add to collection Stick Skate Riot: Ink Streets Tre flip a bus, grind rooftops, and skate a hand-painted open world. Free 3D browser stunt sandbox. Deathwish Games Sports Play in browser Add to collection POISONED Poison a dish, read your rival, make them eat it. A 1v1 gothic horror mind game. dan Strategy Play in browser Add to collection 夜の向こうの洋館 A mystery puzzle adventure featuring twin brothers. sakuranyankomoti Adventure Play in browser Add to collection Paroxysm A modern supernatural dystopia. Early-alpha text-based multiplayer roleplaying world. paroxysmteam Role Playing Play in browser GIF Add to collection GLADIUS $2 Brutal 16-bit gladiator fighter for SNES. Fight your way up the Tower of Glory. RETROGUY777 Fighting Play in browser Add to collection Life at HRBUST: A Part-Time Diary (理工人生：哈理工打工日记) Study, work part-time, fall in love, and pick your path in a cozy 3D campus life sim in your browser. westgaoke Simulation Play in browser Add to collection Elf Mayhem doodle sled browser multiplayer game lamere Racing Add to collection 그림책 수비대 · 이야기 길목 (Picturebook Guard TD) 동화 인물을 세워 책을 지키는 그림책 타워 디펜스 · 한국어/English ugiomin31-ops Play in browser Add",
+  "entrou": "2026-12-30T06:42",
+  "atualizado": "2026-12-30T06:42",
+  "upd": "Item novo no mural (coleta de 30/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:xogot-jam-5",
+  "fonte": "itch.io",
+  "orgao": "xogot.itch.io",
+  "esfera": "",
+  "t": "Xogot Jam 5: Godot Game Jam for iPhone, iPad and Mac",
+  "d": [
+   "Game jam de Godot para iPhone, iPad e Mac, com tema Foldable (dobrável). Envio dos jogos de 18/12/2026 a 04/01/2027. Aceita equipe ou solo. Prêmios em ferramentas e licenças, sem valor em dinheiro.",
+   "Por que interessa: Game jam de desenvolvimento de jogos com Godot, ferramenta de software e tecnologia, alinhada à área de jogos digitais."
+  ],
+  "url": "https://itch.io/jam/xogot-jam-5",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-18",
+    "2027-01-04",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://xogot.itch.io.\nTítulo: Xogot Jam 5: Godot Game Jam for iPhone, iPad and Mac\nEnvio dos jogos: 2026-12-18 a 2027-01-04\nTexto: class=\"jam_content user_formatted\"> Xogot Jam 5 \n A Godot Game Jam for iPhone, iPad, and Mac\n Build with Xogot on iPad, iPhone, Mac (or any combination of them). Create, experiment, and share a game designed with mobile in mind.\n Theme: Foldable\n Foldable is a theme about changing shape.\n You can interpret the theme literally: An origami game? Folding laundry? Or you could take it mechanically, folding parts of a level to bring distant places together. You could even take it narratively, telling a story that folds back on itself.\n Build Anywhere. Share Your Work.\n Whether you're just starting out or you're a seasoned Godot developer, this jam is your chance to explore what happens when game development goes fully mobile.\n Work entirely from iPad or iPhone, use Xogot for Mac for a desktop workspace, or move between them as your project takes shape. Sketch ideas with Apple Pencil, sculpt 3D assets on iPad, animate, manage source control, export a web build, and publish using the tools that fit your process.\n Xogot for Mac is fully eligible for the jam, and you may use it for most or all of your development.\n Prefer Godot on Windows or Linux? Give Xogot Connect , Xogot Modeler for Godot , or Xogot AI for Godot a try.\n Sponsors\n Working Copy - Powerful Git client for iOS\n Nomad Sculpt - Sculpt, paint, and create in 3D\n Sentry - Real-time crash reporting and performance monitoring\n Pixquare - Pixel art editor\n ShipGodot - Ship Godot games to iOS\n Requirements\n Built with Xogot or Godot. Use of Xogot apps and addons will be considered during judging.\n Submit your game through itch.io, either by uploading a web build or by including a link to your published game on games.xogot.com when submitting your entry.\n Asset packs, starter projects, and add-ons are allowed, as long as you disclose what you used in your game's description.\n Your submission must include meaningful new development completed during the jam. If you're building on an existing project, clearly describe what you created or changed during the jam in your submission.\n Submissions made primarily to promote an existing game or drive traffic to a project page will be disqualified. This includes games submitted indiscriminately to multiple unrelated jams.\n Judging Criteria\n All participants who submit a game will be able to vote on other submissions during the voting period. Entries will be judged based on:\n Creative use of the jam theme\n How extensively and effectively you used Xogot on iPad, iPhone, or Mac, or Xogot addons for Godot\n How thoughtfully your game was designed and tested for iPhone and iPad\n This jam isn't just about the final result. It's about exploring what game development can look like across the Apple ecosystem.\n Prizes\n First Place\n Xogot Lifetime Unlock\n Nomad Sculpt License\n Pixquare Lifetime Full Access\n Working Copy Pro Unlock\n ShipGodot Subscription (1-year)\n Sentry Credit ($360)\n All the tools you need to build on mobile.\n Second Place\n One free year of Xogot\n One selection from Nomad Sculpt, Pixquare, Working Copy, ShipGodot, or Sentry prize offerings\n Free Xogot Access\n All participants will receive a free one-month subscription to Xogot Pro for use during the jam.\n If you don't already have Xogot, join the Xogot Jam and then fill out this Xogot Game Jam form so we can get you set up before the jam starts.\n What's Allowed\n Games can be solo or team projects.\n You can use existing assets, starter templates, or community add-ons. Please clearly credit third-party assets.\n You can use Godot and Xogot, but please share how you made use of each.\n Your game must be publicly playable on either itch.io or games.xogot.com at the time of submission.\n LLM and AI tools are allowed for development, but you must disclose your use and the extent of your usage.\n Community & Support\n Join the Xogot Discord to chat with other participants, share progress, and ask questions.\n If you have technical issues or need help with Xogot during the jam, reach out in Discord, through the contact form, or by email.\n We're excited to see what you create and to show how much is possible on Apple devices with a little creativity.\n Frequently Asked Questions\n Can I use starter projects, templates, or assets? \nYes. Starter projects and asset packs are allowed, as long as you disclose which ones you used in your game's description.\n Can I use LLM/AI tools? \nYes. These tools are allowed for development, but you are required to disclose your use and the extent of your usage.\n Can I use an existing project? \nYes! You're welcome to build on an existing project, as long as you do something new and meaningful with it during the jam. This could include introducing a new gameplay mechanic, creating new levels, or adapting your game for mobile devices. Please clearly explain what you developed during the jam and respect the license terms of any projects or assets you're reusing.\n Simply resubmitting an existing game without meaningful new development is not permitted.\n Can I work with a team? \nAbsolutely. You can participate solo or with a team.\n Do I have to do everything on iPad or iPhone? \nNot necessarily. Xogot complements desktop tools, and many development setups involve both mobile and desktop. The more you explore Xogot and iOS-focused tools during the jam, the better, but all desktop configurations are welcome. You can also check out Xogot for Mac or install Xogot Connect to wirelessly deploy and remote debug from standard desktop Godot to any mobile device running Xogot.\n What if I've never made a game before? \nPerfect. This jam is a great way to try Godot and Xogot for the first time. Starter projects and documentation are built into the app. You can also try the Xogot 2D Tutorial .\n How do I submit my game? \nCreate a project page for your game on itch.io and submit it t",
+  "entrou": "2026-12-30T06:42",
+  "atualizado": "2026-12-30T06:42",
+  "upd": "Item novo no mural (coleta de 30/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:rpg-latam-jam-2026",
+  "fonte": "itch.io",
+  "orgao": "manchae.itch.io",
+  "esfera": "",
+  "t": "RPG LATAM JAM 2026",
+  "d": [
+   "Game jam para criar conteúdo de RPGs de mesa latino-americanos. Aberta a todos, inclusive não-latinos. Envio de jogos de 01/12/2026 a 31/01/2027. Sem prêmio. Proibido uso de IA.",
+   "Por que interessa: Game jam de conteúdo para RPGs de mesa, que se relaciona com jogos e criação de conteúdo digital e está aberta a inscrições agora."
+  ],
+  "url": "https://itch.io/jam/rpg-latam-jam-2026",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-01",
+    "2027-01-31",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://manchae.itch.io.\nTítulo: RPG LATAM JAM 2026\nEnvio dos jogos: 2026-12-01 a 2027-01-31\nTexto: class=\"jam_content user_formatted\"> An event to produce content for Latin American TTRPGs\n Entry is open for everyone, including non-Latines!\n RULES & RECOMMENDATIONS of #rpglatamjam26: \n All submissions must be related to a game made by at least one latine author. By latine we understand every country on The Americas that have Spanish or Portuguese as their main language.\n Your submission can be done in any language: English, Spanish, Portuguese or other. \n Your submission must respect the original game's license. - If you're already a latine author, your submission can't involve a game where you're the author. The Jam's intention is for latine authors to connect with other content creators and authors.\n Your submission can be published under a price, pay what you want or free. Either way, a copy must be provided to the organizers for offensive content verification. Community copies are incentivized. \n The official jam tag is #rpglatamjam26. Use it to promote and share your submission, or the Jam itself. \n There are no submissions limit per person. Feel free to make as many entries as you want!\n Under no circumstances we'll allow prejudice, bigotry or hate speech. Do not be an asshole.\n AI use is strictly forbidden in all forms. We want to see YOUR work, not a machine's\n --------------------------------------------------\n Un evento para producir contenido para TTRPGs \n Latinoamericanos La entrada está abierta a todes, incluso no-latines!\n REGLAS Y RECOMENDACIONES de #rpglatamjam26: \n Todas las entradas tienen que estar relacionadas a un juego hecho por al menos une autore latine. Por latine entendemos todos los paíse de Las Américas que tengan castellano o portugués como lengua principal\n Tu entrada puede estar hecha en cualquier idioma: Ingles, Español, Portugués u otro. \n Tu entrada tiene que respetar la licencia original del juego. - Si ya sos une autore latine, tu entrada no puede estar relacionada con un juego del que seas le autore. La intención de la jam es que les autores latines conecten con otres autores y creadores. \n Tu entrada puede estar publicada con precio, gratis o PWYW. De cualquier forma, una copia debe ser provista a les organizadores para la verificación de contenido ofensivo. Se incentiva la existencia de Copias Comunitarias.\n El hashtag oficial de la jam es #rpglatamjam26. Usalo para promover y compartir tu entrada o la jam. \n No hay límites de entrada por persona. Sentite libre de hacer tantas como quieras! - Bajo ninguna circunstancia estará permitido el prejuicio, la intolerancia o el discurso de odio. No seas une forre.\n Está completamente prohibida la utilizacion de IA en cualquier forma. Queremos ver SUS creaciones, no las de una máquina.\n --------------------------------------------------\n Um evento de produção de conteúdo para TTRPGs \n Latino-Americanos A entrada é aberta a todos, incluindo não-Latines!\n REGRAS & RECOMENDAÇÕES da #rpglatamjam26:\n Todas as entradas devem ser relacionadas a um jogo que possua um autore latine. Por latine entendemos todos os países da América que tem como idioma primário o espanhol ou o português. \n Sua entrada pode ser produzida em qualquer idioma: Inglês, Português, Espanhol ou outra. \n Sua entrada deve respeitar a licença do seu jogo de origem. - Se você é um autor latine, não é permitido publicar uma entrada para um jogo de sua autoria. A intenção desta Jam é que os criadores latines se conectem com outros autores e produtores de conteúdo. \n Sua entrada pode ser publicada de maneira gratuita ou paga. Porém, uma cópia sempre deve ser disponibilizada aos organizadores para a verificação de conteúdo ofensivo no material. O uso de cópias para a comunidade é incentivado. \n A tag oficial da jam é #rpglatamjam26. Use-a para promover e compartilhar sua entrada ou a própria Jam. - Não há limite de entradas por pessoa. Faça quantas quiser! \n Em hipótese alguma aceitaremos preconceito ou discurso de ódio. Não seja um cuzão. \n O uso de IA é estritamente proibido em qualquer forma. Queremos ver o SEU trabalho, não o de uma máquina.\n --------------------------------------------------\n Thanks to all the community that has been growing and supporting each other since the first jam!\n Special thanks to Armanda and Latinerd for the Spanish translation of the rules.\nYou can talk directly with the organizers on our Discord Server !\n Submitted so far (16) \n All submissions · Browser playable (1) No submissions match your filter\n GIF Add to collection Black Box Telemetry $3 A space horror TTRPG. Mundos Infinitos GIF Add to collection Core of The Iron Child $3 Post-apoc cyber-medieval TTRPG Mundos Infinitos Add to collection Zephyr Roleplaying Game $34.99 An Anarchist Game of Fleeting Identities Araukana Media Add to collection Ficha para Spellburn & Battlescars Ficha de personagem ilustrada para Spellburn & Battlescars Bruno Prosaiko Add to collection As Areias Profundas do rei Fogo mestregrato@gmail.com Add to collection Elusive Frequencies A Fluid Realities hack inspired by GTA Tragos Games Add to collection The Ghost of Kamazotz-B An Incursion for La Esquina del Rol's Last Transmission El Chupalabras GIF Add to collection Ruin X $3 A solo TTRPG about findings in a desolate world. Mundos Infinitos Add to collection The Zeptosaurs Invasion $5 Ultra Adventure for Kosmosaurs RPG Leonardo Azevedo Add to collection On Kin & Craft Six Ancestries & Crafting Traditions Compatible with Forgotten Ballad El Chupalabras Add to collection NEW PYONGYANG (for CBR+PNK) $2 A dark cyberpunk setting pamphlet set in post-reunification North Korea, for use with CBR+PNK gordsellar Add to collection Expansão para A Patrulha da Noite Criação de personagem expandida para A Patrulha da Noite Bruno Prosaiko Add to collection CAIPO RAider CAIPO RAider é um RPG inspirado em tokusatsu, onde cyborgs com espíritos da natureza enfrentam ",
+  "entrou": "2026-12-30T06:42",
+  "atualizado": "2026-12-30T06:42",
+  "upd": "Item novo no mural (coleta de 30/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:migjam-45",
+  "fonte": "itch.io",
+  "orgao": "migcreatesgames.itch.io",
+  "esfera": "",
+  "t": "MigJam #45 - $30 Winner Judge by Mig",
+  "d": [
+   "Game jam online de 31 dias com tema Fragile (proteger algo que quebra facilmente). Jogos só em WebGL, grátis, e precisa ter 18 anos ou mais. Prêmio de US$ 30 (cerca de R$ 165) para o vencedor, julgado pelo organizador Mig. Envio de 2026-12-02 a 2027-01-01.",
+   "Por que interessa: Game jam de jogos digitais em WebGL, com tema livre de desenvolvimento de jogo e prêmio em dinheiro, compatível com a atuação do desenvolvedor de jogos."
+  ],
+  "url": "https://itch.io/jam/migjam-45",
+  "cid": "Online",
+  "km": null,
+  "premio": 165,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-02",
+    "2027-01-01",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://migcreatesgames.itch.io.\nTítulo: MigJam #45 - $30 Winner Judge by Mig\nEnvio dos jogos: 2026-12-02 a 2027-01-01\nTexto: class=\"jam_content user_formatted\"> DESCRIPTION:\n MigJam #45 is a 31 day video game jam with a theme that will be revealed at the start of the game jam. This will be a rated game jam judge by me (Migcreatesgames) Normally I participate on the game jam to motivate others , but this time I will be monitoring the rating and judging of the games. \n Discord: https://discord.com/invite/TRe2B7E \n THEME\n Fragile: Protect something that can easily break\n RULES\n You can work in teams or Solo\n You may use any assets you have legal access to\n No NSFW or bigoted content or actions. No Harassing members.\n No Spamming or plagiarizing of content.\n The theme is required.\n WebGL only since recent hacks\n Must be 18 or older to participate\n Must have a PayPal account, Stripe or any account to be able to donate to the Itch.io Account\n Your game must be made starting and ending of the game jam\n All Games Must be Free. I will disqualify for sale games\n Enjoy the game jam!\n Submitted so far (42) \n All submissions · Browser playable (42) No submissions match your filter\n Add to collection A Moon of Glass Carry a handblown moon between turning wheels. A precise touch mends a crack with gold. Tidebell Works Action Play in browser Add to collection GLASS GUARDIAN Low Pixel Byte Action Play in browser Add to collection FROSTSEED — The last living thing A turn-based thermal puzzle. Protect the final seed by balancing heat and frost. blueapple283 Play in browser Add to collection Glass Heart Carry the glass heart home. Move gently — speed cracks it. edanteuu Action Play in browser Add to collection Tiny Earth A fragile little planet, 20 turns, and no perfect choice. vendatta77 Strategy Play in browser Add to collection SOUFFLÉ! The Quietest Kitchen in Paris One loud clatter and the soufflé collapses. Keep a Paris kitchen quiet through a 4-course dinner. binding-bench Action Play in browser Add to collection Snow for Nani One snowball. 44 degrees. A grandmother who has never seen snow. Run from shadow to shadow before it melts. stall12 Adventure Play in browser Add to collection HANDLE WITH CARE One glass flower. One stormy night. One very small shield. mbggcfm Play in browser Add to collection Shellward Spin a shield around a fragile crystal egg. Hold off the shards for 20 seconds. BRYCEAO Action Play in browser Add to collection Carry a Tune · 夜市留聲 Blow a songbird through a Taiwanese night market. Let go to shrink its soap bubble and slip past the skewers. cyber6058 Action Play in browser Add to collection Nine Waves: Save the Sandcastle Push sand into walls and keep your sandcastle standing through nine waves. nervousmachine Survival Play in browser Add to collection Cradleworks: The Glass Seed Four crossings. One fragile glass seed. Plan each cushion, gather the seals, and keep the cargo intact. skrelayassets Puzzle Play in browser Add to collection Porcelain Drop Catch fragile falling porcelain vases on a velvet cushion (Theme: Fragile). AI-assisted coding. pengsooho0422-jpg Action Play in browser Add to collection Nobody Tell the King The king is porcelain and everyone has something to say. You have a trumpet. Just_for_free_font Play in browser Add to collection Pip by Post Pack a few pillows. Read the wind. Get one very fragile egg all the way home. civicbytelab Puzzle Play in browser Add to collection CUPPED HANDS One candle, one storm, two hands. Keep the flame alive until morning. lutimize Action Play in browser Add to collection Present Party DustyOldCoat Play in browser Add to collection Until Dawn, Little One Not glass, not crystal — protect a fragile newborn kitten through a freezing winter night until dawn. 1147289421 Simulation Play in browser Add to collection The Demon King Has Brittle Bones A stealth game about a falling-apart King: pop his bones back in before the hero's gaze lands on him. ToukoUrsin Action Play in browser Add to collection Richerd morgan a Glass of water echolabgames Adventure Play in browser Add to collection FRAGILE Protect the glass egg. Orbit your shield, block the storm, and don't let anything fragile break. Abah Zeus Action Play in browser <a",
+  "entrou": "2026-12-30T06:42",
+  "atualizado": "2026-12-30T06:42",
+  "upd": "Item novo no mural (coleta de 30/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:new-year-horror",
+  "fonte": "itch.io",
+  "orgao": "hz-studio.itch.io",
+  "esfera": "",
+  "t": "New Year Horror",
+  "d": [
+   "Game jam de jogos de terror inspirados no Ano Novo, organizada no itch.io. Envio de 2026-12-18 a 2027-01-15. Aceita jogos solo ou em equipe, qualquer motor e 2D ou 3D.",
+   "Por que interessa: Game jam de desenvolvimento de jogos de terror, relacionada ao trabalho com jogos digitais."
+  ],
+  "url": "https://itch.io/jam/new-year-horror",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-18",
+    "2027-01-15",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://hz-studio.itch.io.\nTítulo: New Year Horror\nEnvio dos jogos: 2026-12-18 a 2027-01-15\nTexto: class=\"jam_content user_formatted\"> A new year is approaching... but not everything is worth celebrating.\n Welcome to New Year Horror , a game jam where developers create horror games inspired by New Year's Eve, New Year's Day, celebrations, countdowns, fireworks, and everything that could go horribly wrong.\n Your mission is simple: create a horror game that captures the feeling of New Year in a terrifying way.\n 🎮 What Can You Make?\n Psychological horror\n Survival horror\n Atmospheric horror\n Analog horror\n Story-driven horror\n Any other horror subgenre!\n 📜 Rules\n Your game must contain horror elements.\n You can work solo or in a team.\n You can use any game engine.\n Both 2D and 3D games are welcome.\n Have fun and be creative!\n 🎆 Most Importantly\n There are no limits to how you interpret the theme. Make something terrifying, mysterious, unsettling, or downright disturbing.\n The countdown has begun. Good luck! \n Submitted so far (26) \n All submissions · Browser playable (15) · Windows (14) macOS (4) Linux (1) Android (1) No submissions match your filter\n Add to collection Sector 16: The Signal $4.99 omething is wrong. Something is watching. And you're not alone. Hurricane ZRoc Studios Survival Add to collection NAUGHTYMARE Santa isn't bringing you presents. He's coming for you. Divyanshu Ghosh Survival Play in browser Add to collection CREAM Horror Game Cream DR_LETEREK Adventure GIF Add to collection Winter Fold A short PS1-style psychological horror game. Bram told you there are 7 sheep—tonight you counted 8. hacphong Survival Play in browser Add to collection BEFORE MIDNIGHT A Christmas nightmare awaits inside an abandoned orphanage. Find the way out before midnight. Osanda Muthukumarana Adventure Play in browser Add to collection T4sk M4n4g3r $4.99 Helper Friend simulation Hurricane ZRoc Studios Strategy Add to collection Elevator To Nowhere Get ready for new anomaly seeking / horror game. The game involves going down an elevator and catching anomalies. JS Games Action Add to collection Shell-shocked Horror about being alone deep in the forest with a huge gun that will not help you ZzZetra Survival Add to collection YEARWICK 歲燈 — A Lunar New Year's Eve Horror Lunar New Year's Eve. The family is away. Keep the altar lamp burning until dawn, and don't open the gate. Hushlamp Games Adventure Play in browser Add to collection The Horrible House In this game your mission is to try to collect the 8 books before an entity kills you Jorge817 Survival Add to collection Last Chime: 23:59 Flashlight survival horror trapped at 23:59 on New Year's Eve (Theme: NEW YEAR!). AI-assisted coding & Web Audio. pengsooho0422-jpg Survival Play in browser Add to collection Signal Low-poly browser horror. The station is empty. Who knows what happened here, besides you? ZzZetra Adventure Play in browser Add to collection He Heard That $2.99 He kills anyone who hurts you. Be careful what you say. AkhilKhosla Adventure Play in browser Add to collection No Vacancy $2.99 Run a 1976 motel where the same man checks in every night under a different name. AkhilKhosla Adventure Play in browser Add to collection The Turtle's Head Horror Action Adventure. Play in your browser. Nomanic Adventure Play in browser Add to collection Whiteout Shift PSX-style winter survival horror at Weather Station #42 — where light is warmth. zaqwacas Survival Play in browser Add to collection You Got Heart The latest and American trash simulator! B-Movie Ready! TrenchedOut Survival Play in browser Add to collection Báo Oán (Vengeance) Chapter 1 · House No. 403 TranTrungTinLV Adventure Play in browser Add to collection Last Street: New Year Edition (Zombie Wave Shooter) Survive until midnight. The fireworks will wake them all. A third-person zombie shooter in your browser. Sh4rkDev Play in browser <img data-lazy_src=\"h",
+  "entrou": "2026-12-30T06:42",
+  "atualizado": "2026-12-30T06:42",
+  "upd": "Item novo no mural (coleta de 30/12/2026).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:adventures-in-dolmenwood-jam",
   "fonte": "itch.io",
   "orgao": "necroticgnome.itch.io",
