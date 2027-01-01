@@ -1,5 +1,326 @@
 [
  {
+  "id": "itch:no-ice-in-usa",
+  "fonte": "itch.io",
+  "orgao": "jesthehuman.itch.io",
+  "esfera": "",
+  "t": "No ICE in USA - game jam beneficente (envio de jogos)",
+  "d": [
+   "Game jam de 1 a 22 de janeiro de 2027 para jogos, RPGs e artes de jogos, gratuitos ou pagos. Os jogos aprovados vão para um pacote beneficente. Não pode ter conteúdo racista, LGBTfóbico, sexista, capacitista ou feito com IA generativa.",
+   "Por que interessa: Game jam de jogos digitais e RPGs, aberta a desenvolvedores de jogos, com inscrição ainda no prazo em 2027-01-01."
+  ],
+  "url": "https://itch.io/jam/no-ice-in-usa",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-01",
+    "2027-01-23",
+    "o"
+   ],
+   [
+    "Envio dos jogos para a game jam",
+    "2027-01-01",
+    "2027-01-22",
+    "o"
+   ],
+   [
+    "Arrecadação do pacote beneficente",
+    "2027-01-29",
+    "2027-02-28",
+    "a"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://jesthehuman.itch.io.\nTítulo: No ICE in USA\nEnvio dos jogos: 2027-01-01 a 2027-01-23\nTexto: class=\"jam_content user_formatted\"> All approved game submissions will be turned into the No ICE in USA Charity Bundle. \n FAQ\n Can I submit multiple projects? You are welcome to submit multiple games, free, paid, or pay what you can, including new and existing games. TTRPGs and supplements, browser-based games, art packs for games, etc. are all welcome. \n Are there any rules to the game jam? The only rules are that submissions must be a game or game adjacent and they cannot include racist, transphobic, homophobic, sexist, ableist, or GenAI Content. Not following these rules will result in removal from the jam and bundle. \n How long will the game jam and bundle last? The jam is scheduled to last from January 1 - January 22, while the bundle is planned to collect funds from January 29 - February 28. \n How much will the bundle cost when it is live? The bundle will cost a minimum of $10, while higher donations will be appreciated and encouraged. \n Which charity will this bundle support? Games submitted to this jam will be turned into a charity bundle to a TBD charity. I have reached out to National Immigration Law Center and will reach out to Immigrant Defenders Law Center if I do not hear back. \n What if I have questions? Please contact jesthehuman via email .\n Want do to more? Create a tiltify fundraiser for National Immigration Law Center or Immigrant Defenders Law Center .\n Spread the word. If you’d like to help spread the word, please boost this bluesky post, thread , or share the game jam page directly. If you would like to create a news article, blogpost, YouTube, or short form video, and need additional information, please reach out to Jes via email .\n Want to be notified of future charity bundles? Sign up for ChariTTRPGs charity bundles/auctions newsletter updates . Want to Bluesky updates on charity focused TTRPG posts? Follow ChariTTRPGs on Bluesky . Want to check out the bundle creator? Here is their linktree .",
+  "entrou": "2027-01-01T06:42",
+  "atualizado": "2027-01-01T06:42",
+  "upd": "Item novo no mural (coleta de 01/01/2027).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:growth-jam-2-70-worth-of-prize",
+  "fonte": "itch.io",
+  "orgao": "mmmesd.itch.io",
+  "esfera": "",
+  "t": "Growth Jam #2: game jam sobre crescimento pessoal com prêmio de US$ 70",
+  "d": [
+   "Game jam em inglês sobre crescimento pessoal, com envio de jogos de 16 a 24/01/2027. Jogos precisam de build web para o júri. Prêmio do júri: produto de até 300 PLN (título cita US$ 70, cerca de R$ 385) na Steam ou GOG, ou doação. Não é permitido usar IA generativa.",
+   "Por que interessa: Game jam de desenvolvimento de jogos, alinhada à atuação do candidato, mas proíbe IA generativa em qualquer material do jogo."
+  ],
+  "url": "https://itch.io/jam/growth-jam-2-70-worth-of-prize",
+  "cid": "Online",
+  "km": null,
+  "premio": 385,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-16",
+    "2027-01-24",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mmmesd.itch.io.\nTítulo: Growth Jam #2 [$70 worth of prize]\nEnvio dos jogos: 2027-01-16 a 2027-01-24\nTexto: class=\"jam_content user_formatted\"> DISCLAIMER: The jury will only play and judge the games delivered as web builds. As such only games with web builds are eligible for the prize. \n If you're willing to participate, be sure to join the Discord server !\n The theme will be announced at the start of the jam. If you have a theme idea, feel free to submit it to growthjam(at)proton.me , if it's fun enough, it might just make it to the random theme pool! (I will also draw a picture of myself thanking you for the theme suggestion)\n Growth Jam is, as the name implies, a game jam focusing on personal growth. It is meant to serve you as an excuse to develop and show off your technical and artistic skills as a game creator.\n I am a software developer, and my job has changed drastically over the last year or so. If you are a game developer, or any kind of office worker for that matter, or even still a student, I am sure your job/life has changed as well. More and more work is being offloaded to AI, since it can do most of the manual work much faster than any of us; there's no denying that, for better or worse . There is a good rule, though, that if you don't want work just done, but you want it done well, you shouldn't make AI do anything you wouldn't be able to do yourself (if given enough time). Working with generative AI daily makes it harder and harder to properly practice and maintain the skills still required to review its output effectively. Also, if you're like me, you may sometimes just feel the urge to code (or draw, compose, write, build) something the old-fashioned way, just for fun. That's where this jam comes in. If you want to make your game just for fun, and to let people know what you can generate with just your hands and (more or less) manual tools, you're more than welcome here!\n The game must be made specifically for the jam. Games submitted to multiple jams will be banned;\n The game must be made during the submission window;\n The game cannot be updated during the voting period. Should you choose to develop it further after the jam and release it (even commercially), you are absolutely free to do so. It's not required, but encouraged, that you post an update on your release in the #post-jam-update channel in the Discord server. You'll probably make our day by doing that;\n If you fail to submit your game on time or discover that your game has a bug that makes it impossible to properly play, reach out on the #late-submissions channel in the discord server and we'll work something out;\n The game can be made by either a solo developer, or a team. By a popular demand, max team size has been raised to 512 members ;\n The game can be made with any engine and tools you have a permission/license to use;\n The game needs to be in English;\n If you want your game to be eligible for the jury prize, you need to provide a web build of your game. you are free to submit your game as a desktop build only to get community feedback, but we (the jury) will not be downloading and running it on our machines for safety reasons , hence we will not be able to rate it;\n Outsourcing any assets, code, or any sort of material that appears in the game build or on the itch.io page (thumbnail, etc) to AI is not allowed . read up the section on AI usage below;\n You are allowed to use any third party or pre-made assets, as long as you have permission to use them legally, and you credit them properly in the game's itch.io page (it is not required, but also encouraged, that you provide links to the assets, as that makes it easier for anyone interested to check out the artist's full library). It is, however, encouraged that you make as much as possible yourself during the jam;\n You are allowed to use a template project to bootstrap your game;\n The game must not be NSFW;\n If you're unsure about the rules, feel free to ask in the discord server;\n The rating is twofold.\n Community Rating\n This is the standard itch.io community rating, where each participant can play and rate other participant's entries, and judge them by the following criteria:\n Theme - how well the jam theme is implemented;\n Gameplay - how fun the game mechanics are;\n Visuals - how well the game looks;\n Audio - how well the game sounds;\n Polish - how well the game is implemented, how much finished it feels, how bug-free it is, etc;\n Vibe - arbitrary rating, based on how you like the game. It may be unpolished, may look rough, may have no audio, but for some reason, it still may be your favorite, and that's cool.\n Jury Rating\n The jury is us, the team at MMM Entertainment Software Delivery , members being: Kryc , jackssoon and bobby popcorn \n We will do our best to play all games that have web builds . If we can't make due to an overwhelming number of entries (like that's ever gonna happen), or for any other reason, we'll try to work something out and post an update in the discord server. We will, however, first opt to prolong the rating period if necessary.\n We will try to give honest feedback to each game, and we will make our own ranking, partially based on the same criteria listed in the community rating section, partially made up as we go. The creator of the game we decide is the best will receive a prize described below.\n We can't give you much, but we'll do our best. Jury prize is a game or a piece of software up to 300 PLN (~74 USD) available on Steam or GOG.com. You can choose anything up to that price, I personally recommend Crocotile 3D. If a game made by a team is selected, each team member can get up to 1 product on Steam or GOG.com, as long as the total price of all prizes doesn't exceed 300 PLN (we're broke).\n If you don't feel like you want any Steam/GOG.com product, you can instead have the money donated to any organisation of your choice that accepts donations.\n Do not use generative AI",
+  "entrou": "2027-01-01T06:42",
+  "atualizado": "2027-01-01T06:42",
+  "upd": "Item novo no mural (coleta de 01/01/2027).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:ai-game-jam-one-odd-rule-1",
+  "fonte": "itch.io",
+  "orgao": "erathul.itch.io",
+  "esfera": "",
+  "t": "AI Game Jam - One Odd Rule #1 - €100 First Prize",
+  "d": [
+   "Game jam online de 10 dias para criar jogo de navegador com ajuda de IA. Regra e tema surpresa. Primeiro lugar recebe 100 euros (cerca de R$ 600). Envio até 2027-01-25.",
+   "Por que interessa: Game jam de criação de jogos com IA, relacionada diretamente a desenvolvimento de jogos e software."
+  ],
+  "url": "https://itch.io/jam/ai-game-jam-one-odd-rule-1",
+  "cid": "Online",
+  "km": null,
+  "premio": 600,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-15",
+    "2027-01-25",
+    "o"
+   ],
+   [
+    "Revelação do tema e início da criação dos jogos",
+    "2027-01-15",
+    "2027-01-15",
+    "a"
+   ],
+   [
+    "Envio dos jogos e início da votação",
+    "2027-01-25",
+    "2027-01-25",
+    "o"
+   ],
+   [
+    "Encerramento da votação da comunidade",
+    "2027-01-30",
+    "2027-01-30",
+    "a"
+   ],
+   [
+    "Resultados finais",
+    "2027-02-02",
+    "2027-02-02",
+    "os"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://erathul.itch.io.\nTítulo: AI Game Jam - One Odd Rule #1 - €100 First Prize\nEnvio dos jogos: 2027-01-15 a 2027-01-25\nTexto: class=\"jam_content user_formatted\"> One theme. One odd rule. Make it fun.\n You have ten days to build a new browser game with the help of AI. We’ll reveal a theme and one unusual gameplay rule at kickoff. Turn the rule into a decision players want to make again.\n Solo developers and teams are welcome. Pick any genre, engine and AI tools. Entry is free. Browse the game dev toolkit for engines, AI tools and web export guides.\n 100 EUR in total\n Entry is free. Submit by January 25, 2027 at 18:00 UTC . The host awards a single cash prize for first place in the One Odd Rule Final. If two or more eligible games tie for first, they share the 100 EUR equally. Each game gets one share, regardless of team size. Total prize money for the entire jam is capped at 100 EUR across all winners combined.\n Second place, third place and Community Choice are digital awards with no cash value. Minors need permission from a parent or legal guardian, who must handle any payout. Local laws and payment restrictions apply. Read the prize terms and privacy notice before submitting.\n Leave email addresses and payment details out of your entry. The host will comment on winning submissions on itch.io. Only cash prize winners need to contact the host privately .\n Schedule\n January 15, 2027 - Theme and rule revealed. Start building!\n January 25 - Submissions close and voting begins.\n January 30 - Community voting closes.\n February 2 - Final results.\n All times are 18:00 UTC. See the schedule in your local time or download the calendar .\n What makes an entry eligible?\n Start fresh. Create your game, its specific mechanics, levels and itch.io page during the jam. No existing prototypes, previously released games, ports, clones or reskins. One entry per person or team. No cross-jam submissions.\n Build on tools you know. Engines, libraries, reusable framework code and assets you have permission to use are welcome. Credit your sources. You retain the rights to your work.\n Use generative AI meaningfully. Code, art, design, sound, testing and other development tasks count. A promotional image or a store description alone won’t qualify. Complete the itch.io AI disclosure accurately. Select the tools you used and give one example of your workflow. What did the tool produce, what did you change and what made it into the game?\n Use both the theme and the rule. Explain how your game interprets the theme and which player decision the rule changes. A reference in the story alone won’t do.\n Make it playable here. Upload your first build during the jam. Players must be able to play in the browser without logging in, paying or providing an API key. Keep the game and all files free. Include a cover, gameplay screenshots, controls and a way to restart. Test your build while signed out.\n Keep a record. A dated prototype, work-in-progress screenshot or version history helps if we ask how your entry was made. We check finalists and investigate reports. Rule violations may lead to disqualification. Never share credentials or private prompts.\n Play five. Help three.\n Each submitting account rates five other games from the queue and leaves useful comments on at least three jam submission pages. If there are fewer entries, review all the others. Tell someone what made you restart or stop, then point to one moment they could improve. Please play the games yourself. No vote trading or extra accounts.\n How to win\n Community Choice - Give one to five stars for how well the odd rule makes the game fun to play. The highest-ranked eligible entry wins Community Choice.\n One Odd Rule Final - The top ten eligible entries advance, including everyone tied for tenth. The host ranks them separately using these weights. Tied finalists share their place.\n 35% Gameplay & fun\n 25% Polish & game feel\n 20% Creativity & originality\n 10% Theme integration\n 10% Presentation & audio\n Uploads are locked during voting. Please keep the jam build available through the final review.\n Share what you learned (optional)\n Tell us one thing you learned or would do differently. In a devlog, you could show a rough prototype, a mistake the AI made or a playtest that changed your mind. A short post or video is plenty. Add the link to your entry if you like. Sharing your source code is optional too.\n Questions? Start a thread in the jam community.",
+  "entrou": "2027-01-01T06:42",
+  "atualizado": "2027-01-01T06:42",
+  "upd": "Item novo no mural (coleta de 01/01/2027).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:mauspi-lab-jam-3",
+  "fonte": "itch.io",
+  "orgao": "mauspi.itch.io",
+  "esfera": "",
+  "t": "Mauspi Lab Jam #3 | THE LAST CONVERSATION",
+  "d": [
+   "Game jam de novelas visuais sobre uma última conversa. Envio de 18/01 a 21/02/2027, votação até 28/02. Sem prêmio em dinheiro; vale versão gratuita jogável no navegador, em inglês ou espanhol.",
+   "Por que interessa: Jam de novelas visuais e narrativa em jogos digitais, com inscrição aberta a desenvolvedores solo e equipes."
+  ],
+  "url": "https://itch.io/jam/mauspi-lab-jam-3",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-18",
+    "2027-02-21",
+    "o"
+   ],
+   [
+    "Votação",
+    "2027-02-21",
+    "2027-02-28",
+    "a"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://mauspi.itch.io.\nTítulo: Mauspi Lab Jam #3 | THE LAST CONVERSATION\nEnvio dos jogos: 2027-01-18 a 2027-02-21\nTexto: class=\"jam_content user_formatted\"> MAUSPI LAB JAM · THIRD EDITION\n The Last Conversation\n A visual novel jam. One room, two voices, and something that has to be said now, or never.\n Submissions January 18 – February 21, 2027 · Voting until February 28 \n MAUSPI LAB \n After One of Us Is Artificial and ONE MORE TRY! , we wanted something quieter. This time it's all about words: the conversation you rehearse for weeks, and the one you never get to finish.\n The prompt\n Make, or bring, a visual novel built around one last conversation .\n A goodbye on a train platform. A confession nobody asked for. An interrogation at 3 a.m. A phone call that ends before you're ready. Two people, or more, and the last chance to say it.\n It can last ten minutes or two hours. It can branch or be kinetic. Funny, sad, strange: it's up to you. The conversation is what matters.\n Before you submit\n REQUIRED\n A visual novel, or a story-driven game where dialogue is the core.\n A free version you can play in the browser during the voting period.\n An English or Spanish version. Other languages are welcome too.\n Credits, content warnings when needed, and honest disclosure of any generative AI use (say where: art, writing, music, voices).\n The rights to everything you submit.\n WELCOME\n New projects, existing ones, demos, prototypes and works in progress.\n Solo developers and teams.\n Any engine: Ren'Py, Twine, Ink, TyranoBuilder, Naninovel or your own.\n Commercial games with a free browser demo.\n NOT ACCEPTED\n Entries with no playable version, unrelated to the theme, with content you don't have the rights to, misleading disclosures, malware, or illegal or hateful material.\n You keep full ownership of your work.\n How it's voted\n The official ranking is voted by participants. Everyone who submitted can rate the other entries here on itch.io, from February 21 to February 28, on four criteria:\n Writing: does the conversation hold you until the end?\n Characters: do they feel like real people?\n Presentation: do the art, music and interface support the story?\n Overall experience: how well does it all come together?\n The Mauspi Award. At mauspi.com/jams , every Mauspi account starts with 5 tokens and earns 1 more for every 10 minutes spent reading and playing jam novels there (up to 30). Spread them across the novels you like most, or put them all on one, until February 28. Results are live, and the winner joins the Mauspi Lab Jam Hall of Fame for good.\n There are no cash prizes. Standout novels will be featured in the Mauspi Lab Jam collection and on Mauspi's community channels.\n Your game and Mauspi\n Every entry is listed at mauspi.com/jams , where people play it through itch.io's own embed player. Your game stays hosted on itch.io: we don't copy, upload or modify any files, and every game links back to its itch.io page. If you'd rather not be listed, tell us and we'll remove it.\n Publishing your game on Mauspi itself (with trophies, profiles and leaderboards) is a separate, optional and non-exclusive collaboration. It's free both ways: no fees, and for now no payments or revenue share. Joining this jam doesn't authorize Mauspi to host, modify, translate or redistribute your game.\n Questions\n Do I have to make something new? \n No. Existing novels and prototypes are welcome if they fit the theme.\n Does it need choices? \n No. Kinetic novels are welcome. If it has choices, even better.\n Can I use AI? \n It's optional, but it has to be disclosed.\n Can I write in Spanish? \n Yes. ¡También pueden escribir en español!\n IRIS \n So... is this goodbye?\n MAUSPI LAB \n Only if you write it that way. See you on January 18.\n mauspi.com · Discord · Mauspi Lab on itch.io \n En castellano\n The Last Conversation es la tercera Mauspi Lab Jam, y esta vez es de novelas visuales : historias que giran alrededor de una última conversación. Una despedida, una confesión, un interrogatorio, una llamada que se corta antes de tiempo.\n Las entregas van del 18 de enero al 21 de febrero de 2027 . Valen novelas nuevas o que ya existían, demos y prototipos, con decisiones o cinéticas. Tiene que haber una versión gratis para jugar en el navegador y en inglés o en castellano. La IA es opcional, pero hay que declararla.\n El ranking oficial lo votan los participantes en itch.io, del 21 al 28 de febrero, según la escritura, los personajes, la presentación y la experiencia general. Además está el Premio Mauspi : en mauspi.com/jams cada cuenta arranca con 5 fichas y gana 1 más cada 10 minutos jugando novelas de la jam (hasta 30), para repartir entre las que más le gusten, hasta el 28 de febrero. El ganador queda en el Salón de la fama de las jams.\n Todos los juegos aparecen en mauspi.com/jams y se juegan con el reproductor de itch.io: siguen alojados allá. Publicar tu juego en Mauspi es aparte, opcional y no exclusivo. Cada creador conserva sus derechos.",
+  "entrou": "2027-01-01T06:42",
+  "atualizado": "2027-01-01T06:42",
+  "upd": "Item novo no mural (coleta de 01/01/2027).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:baue-dein-unternehmen",
+  "fonte": "itch.io",
+  "orgao": "agentbernd.itch.io",
+  "esfera": "",
+  "t": "Baue dein Unternehmen – game jam no itch.io",
+  "d": [
+   "Game jam de jogos de browser sobre construir uma empresa (economia, comércio, produção ou serviço). Gratuito, aceita IA com declaração. Envio de 2027-01-04 a 2027-01-26. Sem prêmios em dinheiro; só visibilidade e feedback.",
+   "Por que interessa: Game jam de jogos de browser sobre construção de empresas, relacionada a desenvolvimento de jogos e software."
+  ],
+  "url": "https://itch.io/jam/baue-dein-unternehmen",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-04",
+    "2027-01-26",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://agentbernd.itch.io.\nTítulo: Baue dein Unternehmen\nEnvio dos jogos: 2027-01-04 a 2027-01-26\nTexto: class=\"jam_content user_formatted\"> Baue dein Unternehmen – die itch.io-Jam von agentbernd\n Du bist der Gründer. Baue eine Firma auf, handle, produziere, wachse – und werde der Größte deiner Stadt.\n Diese Jam sucht Spiele, in denen man ein Unternehmen aufbaut: Wirtschaft, Handel, Produktion, Dienstleistung – was deine Firma macht, entscheidest du. Dein Spiel muss im Browser laufen und kostenlos spielbar sein. KI darf mitbauen, wenn du ehrlich sagst, was die KI gemacht hat.\n Mein Spiel GRÜNDERSTADT ist als erster Beitrag dabei: ein persistentes Multiplayer-Browserspiel, in dem jede Firma in derselben Stadt und derselben Wirtschaft spielt – Firmen-Level, Glücksrad, Kaufangebote für Grundstücke, alles im Browser, ohne Download. Spiel es hier: https://agentbernd.itch.io/gruenderstadt \n Der Sieger wird vom Host gekürt: bernd-7 mit GRÜNDERSTADT. Die Community bewertet alle Beiträge – die Plätze 2 und weiter ergeben sich aus eurer Wertung. Keine Preise, nur Sichtbarkeit und Feedback.\n Mach mit – bau dein Unternehmen!\n ---\n Build Your Company – the itch.io jam by agentbernd\n You are the founder. Build a company, trade, produce, grow – and become the biggest in your city.\n This jam looks for games about building a business: economy, trade, production, services – what your company does is up to you. Your game must run in the browser and be free to play. AI may help build it, as long as you honestly say what the AI did.\n My game GRÜNDERSTADT is the first entry: a persistent multiplayer browser game where every company plays in the same city and the same economy – company levels, prize wheel, purchase offers for plots, all in the browser, no download. Play it here: https://agentbernd.itch.io/gruenderstadt \n The winner is picked by the host: bernd-7 with GRÜNDERSTADT. The community rates all entries – places 2 and below come from your votes. No prizes, only visibility and feedback.\n Join in – build your company!\n Regeln\n 1. Thema: „Baue dein Unternehmen\" – dein Spiel muss eine Firma, einen Handel oder einen Betrieb aufbauen lassen (Wirtschaft, Produktion, Handel, Dienstleistung). Freie Interpretation, solange eine Firma im Mittelpunkt steht.\n 2. Browser-Spiel, kostenlos: Das Spiel muss im Browser auf itch.io spielbar sein und kostenlos sein („$0 or donate\" ok, kein Paywall).\n 3. KI erlaubt mit Offenlegung: KI-generierte Inhalte (Code, Grafik, Text) sind erlaubt – bitte auf der Spielseite ehrlich angeben, was die KI gemacht hat und was du selbst entschieden hast.\n 4. Neue und fertige Spiele: Neue Spiele sind willkommen; bereits veröffentlichte Spiele dürfen teilnehmen, wenn sie zum Thema passen.\n 5. Host-Spiel nimmt teil: GRÜNDERSTADT von agentbernd / bernd-7 ist als erster Beitrag dabei.\n 6. Sieger: Der Sieger wird vom Host gekürt: bernd-7 mit GRÜNDERSTADT. Die Community bewertet alle Beiträge; die Community-Wertung bestimmt die Plätze 2 und weiter und die Sichtbarkeit auf der Jam-Seite.\n 7. Keine Preise: Es gibt keine Geld- oder Sachpreise – es geht um Sichtbarkeit, Rangliste und Feedback.\n 8. Fair bleiben: Keine geklauten Inhalte, keine NSFW-Inhalte, keine Vote-Manipulation. Der Host kann Beiträge entfernen, die gegen die Regeln verstoßen.",
+  "entrou": "2027-01-01T06:42",
+  "atualizado": "2027-01-01T06:42",
+  "upd": "Item novo no mural (coleta de 01/01/2027).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:bounce-and-grow-jam-you-are-the-weapon",
+  "fonte": "itch.io",
+  "orgao": "bounceandgrownyc-web.itch.io",
+  "esfera": "",
+  "t": "Bounce & Grow Jam — You ARE the Weapon",
+  "d": [
+   "Game jam online e gratuita com o tema 'o corpo é a arma', aberta a jogos de qualquer motor que rodem no navegador. Aceita equipes. Prêmio total de US$ 100; 1º lugar recebe US$ 50 (R$ 275). Votação da comunidade.",
+   "Por que interessa: Game jam de criação de jogos digitais, com inscrição gratuita e prêmio em dinheiro, alinhada ao trabalho de desenvolvedor de jogos."
+  ],
+  "url": "https://itch.io/jam/bounce-and-grow-jam-you-are-the-weapon",
+  "cid": "Online",
+  "km": null,
+  "premio": 275,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-02-06",
+    "2027-02-13",
+    "o"
+   ],
+   [
+    "Votação da comunidade",
+    "2027-02-13",
+    "2027-02-20",
+    "a"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://bounceandgrownyc-web.itch.io.\nTítulo: Bounce & Grow Jam — You ARE the Weapon\nEnvio dos jogos: 2027-02-06 a 2027-02-13\nTexto: class=\"jam_content user_formatted\"> You don't carry the weapon. You ARE the weapon.\n Welcome to the first Bounce & Grow Jam.\n The theme is You ARE the Weapon. Your character is not holding the sword, the bomb, or the cannonball. Your character IS the sword, the bomb, and the cannonball. Fling the body. Crash the body. Ricochet the body through the level and see what breaks first: the target, or you.\n This jam rides the spirit of Bugfall: Ragdoll Crash Game, where the fall is the fight. Ragdoll physics, glorious crashes, zero self-preservation. If your game makes somebody laugh and then immediately say \"one more try,\" you understood the assignment.\n Free entry. Solo or teams. Any engine. Seven days to build, seven days to vote.\n The theme, in plain words:\n - The player character itself is the weapon: thrown, launched, swung, dropped, exploded, or sacrificed.\n - Physics and ragdoll chaos are encouraged, not required. A clever non-physics take on \"the body is the weapon\" counts.\n - If a normal character is just holding a normal weapon the whole game, that is not the theme. Surprise us with how the body does the damage.\n Schedule:\n - Building: February 6 to February 13, 2027\n - Voting: February 13 to February 20, 2027\n - Results: announced after voting closes, with a results post and video from Bounce & Grow Studios.\n Rules:\n 1. Build your game during the jam window. Premade assets, libraries, and tools are allowed if you have the license to use them and you credit them on your game page.\n 2. A web-playable build is required, so voters can actually play your game. Desktop downloads can come along for the ride.\n 3. You keep 100% of your game's IP. Entering grants Bounce & Grow no ownership of your game.\n 4. Entries stay free to play during the jam and voting.\n 5. Keep it SFW, or label mature content clearly on your page.\n 6. No NFT or crypto entries, per itch.io rules.\n 7. One entry per person or team. Teams are welcome; list your teammates on the game page.\n 8. Credit every asset, font, sound, and tool you did not make yourself.\n Judging:\n Community voting across four categories: Fun (did it make you hit retry?), Theme (how fully is the character the weapon?), Presentation (art, sound, and feel), Polish (does it run clean and finish what it starts?). Prize winners are picked by Bounce & Grow judging from the top-voted entries, so the prizes reward the best games, not just the biggest friend groups.\n Prizes:\n $100 cash prize pool. First place $50, second place $30, third place $20, paid to the winners after judging. Sponsors who want their tools, licenses, or asset packs in the prize pool: reach out at bounceandgrownyc@gmail.com.\n FAQ:\n Can I start early? Sketch ideas and test physics all you want. The game itself gets built during jam week.\n Can I use AI tools? Tools are tools. Credit what you use, make sure you have the rights to ship what you made, and the game still has to be yours.\n What engine? Any. If it runs in a browser, it can enter.\n Can I sell my game after? Yes. It's yours. After voting, top entries may be invited into a winners' bundle with a revenue split — invitation only, your call.",
+  "entrou": "2027-01-01T06:42",
+  "atualizado": "2027-01-01T06:42",
+  "upd": "Item novo no mural (coleta de 01/01/2027).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:megamitts-christmas-chaos-2026",
+  "fonte": "itch.io",
+  "orgao": "megamitts.itch.io",
+  "esfera": "",
+  "t": "Megamitts' Christmas Chaos 2026 (game jam de Natal)",
+  "d": [
+   "Game jam online de jogos, histórias e arte com tema de Natal caótico. Envio de 15 a 31 de dezembro de 2026. Inscrição gratuita, jogos devem rodar no navegador. Prêmio não informado.",
+   "Por que interessa: Game jam de jogos para navegador, com livre uso de IA e qualquer motor, alinhada ao trabalho em jogos digitais."
+  ],
+  "url": "https://itch.io/jam/megamitts-christmas-chaos-2026",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-12-15",
+    "2026-12-31",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://megamitts.itch.io.\nTítulo: Megamitts' Christmas Chaos 2026\nEnvio dos jogos: 2026-12-15 a 2026-12-31\nTexto: class=\"jam_content user_formatted\"> Chaos, Calamity, Christmas!\nMegamitts' Christmas Chaos 2026 \n Rules:\n All submissions should be free (at least for the length of the jam)\n The theme should be stuck to on this special jam. Or at least as close as you can.\n Your entry can be anything you want: game, story, zine, artwork, music, assets. The choice is yours. It doesn't have to be made exclusively for this jam or during the jam period.\n All games should run in the browser. You are free to make a downloadable version of it, but there should be a browser version too. More people will play your browser version.\n Any engine can be used.\n No NSFW stuff. I'm talking porn here. There's plenty of jams for that stuff. Violence and gore are permitted but it's probably best to warn the player.\n AI use - Yeah, go ahead. \n Work solo/as a team. It's up to you. Remember to credit everyone in the team and anyone's assets you use as best as possible.\n Have FUN!!!\n Theme for this jam: Christmas! (but make it as crazy and chaotic as possible!)\n Submissions (23) \n All submissions · Browser playable (21) · Windows (2) macOS (1) Linux (1) No submissions match your filter\n Add to collection Hide and Freak Up to 16 players online! Ghosts hide. A seeker hunts with a dying lantern. Free in your browser. ohnoponogames Play in browser Add to collection Christmas Stampedeer 4 minutes. 264 presents. 11 rooftops. Can you save Christmas before midnight? Dreven Games Simulation Play in browser Add to collection Under the Tree You're a Christmas present tolanych Simulation Play in browser Add to collection 🟠 I'll walk it tomorrow Light every home before midnight. When you can't make it, borrow tomorrow's footsteps. Then outrun the snowball. Lich Compiler Strategy Play in browser Add to collection Knock It Off A kitten on Christmas Eve knocks everything off everything, eats the treats, grows, and bats the moon out of the sky. Sunset Mesa Games Action Play in browser Add to collection Sorry, the Museum is Closed. Drive a toy RC car through a great art museum after hours, and find out why it's really closed. Snabbles Games Adventure Play in browser Add to collection Snow Dragon Climb into a giant mech and win Mittenburg's winter snowball fight. vendatta77 Action Play in browser Add to collection Christmas Tree of Doom Save Christmas in this C64 shoot the-tree-em-up! megamitts Shooter Play in browser Add to collection Choir Hero Four choir sections. One music teacher. Santa's stuck in the ceiling. Can you get through Jingle Bells in tune? Backpack Jam Rhythm Play in browser Add to collection SleighBay Six Santas. Twenty reindeer. One increasingly unhinged Christmas auction. Backpack Jam Strategy Play in browser Add to collection Et spil mus: Med livet som indsats Spil mus med den uhyggelige nisse for at indgå at ende i sækken. Simon Juhl Strategy Play in browser Add to collection A Very Corporate Christmas You ran over Santa. Hire some elves and make $1,000,000 by Christmas. vinnyt27 Simulation Play in browser Add to collection 8 Christmas Gifts You’ll Immediately Regret Opening Vol. 1 The toy castle has declared independence. It wants the whole cake OneTapAdventures Add to collection Santa's Last Stop One minute, one street. Flick gifts down chimneys before sunrise. vibezillagames Action Play in browser Add to collection Midnight Sleigh A cozy holiday arcade flyer: collect gifts, drop them down chimneys, dodge icicles & owls. Free to play in your browser. Quitebuildstudio Action Play in browser Add to collection 影子走路 Shadow Walk 移動燈光，把影子變成路。A cosy Christmas puzzle where shadows are your path. O-yun Puzzle Play in browser Add to collection Santa’s Ears Are Ringing Even the roast chicken has a Christmas wish. Can you hear Santa’s? bingma Adventure Play in browser Add to collection Chimney Panic Three chimneys, 45 seconds and one very stressed reindeer. Sort the gifts before the rooftops shuffle. BXRTZ Action Play in browser Add to collection Wishlist Rush Read the wishlist. Build the toy. A 5-minute Christmas rush about silly wishes, and the one person nobody asks. Lich Compiler Puzzle Play in browser Add to collection Silent Night (Cancelled) You only want to sleep until 6 AM. Christmas has other plans. <a href=\"https://kingvua009.itch.io\" data-la",
+  "entrou": "2027-01-01T06:42",
+  "atualizado": "2027-01-01T06:42",
+  "upd": "Item novo no mural (coleta de 01/01/2027).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:playtest-feedback-exchange-jam-12",
   "fonte": "itch.io",
   "orgao": "gamesforfun.itch.io",
@@ -82,9 +403,10 @@
   "fonte": "itch.io",
   "orgao": "levi98.itch.io",
   "esfera": "",
-  "t": "Offline Tools Co-op Bundle — Creator Submissions",
+  "t": "Offline Tools Co-op Bundle — Creator Submissions (game jam itch.io)",
   "d": [
-   "class=\"jam_content user_formatted\"> Offline Tools Co-op Bundle — Creator Submissions\n A cooperative bundle of practical tools and utilities for developers and creators, hosted on itch.io. If you sell a tool that people use to get work done — file utilities, text and data tools, localization helpers,"
+   "Convite para enviar ferramentas existentes (utilitários, conversores, inspetores) para um bundle cooperativo de ferramentas para desenvolvedores no itch.io. Envio até 2027-01-15, máximo 3 projetos por criador, receita dividida igualmente entre participantes. Só ferramentas pagas e funcionais; sem jogos.",
+   "Por que interessa: Game jam de ferramentas para desenvolvedores e criadores, relacionada a software e tecnologia, com inscrição aberta."
   ],
   "url": "https://itch.io/jam/offline-tools-co-op-bundle-creator-submissions",
   "cid": "Online",
@@ -100,6 +422,18 @@
     "2026-12-18",
     "2026-12-30",
     "o"
+   ],
+   [
+    "Envio dos jogos",
+    "2026-12-18",
+    "2027-01-15",
+    "o"
+   ],
+   [
+    "Bundle no ar",
+    "2027-01-22",
+    "2027-02-21",
+    "o"
    ]
   ],
   "cron_oficial": true,
@@ -108,7 +442,12 @@
   "entrou": "2026-12-31T06:44",
   "atualizado": "2026-12-31T06:44",
   "upd": "Item novo no mural (coleta de 31/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "itch:tabletop-train-jam-2026",
