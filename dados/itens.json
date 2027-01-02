@@ -1,5 +1,83 @@
 [
  {
+  "id": "itch:paradigma",
+  "fonte": "itch.io",
+  "orgao": "real-kdev.itch.io",
+  "esfera": "",
+  "t": "PARADIGMA - game jam internacional de uma semana (itch.io)",
+  "d": [
+   "Game jam online e aberta a todos, organizada pelo IIIT Allahabad com o Aparoksha '27. Crie um jogo em uma semana sobre um tema único. Não há prêmio em dinheiro definido ainda. Envio de 25 a 31 de janeiro de 2027.",
+   "Por que interessa: Game jam de desenvolvimento de jogos, ligada diretamente ao trabalho com jogos digitais."
+  ],
+  "url": "https://itch.io/jam/paradigma",
+  "cid": "Online",
+  "km": null,
+  "premio": null,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2027-01-25",
+    "2027-01-31",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://real-kdev.itch.io.\nTítulo: PARADIGMA\nEnvio dos jogos: 2027-01-25 a 2027-01-31\nTexto: class=\"jam_content user_formatted\"> \r\n Welcome to PARADIGMA , a game development jam organised as part of Aparoksha '27, IIIT Allahabad! \n For one week, game developers, artists, designers and storytellers from across the world will come together to create games around a shared theme.\n Whether you're an experienced developer or making your very first game, this is your opportunity to experiment, collaborate and bring something new to life.\n Choose your tools, gather your ideas and create an experience of your own.\n ONE THEME. COUNTLESS POSSIBILITIES. \n ▰ RULES & GUIDELINES\n Your game must be created during the official jam period. Previously completed games cannot be submitted as new entries.\n You are free to use any game engine, framework, programming language or development environment.\n Pre-existing code, libraries, plugins, templates and third-party assets are allowed, provided you have the legal right to use them.\n Credit all third-party assets and resources used in your game.\n Generative AI must not be used to create creative content, including artwork, sprites, textures, models, music, sound effects, writing or dialogue.\n AI tools may be used for programming assistance, debugging and code explanations. Any such usage must be disclosed in your submission.\n Your game must be free to access and playable by the judges.\n No NSFW, sexually explicit, hateful or discriminatory content.\n Both solo participants and teams are welcome. There is no fixed team-size restriction.\n Plagiarism, impersonation, vote manipulation and other forms of unfair participation are strictly prohibited.\n Be respectful towards fellow participants and their work.\n ▰ SUBMISSION REQUIREMENTS\n All games must be submitted through the official PARADIGMA Game Jam page on itch.io.\n Upload a playable version of your game directly to your itch.io project page.\n Every submission must include at least one of the following: \n Windows: A playable .exe build.\n Web: An HTML5 browser-playable build.\n You are welcome to provide additional builds for other platforms:\n Linux — Executable build\n macOS — Playable application\n Android — .apk \n Providing additional platform builds is optional, but a Windows or Web build is mandatory. \n Make sure your game launches correctly, is playable and can be accessed by the judges before submitting. \n ▰ JUDGING & EVALUATION\n Every game will be evaluated based on its ideas, execution and interpretation of the theme.\n The evaluation criteria are:\n Gameplay & Game Design — 30% \n Creativity & Originality — 25% \n Theme Interpretation — 20% \n Art & Audio Direction — 15% \n Overall Experience & Polish — 10% \n Selected games will be considered for the final evaluation and physical showcase at Aparoksha '27 , subject to availability.\n ▰ A FEW THINGS TO REMEMBER\n You retain ownership of your original work.\n By submitting, you allow the organisers to showcase and promote your game for PARADIGMA and Aparoksha-related purposes, with appropriate creator attribution.\n The organisers reserve the right to remove entries that violate the rules.\n The organisers' decisions regarding eligibility and final evaluation will be final.\n A great game doesn't need to be massive, complicated or perfect. Sometimes, all it takes is one interesting idea and the courage to explore it.\n Take a different approach. Challenge an expectation. Create something unexpected.\n ▰ PRIZES\n Prize pool and award distribution to be announced. \n ▰ CONNECT TO THE NETWORK\n Have questions, want to find teammates or simply want to connect with fellow developers?\n Join our Discord server!\n [INSERT DISCORD INVITE] \n PARADIGMA GAME JAM // ANOTHER \n REDEFINE WHAT'S POSSIBLE. \n In association with Aparoksha '27 | IIIT Allahabad.",
+  "entrou": "2027-01-02T06:28",
+  "atualizado": "2027-01-02T06:28",
+  "upd": "Item novo no mural (coleta de 02/01/2027).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
+  "id": "itch:necrovenge-community-jam-01",
+  "fonte": "itch.io",
+  "orgao": "philipjensen.itch.io",
+  "esfera": "",
+  "t": "NECROVENGE Community Zine #01",
+  "d": [
+   "Jam para criar conteúdo (novos prompts, regras, aventuras, HQs e artes) para a zine NECROVENGE. Prêmio de US$ 100 (R$ 550) por material publicado, além de exemplar da zine e livro. Proibido usar IA. Envio até 31/01/2027.",
+   "Por que interessa: Jam de criação de conteúdo para jogo de cartas e RPG, ligada a game design e jogos digitais, com prêmio em dinheiro."
+  ],
+  "url": "https://itch.io/jam/necrovenge-community-jam-01",
+  "cid": "Online",
+  "km": null,
+  "premio": 550,
+  "salario": null,
+  "tipos": [
+   "game jam"
+  ],
+  "cron": [
+   [
+    "envio dos jogos",
+    "2026-11-13",
+    "2027-01-31",
+    "o"
+   ]
+  ],
+  "cron_oficial": true,
+  "publicado": null,
+  "texto_aviso": "Fonte: itch.io, game jam organizada por https://philipjensen.itch.io.\nTítulo: NECROVENGE Community Zine #01\nEnvio dos jogos: 2026-11-13 a 2027-01-31\nTexto: class=\"jam_content user_formatted\"> Update, rule addition on AI:\r\n I will not have any AI-created or assisted products in the final zine nor the jam. It is nothing against the creators, but that's just not my jam (pun-intended after I wrote it.) \n Sorry for adding this after the fact, I had not anticipated this becoming a thing. \n It's Friday the 13th and the taste of decay and betrayal is fresh on your lips, and as backers begin receiving their copy of NECROVENGE it is time to expand upon this treachery of a universe.\n So, join me in this first jam of content-creation where the plan is to make awesome stuff that goes into a zine which we will crowdfund in the start of 2027.\n You could create new prompts, new rules, new ways of playing, new rival-arcs, new acts, dungeons you created while playing, a comic about your game, a visual that doubles as a oracle of something completely wild and wacky that I hadn't thought of. \n All the details are found further down, but:\n If your scenario gets published and the zine put into print you will receive:\n 100 USD (which could go up with stretch goals)\n One contributor copy of the zine\n One NECROVENGE core book\n A cool Revenger-sticker to show everyone you're part of the cool club\n Some extra stuff probably\n In return you give me the right to print, sell, alter (edit) and advertise your material. But you have all copyright for the original material you create.\n Submissions can be complete, finished pages. But if you only do text, or only do art that is totally okay. If you layout anything please do 210 mm height x 120 mm width per page. But there's a possibility that I re-layout the whole thing to fit into one cohesive vision. \n The submission window opens 1st of November and ends 31 of December giving you two whole months (plus whenever you read this) to create and submit your stuff. Ends on the 31 of January. \n The Revengers is the name of the special co-creation club which you will join if your submission is selected to go into the zine. The plan is to have a zine somewhere around 40-60 pages, depending on the amount (and quality) of submission.\n Please join our Discord server to throw around ideas and share work in progress while we create, or just to hang out with like minded people 🙂 We try to help each other while being nice. 🔥\n It will be a stable bound mother of beauty. 4+4 colors and hopefully with enough backers that we can offset print it. Thick recycled paper, matte. Maybe some silver foil on the front for a kick-ass effect. \n Game jams on Itch.io have the option to include voting. After a jam is finished all the participants can vote on each other. This will be an opportunity to help each other grow through praise and feedback. The Winners will not necessarily go into the zine.\n We are voting on:\n Overall \n Written Tone \r\n Visual Execution \n How is the written tone of the piece? How well is it executed visually? And how much do you score it overall?\r\n Remember this is all in the spirit of growing as creators. So this is an opportunity to leave a dark and wholesome comment to other creators and help them grow (new limbs) .\r\n Submitted so far (4) \n All submissions No submissions match your filter\n Add to collection The Undertaker's Bill A bill card in every act deck. Pay in minions, rooms and corpses, or fight the bailiffs. A rival arc for NECROVENGE. nlhackerton Add to collection No Heroes Here Additional encounter prompts for NECROVENGE Rugose Kohn Add to collection The Bell That Borrowed Your Funeral Someone still owes a silence. A three-visit solo rival arc for NECROVENGE. FHCQSY Add to collection PESTS It's bad enough adventurers ransack your dungeon. Now pests are shitting everywhere! A new NECROVENGE supplement. Gnomelackey powered by",
+  "entrou": "2027-01-02T06:28",
+  "atualizado": "2027-01-02T06:28",
+  "upd": "Item novo no mural (coleta de 02/01/2027).",
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5",
+  "exclusivo_residentes": false
+ },
+ {
   "id": "itch:no-ice-in-usa",
   "fonte": "itch.io",
   "orgao": "jesthehuman.itch.io",
@@ -895,7 +973,8 @@
   "esfera": "",
   "t": "Game Changers Coalition Bolivia Game Jam",
   "d": [
-   "class=\"jam_content user_formatted\"> ¿Eres una adolescente mujer y ... \n 💡 ¿estás llena de ideas para un videojuego?\n🎨 ¿te entusiasma explorar tu creatividad?\n🎮 ¿te gusta videojuegos?\n✅ ¿tienes entre 13 y 18 años?\n🌏 ¿vives en cualquier ciudad o comunidad de Bolivia?\n👾 ¿y tienes ganas de aprender nuev"
+   "Game jam sobre o tema Educação para meninas de 13 a 18 anos que morem na Bolívia. Envio de jogos em Construct até 2027-01-03. Final presencial em La Paz, com gastos cobertos. Sem prêmio em dinheiro.",
+   "Por que interessa: Game jam ligada a jogos e educação, mas só aceita meninas de 13 a 18 anos que vivam na Bolívia, então não pode ser inscrito."
   ],
   "url": "https://itch.io/jam/game-changers-coalition-bolivia-game-jam",
   "cid": "Online",
@@ -911,6 +990,24 @@
     "2026-11-30",
     "2027-01-03",
     "o"
+   ],
+   [
+    "Seleção das equipes que avançam",
+    "2027-01-04",
+    "2027-01-12",
+    "a"
+   ],
+   [
+    "Anúncio das finalistas",
+    "2027-01-15",
+    null,
+    "o"
+   ],
+   [
+    "Gran final Hackathon GAME JAM Bolivia em La Paz",
+    "2027-01-28",
+    "2027-01-29",
+    "a"
    ]
   ],
   "cron_oficial": true,
@@ -919,7 +1016,12 @@
   "entrou": "2026-12-30T06:42",
   "atualizado": "2026-12-30T06:42",
   "upd": "Item novo no mural (coleta de 30/12/2026).",
-  "exclusivo_residentes": false
+  "exclusivo_residentes": false,
+  "interessa": true,
+  "oportunidade": true,
+  "residencia": "nao",
+  "local_residencia": "",
+  "ia": "claude-haiku-5-5"
  },
  {
   "id": "itch:mouse-jam-2027",
